@@ -50,21 +50,6 @@ class ActiveStationMappingTest {
     }
 
     @Test
-    fun radiusTiers_areFixedOffsetsFromTheAlertDistance() {
-        for (r in listOf(3.0, 7.5, 20.0)) {
-            val a = ActiveStation("A", r, true, true, true)
-            assertEquals(r, a.radiusLevel1Km, 0.0)
-            assertEquals(r + 5, a.radiusLevel2Km, 0.0)
-            assertEquals(r + 30, a.radiusLevel3Km, 0.0)
-            assertEquals(r + 40, a.radiusLevel4Km, 0.0)
-            assertEquals(r + 60, a.radiusLevel5Km, 0.0)
-            assertEquals(r + 100, a.radiusLevel6Km, 0.0)
-            assertEquals(r + 150, a.radiusLevel7Km, 0.0)
-            assertEquals(r + 200, a.radiusLevel8Km, 0.0)
-        }
-    }
-
-    @Test
     fun getStation_customAlarmWithBlankNameFallsBackToCustomLocation() {
         val s = ActiveStation("manual-1", 5.0, true, true, true, lat = 12.0, lon = 77.0).getStation()
         assertNotNull(s)

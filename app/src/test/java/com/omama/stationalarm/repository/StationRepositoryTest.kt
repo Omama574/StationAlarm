@@ -73,15 +73,49 @@ class StationRepositoryTest {
     }
 
     @Test
-    fun addStation_registersEachTierAtItsOffsetRadius_withTheAlertTierAtTheConfiguredDistance() {
+    fun addStation_withoutAKnownPosition_plansTheRingsForTheFastestTrain() {
         val id = newId()
         addAndAwait(id, radiusKm = 5.0)
 
+        // alert + 200 km/h x {4, 8, 15, 30, 60, 120} min; the 240-minute rung (800 km) is capped at 600 km
         val expectedMetres = mapOf(
-            "level1" to 5_000f, "level2" to 10_000f, "level3" to 35_000f, "level4" to 45_000f, "level5" to 65_000f,
-            "level6" to 105_000f, "level7" to 155_000f, "level8" to 205_000f, "alert" to 5_000f,
+            "level1" to 5_000f, "level2" to 18_333f, "level3" to 31_667f, "level4" to 55_000f, "level5" to 105_000f,
+            "level6" to 205_000f, "level7" to 405_000f, "level8" to 600_000f, "alert" to 5_000f,
         )
-        expectedMetres.forEach { (tier, m) -> assertEquals(tier, m, FakeGms.radius["geofence_${id}_$tier"]!!, 0.5f) }
+        expectedMetres.forEach { (tier, m) -> assertEquals(tier, m, FakeGms.radius["geofence_${id}_$tier"]!!, 1f) }
+    }
+
+    @Test
+    fun addStation_withAKnownPosition_placesEveryRingAheadOfThePhone() {
+        // ~100 km due north of the station the helper registers (12.97, 77.59)
+        StationRepository.devicePositionProvider = { 13.87 to 77.59 }
+        val id = newId()
+        addAndAwait(id, radiusKm = 5.0)
+
+        val distanceM = com.omama.stationalarm.util.GeoMath.distanceKm(13.87, 77.59, 12.97, 77.59) * 1000
+        val rings = (1..8).map { FakeGms.radius["geofence_${id}_level$it"]!! }
+        assertEquals(5_000f, rings[0], 0.5f)
+        assertTrue("non-decreasing: $rings", rings.zipWithNext().all { (a, b) -> a <= b })
+        assertTrue("every ring is still ahead of the phone: $rings (phone is ${distanceM / 1000} km out)", rings.drop(1).all { it < distanceM })
+        assertTrue("the outermost ring covers most of the way: $rings", rings.last() > distanceM * 0.8)
+        assertEquals(5_000f, FakeGms.radius["geofence_${id}_alert"]!!, 0.5f)
+    }
+
+    @Test
+    fun rearmingAnAlarm_replansTheRingsFromWhereThePhoneIsNow() {
+        val id = newId()
+        addAndAwait(id, radiusKm = 5.0)
+        val atStart = FakeGms.radius["geofence_${id}_level8"]!!
+        assertEquals(600_000f, atStart, 1f) // position unknown at first: the widest plan
+
+        StationRepository.pauseStation(id)
+        eventually("paused") { status(id) == "PAUSED" && hasNoGeofences(id) }
+        StationRepository.devicePositionProvider = { 13.07 to 77.59 } // ~11 km from the station
+        StationRepository.rearmStation(id)
+        eventually("re-armed") { isRegistered(id) }
+
+        val replanned = FakeGms.radius["geofence_${id}_level8"]!!
+        assertTrue("the outermost ring shrank to fit the remaining distance (was $atStart, now $replanned)", replanned < 15_000f)
     }
 
     @Test

@@ -28,7 +28,7 @@ Android’s Location APIs often fail during long background sessions. StationAla
 
 ### 2. OS Survival & Anti-Doze Tripwires
 To combat aggressive OEM battery savers (Xiaomi, Samsung, Oppo):
-*   **9-Tier Geofencing:** Registers 9 hardware geofences per station (including massive 100km, 150km, and 200km wake-up tripwires plus precise Inner/Mid/Outer radii). Crossing these physical thresholds causes the Android OS to resurrect the app from the dead.
+*   **9-Tier, Dynamically Planned Geofencing:** Registers 9 hardware geofences per station: the alert ring plus 8 level rings. The level rings are not fixed distances; they are planned every time an alarm is armed (added, edited, re-armed, restored after boot) from your current distance to the destination and a worst-case train speed of 200 km/h (`DynamicRings`). Each outer ring leaves a guaranteed warning (4, 8, 15, 30, 60+ minutes) before the alert ring at any speed up to that, and every ring is placed ahead of you, never behind. Crossing a ring causes the Android OS to resurrect the app from the dead.
 *   **START_STICKY Foreground Service:** `LocationService` is exempt from standard Doze limits and auto-restarts if killed for RAM.
 *   **Strict Wake Lock Discipline:** Uses `ServiceWakeLocks` to manage `PARTIAL_WAKE_LOCK`s safely, ensuring the phone stays awake exactly when needed and releases locks immediately after to prevent battery drain.
 *   **Battery Optimization Onboarding:** Dedicated UX to safely prompt users to exempt the app from OEM battery restrictions.

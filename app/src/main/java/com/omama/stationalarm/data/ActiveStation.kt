@@ -17,18 +17,8 @@ data class ActiveStation(
     val stationName: String = "",
     val lastTriggeredAt: Long? = null
 ) {
-    val radiusLevel5Km: Double get() = alertDistanceKm + 60
-    val radiusLevel4Km: Double get() = alertDistanceKm + 40
-    val radiusLevel3Km: Double get() = alertDistanceKm + 30
-    val radiusLevel2Km: Double get() = alertDistanceKm + 5
-    val radiusLevel1Km: Double get() = alertDistanceKm
-
-    // Extended geofence tiers for long-haul trip coverage.
-    // These act as OS-level wake-up tripwires that survive Doze, app kills,
-    // and OEM battery managers — the most reliable component in our architecture.
-    val radiusLevel6Km: Double get() = alertDistanceKm + 100
-    val radiusLevel7Km: Double get() = alertDistanceKm + 150
-    val radiusLevel8Km: Double get() = alertDistanceKm + 200
+    // The wake-up geofence rings (level1..level8) are no longer fixed offsets from alertDistanceKm: they are planned
+    // per registration from the phone's distance to the station and a worst-case train speed — see DynamicRings.
 
     /**
      * Resolves the Station object for this active station.

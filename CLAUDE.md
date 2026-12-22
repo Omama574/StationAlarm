@@ -52,6 +52,8 @@ do not add yourself as contirbutor while pushing to github
 ```
 Station selected → StationConfigBottomSheet → StationRepository.addActiveStation()
 → GeofenceManager: 9 ENTER-only geofences per station (8 radius levels + the alert ring)
+   (level radii are planned per registration by `geofence/DynamicRings.kt` from the phone's distance to the
+    destination and a 200 km/h worst-case speed; `StationRepository.registerRings` is the only caller)
 → LocationService: adaptive GPS polling
 → GeofenceBroadcastReceiver → AlarmActivity
 → dismissStation() → removeGeofencesForStation()

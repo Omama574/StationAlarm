@@ -1,14 +1,21 @@
 package com.omama.stationalarm.repository
 
+import android.Manifest
 import android.content.Context
+import android.content.pm.PackageManager
+import android.os.SystemClock
+import androidx.core.app.ActivityCompat
+import com.google.android.gms.location.LocationServices
 import com.omama.stationalarm.data.ActiveStation
 import com.omama.stationalarm.data.Station
 import com.omama.stationalarm.data.StationData
 import com.omama.stationalarm.data.db.StationDatabase
 import com.omama.stationalarm.data.db.toDomainModel
 import com.omama.stationalarm.data.db.toEntity
+import com.omama.stationalarm.geofence.DynamicRings
 import com.omama.stationalarm.geofence.GeofenceManager
 import com.omama.stationalarm.util.Analytics
+import com.omama.stationalarm.util.GeoMath
 import com.omama.stationalarm.util.Logger
 import com.omama.stationalarm.util.StationIds
 import kotlinx.coroutines.CoroutineScope
@@ -25,9 +32,12 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withTimeoutOrNull
 import java.util.concurrent.ConcurrentHashMap
+import kotlin.coroutines.resume
 
 object StationRepository {
 
@@ -105,6 +115,72 @@ object StationRepository {
     fun searchStations(query: String): List<Station> = StationData.searchStations(query)
     fun getAllStations(): List<Station> = StationData.getAllStations()
 
+    // ── Dynamic geofence rings ───────────────────────────────────────────────
+
+    /** A last-known fix older than this is ignored: the phone may have travelled a long way since. */
+    private const val POSITION_MAX_AGE_NS = 10L * 60 * 1_000_000_000
+    private const val POSITION_TIMEOUT_MS = 2_000L
+
+    /**
+     * Where the phone is right now as (lat, lon), or null when unknown, stale or without permission. A seam so tests
+     * can pin the position; production reads Google's last known fix.
+     */
+    internal var devicePositionProvider: suspend (Context) -> Pair<Double, Double>? = { ctx -> lastFreshFix(ctx) }
+
+    private suspend fun lastFreshFix(context: Context): Pair<Double, Double>? {
+        val granted =
+            ActivityCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED ||
+                ActivityCompat.checkSelfPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+        if (!granted) return null
+        return try {
+            withTimeoutOrNull(POSITION_TIMEOUT_MS) {
+                suspendCancellableCoroutine<Pair<Double, Double>?> { cont ->
+                    LocationServices.getFusedLocationProviderClient(context).lastLocation
+                        .addOnSuccessListener { loc ->
+                            val fix = loc?.takeIf { SystemClock.elapsedRealtimeNanos() - it.elapsedRealtimeNanos <= POSITION_MAX_AGE_NS }
+                            if (cont.isActive) cont.resume(fix?.let { it.latitude to it.longitude })
+                        }
+                        .addOnFailureListener { if (cont.isActive) cont.resume(null) }
+                        .addOnCanceledListener { if (cont.isActive) cont.resume(null) }
+                }
+            }
+        } catch (e: Exception) {
+            null
+        }
+    }
+
+    /**
+     * Plans the level rings from the phone's current distance to the destination (see [DynamicRings]) and registers
+     * all nine geofences. Every (re-)registration goes through here, so the rings are re-planned whenever an alarm is
+     * added, edited, re-armed, restored after boot, or reconciled at app start.
+     */
+    private suspend fun registerRings(station: ActiveStation): Result<Unit> {
+        val alertM = (station.alertDistanceKm * 1000).toFloat()
+        val target = getStationById(station.stationId)
+        val distanceM = target?.let { t ->
+            devicePositionProvider(appContext)?.let { (lat, lon) -> GeoMath.distanceKm(lat, lon, t.lat, t.lon) * 1000.0 }
+        }
+        val rings = DynamicRings.compute(alertM, distanceM)
+        Logger.log(
+            "RINGS_PLANNED", station.stationId,
+            "distanceKm=${distanceM?.let { Math.round(it / 100.0) / 10.0 } ?: "unknown"} " +
+                "ringsKm=${rings.joinToString(",") { (Math.round(it / 100.0) / 10.0).toString() }}"
+        )
+        return GeofenceManager.addGeofencesForStation(
+            context = appContext,
+            stationId = station.stationId,
+            radiusLevel8M = rings[7],
+            radiusLevel7M = rings[6],
+            radiusLevel6M = rings[5],
+            radiusLevel5M = rings[4],
+            radiusLevel4M = rings[3],
+            radiusLevel3M = rings[2],
+            radiusLevel2M = rings[1],
+            radiusLevel1M = rings[0],
+            alertDistanceM = alertM
+        )
+    }
+
     fun addActiveStation(requested: ActiveStation, customStation: Station? = null) {
         // Normalise the ID before anything touches Room or GMS. An '_' in it corrupts the geofence request-ID
         // parse in GeofenceBroadcastReceiver and silently disables every hardware geofence for the alarm
@@ -140,19 +216,7 @@ object StationRepository {
             // need for both railway and custom map-pin alarms (lat/lon/name).
             database.activeStationDao().insert(entityWithCoords.toEntity())
 
-            val result = GeofenceManager.addGeofencesForStation(
-                context = appContext,
-                stationId = entityWithCoords.stationId,
-                radiusLevel8M = (entityWithCoords.radiusLevel8Km * 1000).toFloat(),
-                radiusLevel7M = (entityWithCoords.radiusLevel7Km * 1000).toFloat(),
-                radiusLevel6M = (entityWithCoords.radiusLevel6Km * 1000).toFloat(),
-                radiusLevel5M = (entityWithCoords.radiusLevel5Km * 1000).toFloat(),
-                radiusLevel4M = (entityWithCoords.radiusLevel4Km * 1000).toFloat(),
-                radiusLevel3M = (entityWithCoords.radiusLevel3Km * 1000).toFloat(),
-                radiusLevel2M = (entityWithCoords.radiusLevel2Km * 1000).toFloat(),
-                radiusLevel1M = (entityWithCoords.radiusLevel1Km * 1000).toFloat(),
-                alertDistanceM = (entityWithCoords.alertDistanceKm * 1000).toFloat()
-            )
+            val result = registerRings(entityWithCoords)
             result.onFailure { e ->
                 // Registration failed — roll back the active_stations row so
                 // the UI doesn't show a ghost alarm that will never fire.
@@ -185,19 +249,7 @@ object StationRepository {
         if (active.isEmpty()) return
         var reconciled = 0
         for (station in active) {
-            val result = GeofenceManager.addGeofencesForStation(
-                context = appContext,
-                stationId = station.stationId,
-                radiusLevel8M = (station.radiusLevel8Km * 1000).toFloat(),
-                radiusLevel7M = (station.radiusLevel7Km * 1000).toFloat(),
-                radiusLevel6M = (station.radiusLevel6Km * 1000).toFloat(),
-                radiusLevel5M = (station.radiusLevel5Km * 1000).toFloat(),
-                radiusLevel4M = (station.radiusLevel4Km * 1000).toFloat(),
-                radiusLevel3M = (station.radiusLevel3Km * 1000).toFloat(),
-                radiusLevel2M = (station.radiusLevel2Km * 1000).toFloat(),
-                radiusLevel1M = (station.radiusLevel1Km * 1000).toFloat(),
-                alertDistanceM = (station.alertDistanceKm * 1000).toFloat()
-            )
+            val result = registerRings(station)
             if (result.isSuccess) reconciled++
         }
         Logger.log("RECONCILED", extra = "$reconciled/${active.size} active stations refreshed at startup")
@@ -295,19 +347,7 @@ object StationRepository {
                 database.activeStationDao().updateStatus(stationId, "MONITORING")
                 val station = database.activeStationDao().getStationById(stationId)?.toDomainModel()
                     ?: return@withLock
-                val result = GeofenceManager.addGeofencesForStation(
-                    context = appContext,
-                    stationId = station.stationId,
-                    radiusLevel8M = (station.radiusLevel8Km * 1000).toFloat(),
-                    radiusLevel7M = (station.radiusLevel7Km * 1000).toFloat(),
-                    radiusLevel6M = (station.radiusLevel6Km * 1000).toFloat(),
-                    radiusLevel5M = (station.radiusLevel5Km * 1000).toFloat(),
-                    radiusLevel4M = (station.radiusLevel4Km * 1000).toFloat(),
-                    radiusLevel3M = (station.radiusLevel3Km * 1000).toFloat(),
-                    radiusLevel2M = (station.radiusLevel2Km * 1000).toFloat(),
-                    radiusLevel1M = (station.radiusLevel1Km * 1000).toFloat(),
-                    alertDistanceM = (station.alertDistanceKm * 1000).toFloat()
-                )
+                val result = registerRings(station)
                 result.onSuccess {
                     Logger.breadcrumb("STATION_REARMED", stationId)
                     Analytics.event("alarm_rearmed")
@@ -368,19 +408,7 @@ object StationRepository {
         val activeList = getAllActiveStationsList().filter { it.status == "MONITORING" }
         var allOk = true
         for (active in activeList) {
-            val result = GeofenceManager.addGeofencesForStation(
-                context = appContext,
-                stationId = active.stationId,
-                radiusLevel8M = (active.radiusLevel8Km * 1000).toFloat(),
-                radiusLevel7M = (active.radiusLevel7Km * 1000).toFloat(),
-                radiusLevel6M = (active.radiusLevel6Km * 1000).toFloat(),
-                radiusLevel5M = (active.radiusLevel5Km * 1000).toFloat(),
-                radiusLevel4M = (active.radiusLevel4Km * 1000).toFloat(),
-                radiusLevel3M = (active.radiusLevel3Km * 1000).toFloat(),
-                radiusLevel2M = (active.radiusLevel2Km * 1000).toFloat(),
-                radiusLevel1M = (active.radiusLevel1Km * 1000).toFloat(),
-                alertDistanceM = (active.alertDistanceKm * 1000).toFloat()
-            )
+            val result = registerRings(active)
             if (result.isFailure) {
                 allOk = false
                 val ex = result.exceptionOrNull()
@@ -439,19 +467,7 @@ object StationRepository {
                 GeofenceManager.removeGeofencesForStation(appContext, stationId)
                 val updated = database.activeStationDao().getStationById(stationId)?.toDomainModel()
                     ?: return@withLock
-                val result = GeofenceManager.addGeofencesForStation(
-                    context = appContext,
-                    stationId = updated.stationId,
-                    radiusLevel8M = (updated.radiusLevel8Km * 1000).toFloat(),
-                    radiusLevel7M = (updated.radiusLevel7Km * 1000).toFloat(),
-                    radiusLevel6M = (updated.radiusLevel6Km * 1000).toFloat(),
-                    radiusLevel5M = (updated.radiusLevel5Km * 1000).toFloat(),
-                    radiusLevel4M = (updated.radiusLevel4Km * 1000).toFloat(),
-                    radiusLevel3M = (updated.radiusLevel3Km * 1000).toFloat(),
-                    radiusLevel2M = (updated.radiusLevel2Km * 1000).toFloat(),
-                    radiusLevel1M = (updated.radiusLevel1Km * 1000).toFloat(),
-                    alertDistanceM = (updated.alertDistanceKm * 1000).toFloat()
-                )
+                val result = registerRings(updated)
                 result.onFailure { e ->
                     _errorEvents.emit(e.message ?: "Failed to update alarm.")
                     Logger.error("STATION_UPDATE_GEOFENCE_FAILED", e, stationId)
