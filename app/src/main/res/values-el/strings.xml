@@ -1,0 +1,202 @@
+<resources>
+    <!-- Greek (el) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Ακύρωση</string>
+    <string name="common_remove">Κατάργηση</string>
+    <string name="common_back">Πίσω</string>
+    <string name="common_open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="common_not_now">Όχι τώρα</string>
+
+    <string name="tab_alarms">Ξυπνητήρια</string>
+    <string name="tab_map">Χάρτης</string>
+    <string name="nav_menu">Μενού</string>
+    <string name="nav_settings">Ρυθμίσεις</string>
+    <string name="nav_about">Σχετικά</string>
+    <string name="nav_rate_us">Αξιολογήστε μας</string>
+    <string name="nav_share_app">Κοινοποίηση εφαρμογής</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Απαιτείται πρόσβαση τοποθεσίας</string>
+    <string name="permission_location_body">Το StationAlarm χρειάζεται πρόσβαση τοποθεσίας «Να επιτρέπεται συνεχώς», ώστε να σας ξυπνά και να χτυπά το ξυπνητήρι όταν πλησιάζετε στον προορισμό σας, ακόμη και όταν η εφαρμογή είναι κλειστή ή το τηλέφωνο είναι κλειδωμένο.</string>
+    <string name="permission_location_steps">• Πατήστε «Ρυθμίσεις» παρακάτω\n• Πατήστε «Άδειες»\n• Επιλέξτε «Τοποθεσία»\n• Επιλέξτε «Να επιτρέπεται συνεχώς»</string>
+    <string name="permission_notifications_title">Ενεργοποίηση ειδοποιήσεων</string>
+    <string name="permission_notifications_body">Το StationAlarm χρειάζεται άδεια ειδοποιήσεων για να εμφανίζει τα ξυπνητήρια όταν το τηλέφωνο είναι κλειδωμένο. Χωρίς αυτήν, το ξυπνητήρι μπορεί να χτυπήσει αθόρυβα στο παρασκήνιο και να χάσετε τη στάση σας.</string>
+
+    <string name="gps_disabled_title">Το GPS είναι απενεργοποιημένο</string>
+    <string name="gps_disabled_body">Επιτρέψτε στο StationAlarm να ενεργοποιήσει τις υπηρεσίες τοποθεσίας για ακριβή παρακολούθηση.</string>
+    <string name="gps_disabled_turn_on">Ενεργοποίηση GPS</string>
+
+    <string name="volume_low_title">Χαμηλή ένταση ξυπνητηριού</string>
+    <string name="volume_low_body">Η ένταση του ξυπνητηριού σας είναι κάτω από 50%. Αυξήστε την τώρα, ώστε το ξυπνητήρι να σας ξυπνά αξιόπιστα.</string>
+    <string name="volume_low_increase">Αύξηση στο μέγιστο</string>
+    <string name="volume_low_keep">Διατήρηση τρέχουσας</string>
+
+    <string name="battery_sheet_title">Αξιόπιστα ξυπνητήρια</string>
+    <string name="battery_sheet_body">Μόλις ορίσατε ένα ξυπνητήρι — ας βεβαιωθούμε ότι θα σας ξυπνήσει πραγματικά. Χωρίς εξαίρεση από τη βελτιστοποίηση μπαταρίας, το Android μπορεί να θέσει το StationAlarm σε αδράνεια και το ξυπνητήρι να χτυπήσει αργά ή και καθόλου.</string>
+    <string name="battery_sheet_open">Άνοιγμα ρυθμίσεων</string>
+    <string name="battery_sheet_skip">Παράλειψη προς το παρόν</string>
+    <string name="battery_sheet_dont_ask_again">Να μην ερωτηθώ ξανά</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Δείτε το StationAlarm — μια εφαρμογή ξυπνητηριού βάσει τοποθεσίας για τρένα και μέρη.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Κοινοποίηση του StationAlarm</string>
+
+    <string name="home_search_placeholder">Αναζητήστε σταθμό για να προσθέσετε ξυπνητήρι…</string>
+    <string name="home_clear">Εκκαθάριση</string>
+    <string name="home_hint_type_more">Πληκτρολογήστε τουλάχιστον 2 χαρακτήρες</string>
+    <string name="home_hint_no_stations">Δεν βρέθηκαν σταθμοί</string>
+    <string name="home_empty_title">Κανένα ξυπνητήρι ακόμη</string>
+    <string name="home_empty_body">Αναζητήστε έναν σταθμό παραπάνω ή τοποθετήστε μια καρφίτσα στον χάρτη.</string>
+    <string name="home_empty_open_map">Άνοιγμα χάρτη</string>
+    <string name="home_remove_title">Κατάργηση ξυπνητηριού;</string>
+    <string name="home_remove_body_format">Αυτό θα διακόψει την παρακολούθηση: %s.</string>
+
+    <string name="card_badge_alarm">Ξυπνητήρι</string>
+    <string name="card_badge_notify">Ειδοποίηση</string>
+    <string name="card_badge_ringing">Χτυπά</string>
+    <string name="card_badge_paused">Σε παύση</string>
+    <string name="card_alerts_within_format">Ειδοποίηση εντός %s</string>
+    <string name="card_last_triggered_format">Τελευταία ενεργοποίηση: %s</string>
+    <string name="card_paused_body">Σε παύση — ενεργοποιήστε τον διακόπτη για συνέχεια</string>
+    <string name="card_locating">Εντοπισμός…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">Επεξεργασία</string>
+    <string name="card_action_map">Χάρτης</string>
+    <string name="card_action_remove">Κατάργηση ξυπνητηριού</string>
+    <string name="card_action_rename">Μετονομασία ξυπνητηριού</string>
+    <string name="card_action_save_name">Αποθήκευση ονόματος</string>
+    <string name="card_action_cancel_rename">Ακύρωση μετονομασίας</string>
+
+    <string name="time_today_format">Σήμερα %s</string>
+    <string name="time_yesterday_format">Χθες %s</string>
+
+    <string name="alarm_config_name_label">Όνομα ξυπνητηριού</string>
+    <string name="alarm_config_default_name">Ξυπνητήρι</string>
+    <string name="alarm_config_section_distance">Απόσταση ειδοποίησης</string>
+    <string name="alarm_config_ring_when_within">Χτύπημα σε απόσταση έως</string>
+    <string name="alarm_config_reminder_label">Σημείωση υπενθύμισης (προαιρετικά)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Εμφάνιση υπενθύμισης όταν χτυπά το ξυπνητήρι</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Εμφανίζεται στην οθόνη του ξυπνητηριού και στην ειδοποίηση.</string>
+    <string name="alarm_config_section_alert_by">Ειδοποίηση μέσω</string>
+    <string name="alarm_config_channel_notify">Ειδοποίηση</string>
+    <string name="alarm_config_channel_vibrate">Δόνηση</string>
+    <string name="alarm_config_channel_sound">Ήχος</string>
+    <string name="alarm_config_set">Ορισμός ξυπνητηριού</string>
+    <string name="alarm_config_update">Ενημέρωση ξυπνητηριού</string>
+
+    <string name="map_search_placeholder">Αναζητήστε μέρος, ορόσημο, διεύθυνση…</string>
+    <string name="map_search_clear">Εκκαθάριση</string>
+    <string name="map_search_attribution">Αναζήτηση από LocationIQ.com</string>
+    <string name="map_my_location">Η τοποθεσία μου</string>
+    <string name="map_pin_dropped_default">Καρφίτσα στον χάρτη</string>
+    <string name="map_pin_loading_address">Φόρτωση διεύθυνσης…</string>
+    <string name="map_perimeter">Περίμετρος</string>
+    <string name="map_set_alarm">Ορισμός ξυπνητηριού</string>
+    <string name="map_view_focus_radius_format">Ακτίνα ειδοποίησης: %s χλμ.</string>
+    <string name="map_hint_railway_station">Ινδία · Σιδηροδρομικός σταθμός</string>
+
+    <string name="alarm_screen_wake_up">Ξυπνήστε!</string>
+    <string name="alarm_screen_arrived_at">Φτάσατε σε</string>
+    <string name="alarm_screen_dismiss">Διακοπή</string>
+    <string name="alarm_screen_press_button_hint">Πατήστε οποιοδήποτε φυσικό κουμπί για διακοπή</string>
+    <string name="alarm_screen_default_destination">Προορισμός</string>
+
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_distance_unit">Μονάδα απόστασης</string>
+    <string name="settings_distance_km">Χιλιόμετρα</string>
+    <string name="settings_distance_miles">Μίλια</string>
+    <string name="settings_theme">Θέμα</string>
+    <string name="settings_theme_system">Προεπιλογή συστήματος</string>
+    <string name="settings_theme_light">Φωτεινό</string>
+    <string name="settings_theme_dark">Σκούρο</string>
+    <string name="settings_language">Γλώσσα</string>
+    <string name="settings_language_system">Προεπιλογή συστήματος</string>
+    <string name="settings_language_more_coming">Περισσότερες γλώσσες σύντομα.</string>
+    <string name="settings_alarm_sound">Ήχος ξυπνητηριού</string>
+    <string name="settings_alarm_sound_current_format">Τρέχων: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Ο ήχος δεν είναι διαθέσιμος — επιλέξτε ξανά για διόρθωση.</string>
+    <string name="settings_alarm_sound_change">Αλλαγή</string>
+    <string name="settings_alarm_sound_reselect">Νέα επιλογή</string>
+    <string name="settings_alarm_sound_reset">Επαναφορά</string>
+    <string name="settings_alarm_sound_test">Δοκιμή ξυπνητηριού (3 δευτ.)</string>
+    <string name="settings_alarm_sound_default_name">Προεπιλεγμένο ξυπνητήρι</string>
+    <string name="settings_alarm_sound_custom_name">Προσαρμοσμένος ήχος</string>
+    <string name="settings_sound_picker_title">Επιλογή ήχου ξυπνητηριού</string>
+    <string name="settings_sound_picker_body">Επιλέξτε πηγή για τον ήχο του ξυπνητηριού.</string>
+    <string name="settings_sound_picker_system">Ήχοι κλήσης συστήματος</string>
+    <string name="settings_sound_picker_file">Τοπικό αρχείο</string>
+    <string name="settings_sound_picker_select_title">Επιλέξτε ήχο ξυπνητηριού</string>
+    <string name="settings_audio_routing">Δρομολόγηση ήχου</string>
+    <string name="settings_ring_speaker_title">Χτύπημα στο ηχείο ακόμη και με ακουστικά</string>
+    <string name="settings_ring_speaker_subtitle">Διατηρεί δυνατό το ηχείο του τηλεφώνου όταν είναι συνδεδεμένα ενσύρματα ή Bluetooth ακουστικά.</string>
+    <string name="settings_escalating_title">Έναρξη σιγανά, αύξηση σε πλήρη ένταση</string>
+    <string name="settings_escalating_subtitle_format">Αυξάνεται σταδιακά σε %d δευτ., ώστε να ξυπνάτε φυσικά</string>
+    <string name="settings_ramp_duration_format">Διάρκεια αύξησης: %d δευτ.</string>
+    <string name="settings_ramp_15s">15 δευτ.</string>
+    <string name="settings_ramp_60s">60 δευτ.</string>
+    <string name="settings_alarm_duration">Διάρκεια ξυπνητηριού</string>
+    <string name="settings_alarm_duration_subtitle">Πόση ώρα χτυπά το ξυπνητήρι πριν σταματήσει αυτόματα.</string>
+    <string name="settings_alarm_duration_format">Χτυπά για: %d λεπτά</string>
+    <string name="settings_alarm_duration_min">1 λεπτό</string>
+    <string name="settings_alarm_duration_max">15 λεπτά</string>
+    <string name="settings_background_running">Εκτέλεση στο παρασκήνιο</string>
+    <string name="settings_battery_exemption">Εξαίρεση μπαταρίας</string>
+    <string name="settings_battery_exempt_yes">Χωρίς περιορισμούς — τα ξυπνητήρια θα χτυπούν αξιόπιστα</string>
+    <string name="settings_battery_exempt_no">Με περιορισμούς — τα ξυπνητήρια μπορεί να μη χτυπήσουν</string>
+    <string name="settings_battery_open">Άνοιγμα</string>
+    <string name="settings_debug_logs">Αρχεία καταγραφής αποσφαλμάτωσης</string>
+    <string name="settings_debug_logs_subtitle">Κοινοποιήστε αρχεία καταγραφής για διάγνωση προβλημάτων ξυπνητηριού.</string>
+    <string name="settings_debug_logs_app">Αρχεία καταγραφής εφαρμογής</string>
+    <string name="settings_debug_logs_gps">Αρχεία καταγραφής GPS</string>
+
+    <string name="about_title">Σχετικά</string>
+    <string name="about_version_format">Έκδοση %s</string>
+    <string name="about_privacy">Πολιτική απορρήτου</string>
+    <string name="about_terms">Όροι χρήσης</string>
+    <string name="about_licenses">Άδειες ανοικτού κώδικα</string>
+    <string name="about_made_with_love">Φτιαγμένο με ♥ για ταξιδιώτες.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Το ξυπνητήρι ορίστηκε για %s</string>
+    <string name="snackbar_alarm_updated_format">Το ξυπνητήρι ενημερώθηκε για %s</string>
+    <string name="snackbar_no_recent_fix">Δεν υπάρχει πρόσφατος εντοπισμός τοποθεσίας — δοκιμάστε να μετακινηθείτε σε ανοιχτό χώρο.</string>
+    <string name="snackbar_couldnt_read_location">Δεν ήταν δυνατή η ανάγνωση της τοποθεσίας σας.</string>
+
+    <string name="error_search_timed_out">Λήξη χρονικού ορίου αναζήτησης — ελέγξτε τη σύνδεσή σας.</string>
+    <string name="error_no_internet">Δεν υπάρχει σύνδεση στο διαδίκτυο.</string>
+    <string name="error_too_many_requests">Πάρα πολλά αιτήματα — δοκιμάστε ξανά σε λίγο.</string>
+    <string name="error_search_down">Η υπηρεσία αναζήτησης δεν λειτουργεί — δοκιμάστε ξανά σύντομα.</string>
+    <string name="error_search_unavailable_format">Η αναζήτηση δεν είναι διαθέσιμη (%d).</string>
+    <string name="error_search_unavailable">Η αναζήτηση δεν είναι διαθέσιμη.</string>
+
+    <string name="notif_channel_service">Υπηρεσία StationAlarm</string>
+    <string name="notif_channel_service_desc">Εμφανίζει την κατάσταση παρακολούθησης</string>
+    <string name="notif_channel_alerts">Ειδοποιήσεις StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Ειδοποιήσεις ξυπνητηριού υψηλής προτεραιότητας</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Διακοπή όλων</string>
+    <string name="notif_alert_title_format">Φτάσατε στον σταθμό: %s</string>
+    <string name="notif_alert_body_default">Φτάσατε στον προορισμό σας.</string>
+    <string name="notif_alert_body_reminder_format">Υπενθύμιση: %s</string>
+    <string name="notif_alert_dismiss">Διακοπή</string>
+    <string name="notif_watchdog_title">Αναζήτηση GPS…</string>
+    <string name="notif_watchdog_body_format">Η παρακολούθηση συνεχίζεται — τελευταίος εντοπισμός πριν από %d λ.</string>
+    <string name="notif_watchdog_default_body">Η παρακολούθηση συνεχίζεται — θα επανέλθει όταν βρεθεί ξανά τοποθεσία.</string>
+    <string name="notif_watchdog_location_off_title">Η τοποθεσία είναι απενεργοποιημένη</string>
+    <string name="notif_watchdog_location_off_body">Πατήστε για ενεργοποίηση της τοποθεσίας — το ξυπνητήρι είναι σε παύση μέχρι τότε.</string>
+    <string name="notif_audio_failure_title">Το ξυπνητήρι χτύπησε χωρίς ήχο</string>
+    <string name="notif_audio_failure_body_format">Σφάλμα συστήματος ήχου στις %s — μόνο δόνηση.</string>
+    <string name="notif_boot_restart_title">Απαιτείται επανεκκίνηση</string>
+    <string name="notif_boot_restart_body">Ανοίξτε το StationAlarm για να ενεργοποιήσετε ξανά τα ξυπνητήριά σας.</string>
+    <string name="notif_nearest_format">Πλησιέστερος σταθμός: %1$s — %2$s χλμ.</string>
+    <string name="notif_monitoring_count_format">Παρακολούθηση σταθμών: %d…</string>
+    <string name="notif_monitoring_default">Παρακολούθηση σταθμών…</string>
+    <string name="notif_alarm_ringing_count_format">Το ξυπνητήρι χτυπά — σταθμοί που φτάσατε: %d</string>
+
+    <string name="force_update_title">Απαιτείται ενημέρωση</string>
+    <string name="force_update_body">Απαιτείται νεότερη έκδοση του StationAlarm για να λειτουργούν αξιόπιστα τα ξυπνητήρια. Ενημερώστε για να συνεχίσετε.</string>
+    <string name="force_update_button">Ενημέρωση τώρα</string>
+    <string name="maintenance_default_body">Η υπηρεσία δεν είναι προσωρινά διαθέσιμη. Εργαζόμαστε για την επίλυση.</string>
+</resources>

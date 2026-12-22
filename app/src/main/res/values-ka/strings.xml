@@ -1,0 +1,221 @@
+<resources>
+    <!-- Georgian (ka) — machine translation, pending native-speaker review -->
+
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">გაუქმება</string>
+    <string name="common_remove">წაშლა</string>
+    <string name="common_back">უკან</string>
+    <string name="common_open_settings">პარამეტრების გახსნა</string>
+    <string name="common_not_now">ახლა არა</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">მაღვიძარები</string>
+    <string name="tab_map">რუკა</string>
+    <string name="nav_menu">მენიუ</string>
+    <string name="nav_settings">პარამეტრები</string>
+    <string name="nav_about">აპის შესახებ</string>
+    <string name="nav_rate_us">შეგვაფასეთ</string>
+    <string name="nav_share_app">აპის გაზიარება</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">საჭიროა წვდომა მდებარეობაზე</string>
+    <string name="permission_location_body">StationAlarm-ს სჭირდება მდებარეობაზე „ყოველთვის დაშვების“ წვდომა, რათა მაღვიძარა ჩაირთოს, როცა დანიშნულების ადგილს მიუახლოვდებით — მაშინაც კი, როცა აპი დახურულია ან ტელეფონი ჩაკეტილია.</string>
+    <string name="permission_location_steps">• ქვემოთ შეეხეთ „პარამეტრებს“\n• შეეხეთ „ნებართვებს“\n• აირჩიეთ „მდებარეობა“\n• აირჩიეთ „ყოველთვის დაშვება“</string>
+    <string name="permission_notifications_title">ჩართეთ შეტყობინებები</string>
+    <string name="permission_notifications_body">StationAlarm-ს სჭირდება შეტყობინებების ნებართვა, რათა ჩაკეტილ ტელეფონზე მაღვიძარა გამოჩნდეს. მის გარეშე მაღვიძარა შეიძლება ფონზე უხმოდ ირეკოს და თქვენი გაჩერება გამოგრჩეთ.</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS გამორთულია</string>
+    <string name="gps_disabled_body">გთხოვთ, ნება დართოთ StationAlarm-ს, ჩართოს მდებარეობის სერვისები ზუსტი თვალყურის დევნებისთვის.</string>
+    <string name="gps_disabled_turn_on">GPS-ის ჩართვა</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">მაღვიძარას ხმა დაბალია</string>
+    <string name="volume_low_body">თქვენი მაღვიძარას ხმა 50%-ზე დაბალია. გაზარდეთ ახლავე, რათა მაღვიძარამ აუცილებლად გაგაღვიძოთ.</string>
+    <string name="volume_low_increase">მაქსიმუმამდე გაზრდა</string>
+    <string name="volume_low_keep">არსებულის დატოვება</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">შეინარჩუნეთ მაღვიძარების საიმედოობა</string>
+    <string name="battery_sheet_body">ახლახან დააყენეთ მაღვიძარა — დავრწმუნდეთ, რომ ის ნამდვილად გაგაღვიძებთ. თუ ბატარეის შეზღუდვა მოხსნილი არ არის, Android-მა შეიძლება StationAlarm „დააძინოს“ და მაღვიძარა დაგვიანებით ან საერთოდ არ ჩაირთოს.</string>
+    <string name="battery_sheet_open">პარამეტრების გახსნა</string>
+    <string name="battery_sheet_skip">ახლა გამოტოვება</string>
+    <string name="battery_sheet_dont_ask_again">აღარ მკითხოთ</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">სცადეთ StationAlarm — მდებარეობაზე დაფუძნებული მაღვიძარა მატარებლისა და სხვადასხვა ადგილისთვის.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm-ის გაზიარება</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">მოძებნეთ სადგური მაღვიძარას დასამატებლად…</string>
+    <string name="home_clear">გასუფთავება</string>
+    <string name="home_hint_type_more">აკრიფეთ მინიმუმ 2 სიმბოლო</string>
+    <string name="home_hint_no_stations">სადგურები ვერ მოიძებნა</string>
+    <string name="home_empty_title">მაღვიძარები ჯერ არ არის</string>
+    <string name="home_empty_body">მოძებნეთ სადგური ზემოთ ან მონიშნეთ წერტილი რუკაზე.</string>
+    <string name="home_empty_open_map">რუკის გახსნა</string>
+    <string name="home_remove_title">წაიშალოს მაღვიძარა?</string>
+    <string name="home_remove_body_format">თვალყურის დევნება შეწყდება: %s.</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">მაღვიძარა</string>
+    <string name="card_badge_notify">შეტყობინება</string>
+    <string name="card_badge_ringing">რეკავს</string>
+    <string name="card_badge_paused">პაუზაზეა</string>
+    <string name="card_alerts_within_format">გაფრთხილება %s მანძილზე</string>
+    <string name="card_last_triggered_format">ბოლოს ჩაირთო: %s</string>
+    <string name="card_paused_body">პაუზაზეა — გასაგრძელებლად ჩართეთ გადამრთველი</string>
+    <string name="card_locating">მდებარეობის განსაზღვრა…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">რედაქტირება</string>
+    <string name="card_action_map">რუკა</string>
+    <string name="card_action_remove">მაღვიძარას წაშლა</string>
+    <string name="card_action_rename">მაღვიძარას გადარქმევა</string>
+    <string name="card_action_save_name">სახელის შენახვა</string>
+    <string name="card_action_cancel_rename">გადარქმევის გაუქმება</string>
+
+    <string name="time_today_format">დღეს %s</string>
+    <string name="time_yesterday_format">გუშინ %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">მაღვიძარას სახელი</string>
+    <string name="alarm_config_default_name">მაღვიძარა</string>
+    <string name="alarm_config_section_distance">გაფრთხილების მანძილი</string>
+    <string name="alarm_config_ring_when_within">დარეკოს ამ მანძილზე</string>
+    <string name="alarm_config_reminder_label">შეხსენება (არასავალდებულო)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">მაღვიძარას ჩართვისას შეხსენების ჩვენება</string>
+    <string name="alarm_config_reminder_toggle_subtitle">გამოჩნდება მაღვიძარას ეკრანზე და შეტყობინებაში.</string>
+    <string name="alarm_config_section_alert_by">გაფრთხილების მეთოდი</string>
+    <string name="alarm_config_channel_notify">შეტყობინება</string>
+    <string name="alarm_config_channel_vibrate">ვიბრაცია</string>
+    <string name="alarm_config_channel_sound">ხმა</string>
+    <string name="alarm_config_set">მაღვიძარას დაყენება</string>
+    <string name="alarm_config_update">მაღვიძარას განახლება</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">მოძებნეთ ადგილი, ღირსშესანიშნაობა, მისამართი…</string>
+    <string name="map_search_clear">გასუფთავება</string>
+    <string name="map_search_attribution">ძიება: LocationIQ.com</string>
+    <string name="map_my_location">ჩემი მდებარეობა</string>
+    <string name="map_pin_dropped_default">მონიშნული წერტილი</string>
+    <string name="map_pin_loading_address">მისამართი იტვირთება...</string>
+    <string name="map_perimeter">პერიმეტრი</string>
+    <string name="map_set_alarm">მაღვიძარას დაყენება</string>
+    <string name="map_view_focus_radius_format">გაფრთხილების რადიუსი: %s კმ</string>
+    <string name="map_hint_railway_station">ინდოეთი · რკინიგზის სადგური</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">გაიღვიძეთ!</string>
+    <string name="alarm_screen_arrived_at">ჩამოხვედით</string>
+    <string name="alarm_screen_dismiss">გამორთვა</string>
+    <string name="alarm_screen_press_button_hint">გამოსართავად დააჭირეთ ნებისმიერ ფიზიკურ ღილაკს</string>
+    <string name="alarm_screen_default_destination">დანიშნულების ადგილი</string>
+
+    <!-- Settings -->
+    <string name="settings_title">პარამეტრები</string>
+    <string name="settings_distance_unit">მანძილის ერთეული</string>
+    <string name="settings_distance_km">კილომეტრი</string>
+    <string name="settings_distance_miles">მილი</string>
+    <string name="settings_theme">თემა</string>
+    <string name="settings_theme_system">სისტემის ნაგულისხმევი</string>
+    <string name="settings_theme_light">ღია</string>
+    <string name="settings_theme_dark">მუქი</string>
+    <string name="settings_language">ენა</string>
+    <string name="settings_language_system">სისტემის ნაგულისხმევი</string>
+    <string name="settings_language_more_coming">მალე სხვა ენებიც დაემატება.</string>
+    <string name="settings_alarm_sound">მაღვიძარას ხმა</string>
+    <string name="settings_alarm_sound_current_format">მიმდინარე: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ ხმა მიუწვდომელია — გამოსასწორებლად ხელახლა აირჩიეთ.</string>
+    <string name="settings_alarm_sound_change">შეცვლა</string>
+    <string name="settings_alarm_sound_reselect">ხელახლა არჩევა</string>
+    <string name="settings_alarm_sound_reset">საწყისზე დაბრუნება</string>
+    <string name="settings_alarm_sound_test">მაღვიძარას ტესტი (3 წმ)</string>
+    <string name="settings_alarm_sound_default_name">ნაგულისხმევი მაღვიძარა</string>
+    <string name="settings_alarm_sound_custom_name">საკუთარი ხმა</string>
+    <string name="settings_sound_picker_title">აირჩიეთ მაღვიძარას ხმა</string>
+    <string name="settings_sound_picker_body">აირჩიეთ თქვენი მაღვიძარას ხმის წყარო.</string>
+    <string name="settings_sound_picker_system">სისტემის ზარის მელოდიები</string>
+    <string name="settings_sound_picker_file">ფაილი მოწყობილობიდან</string>
+    <string name="settings_sound_picker_select_title">აირჩიეთ მაღვიძარას ხმა</string>
+    <string name="settings_audio_routing">ხმის გამოტანა</string>
+    <string name="settings_ring_speaker_title">რეკვა დინამიკზეც, ყურსასმენთან ერთად</string>
+    <string name="settings_ring_speaker_subtitle">ტელეფონის დინამიკი ხმამაღლა დარჩება, როცა სადენიანი ან Bluetooth აუდიო არის დაკავშირებული.</string>
+    <string name="settings_escalating_title">დაიწყოს ჩუმად, გაიზარდოს სრულ ხმამდე</string>
+    <string name="settings_escalating_subtitle_format">ხმა თანდათან იზრდება %d წმ-ში, რათა ბუნებრივად გაიღვიძოთ</string>
+    <string name="settings_ramp_duration_format">ზრდის ხანგრძლივობა: %d წმ</string>
+    <string name="settings_ramp_15s">15 წმ</string>
+    <string name="settings_ramp_60s">60 წმ</string>
+    <string name="settings_alarm_duration">მაღვიძარას ხანგრძლივობა</string>
+    <string name="settings_alarm_duration_subtitle">რამდენ ხანს რეკავს მაღვიძარა ავტომატურად გაჩერებამდე.</string>
+    <string name="settings_alarm_duration_format">რეკავს: %d წთ</string>
+    <string name="settings_alarm_duration_min">1 წთ</string>
+    <string name="settings_alarm_duration_max">15 წთ</string>
+    <string name="settings_background_running">ფონური მუშაობა</string>
+    <string name="settings_battery_exemption">ბატარეის შეზღუდვის მოხსნა</string>
+    <string name="settings_battery_exempt_yes">შეუზღუდავი — მაღვიძარები საიმედოდ ჩაირთვება</string>
+    <string name="settings_battery_exempt_no">შეზღუდული — მაღვიძარა შეიძლება არ ჩაირთოს</string>
+    <string name="settings_battery_open">გახსნა</string>
+    <string name="settings_debug_logs">გამართვის ჟურნალები</string>
+    <string name="settings_debug_logs_subtitle">გააზიარეთ ჟურნალები მაღვიძარას პრობლემების დიაგნოსტიკისთვის.</string>
+    <string name="settings_debug_logs_app">აპის ჟურნალები</string>
+    <string name="settings_debug_logs_gps">GPS ჟურნალები</string>
+
+    <!-- About screen -->
+    <string name="about_title">შესახებ</string>
+    <string name="about_version_format">ვერსია %s</string>
+    <string name="about_privacy">კონფიდენციალურობის პოლიტიკა</string>
+    <string name="about_terms">გამოყენების პირობები</string>
+    <string name="about_licenses">ღია კოდის ლიცენზიები</string>
+    <string name="about_made_with_love">შექმნილია ♥-ით მგზავრებისთვის.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">მაღვიძარა დაყენებულია: %s</string>
+    <string name="snackbar_alarm_updated_format">მაღვიძარა განახლებულია: %s</string>
+    <string name="snackbar_no_recent_fix">ბოლო დროის მდებარეობა არ არის — სცადეთ ღია სივრცეში გადასვლა.</string>
+    <string name="snackbar_couldnt_read_location">თქვენი მდებარეობის წაკითხვა ვერ მოხერხდა.</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">ძიების დრო ამოიწურა — შეამოწმეთ კავშირი.</string>
+    <string name="error_no_internet">ინტერნეტ-კავშირი არ არის.</string>
+    <string name="error_too_many_requests">ძალიან ბევრი მოთხოვნაა — სცადეთ ცოტა ხანში.</string>
+    <string name="error_search_down">ძიების სერვისი გათიშულია — სცადეთ მალე ხელახლა.</string>
+    <string name="error_search_unavailable_format">ძიება მიუწვდომელია (%d).</string>
+    <string name="error_search_unavailable">ძიება მიუწვდომელია.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">სადგურის მაღვიძარას სერვისი</string>
+    <string name="notif_channel_service_desc">აჩვენებს თვალყურის დევნების სტატუსს</string>
+    <string name="notif_channel_alerts">სადგურის მაღვიძარას გაფრთხილებები</string>
+    <string name="notif_channel_alerts_desc">მაღალი პრიორიტეტის მაღვიძარას გაფრთხილებები</string>
+    <string name="notif_foreground_title">სადგურის მაღვიძარა</string>
+    <string name="notif_foreground_stop_all">ყველას შეჩერება</string>
+    <string name="notif_alert_title_format">სადგურზე ჩამოხვედით: %s</string>
+    <string name="notif_alert_body_default">თქვენ დანიშნულების ადგილზე ჩამოხვედით.</string>
+    <string name="notif_alert_body_reminder_format">შეხსენება: %s</string>
+    <string name="notif_alert_dismiss">გამორთვა</string>
+    <string name="notif_watchdog_title">GPS-ის ძიება…</string>
+    <string name="notif_watchdog_body_format">თვალყურის დევნება გრძელდება — ბოლო მდებარეობა %d წთ-ის წინ.</string>
+    <string name="notif_watchdog_default_body">თვალყურის დევნება გრძელდება — განახლდება, როცა მდებარეობა დაბრუნდება.</string>
+    <string name="notif_watchdog_location_off_title">მდებარეობა გამორთულია</string>
+    <string name="notif_watchdog_location_off_body">შეეხეთ მდებარეობის ჩასართავად — მანამდე მაღვიძარა პაუზაზეა.</string>
+    <string name="notif_audio_failure_title">მაღვიძარა უხმოდ ჩაირთო</string>
+    <string name="notif_audio_failure_body_format">აუდიოსისტემის შეცდომა (%s) — მხოლოდ ვიბრაცია.</string>
+    <string name="notif_boot_restart_title">საჭიროა ხელახლა გაშვება</string>
+    <string name="notif_boot_restart_body">გახსენით StationAlarm მაღვიძარების ხელახლა გასააქტიურებლად.</string>
+    <string name="notif_nearest_format">უახლოესი სადგური: %1$s — %2$s კმ</string>
+    <string name="notif_monitoring_count_format">თვალყურის დევნება: %d სადგური...</string>
+    <string name="notif_monitoring_default">სადგურებზე თვალყურის დევნება...</string>
+    <string name="notif_alarm_ringing_count_format">მაღვიძარა რეკავს — მიღწეული სადგურები: %d</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">საჭიროა განახლება</string>
+    <string name="force_update_body">მაღვიძარების საიმედო მუშაობისთვის საჭიროა StationAlarm-ის უფრო ახალი ვერსია. გასაგრძელებლად გთხოვთ, განაახლოთ.</string>
+    <string name="force_update_button">განახლება</string>
+    <string name="maintenance_default_body">სერვისი დროებით მიუწვდომელია. ვმუშაობთ ამაზე.</string>
+</resources>

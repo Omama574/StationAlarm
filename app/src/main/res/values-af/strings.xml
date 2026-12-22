@@ -1,0 +1,202 @@
+<resources>
+    <!-- Afrikaans (af) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Kanselleer</string>
+    <string name="common_remove">Verwyder</string>
+    <string name="common_back">Terug</string>
+    <string name="common_open_settings">Maak Instellings oop</string>
+    <string name="common_not_now">Nie nou nie</string>
+
+    <string name="tab_alarms">Wekkers</string>
+    <string name="tab_map">Kaart</string>
+    <string name="nav_menu">Kieslys</string>
+    <string name="nav_settings">Instellings</string>
+    <string name="nav_about">Oor</string>
+    <string name="nav_rate_us">Gradeer ons</string>
+    <string name="nav_share_app">Deel toep</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Liggingtoegang nodig</string>
+    <string name="permission_location_body">StationAlarm het liggingtoegang van „Laat heeltyd toe” nodig om jou wakker te maak en die wekker te laat lui wanneer jy naby jou bestemming kom, selfs wanneer die toep toe is of jou foon gesluit is.</string>
+    <string name="permission_location_steps">• Tik hieronder op „Instellings”\n• Tik op „Toestemmings”\n• Kies „Ligging”\n• Kies „Laat heeltyd toe”</string>
+    <string name="permission_notifications_title">Aktiveer kennisgewings</string>
+    <string name="permission_notifications_body">StationAlarm het kennisgewingtoestemming nodig om wekkers te wys terwyl jou foon gesluit is. Daarsonder kan die wekker stil in die agtergrond lui en sal jy jou halte misloop.</string>
+
+    <string name="gps_disabled_title">GPS is af</string>
+    <string name="gps_disabled_body">Laat StationAlarm asseblief toe om liggingdienste aan te skakel vir akkurate naspoor.</string>
+    <string name="gps_disabled_turn_on">Skakel GPS aan</string>
+
+    <string name="volume_low_title">Wekkervolume is laag</string>
+    <string name="volume_low_body">Jou wekkervolume is onder 50%. Verhoog dit nou sodat die wekker jou betroubaar wakker maak.</string>
+    <string name="volume_low_increase">Verhoog na maksimum</string>
+    <string name="volume_low_keep">Hou huidige</string>
+
+    <string name="battery_sheet_title">Hou wekkers betroubaar</string>
+    <string name="battery_sheet_body">Jy het pas ’n wekker gestel — kom ons maak seker dit maak jou werklik wakker. Sonder ’n batteryvrystelling kan Android StationAlarm laat slaap en jou wekker dalk laat of glad nie lui nie.</string>
+    <string name="battery_sheet_open">Maak instellings oop</string>
+    <string name="battery_sheet_skip">Slaan nou oor</string>
+    <string name="battery_sheet_dont_ask_again">Moenie weer vra nie</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Kyk na StationAlarm — ’n liggingsgebaseerde trein-/plekwekker-toep.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Deel StationAlarm</string>
+
+    <string name="home_search_placeholder">Soek stasie om wekker by te voeg…</string>
+    <string name="home_clear">Maak skoon</string>
+    <string name="home_hint_type_more">Tik minstens 2 karakters</string>
+    <string name="home_hint_no_stations">Geen stasies gevind nie</string>
+    <string name="home_empty_title">Nog geen wekkers nie</string>
+    <string name="home_empty_body">Soek hierbo na ’n stasie, of plaas ’n speld op die kaart.</string>
+    <string name="home_empty_open_map">Maak die kaart oop</string>
+    <string name="home_remove_title">Verwyder wekker?</string>
+    <string name="home_remove_body_format">Dit sal ophou om %s te monitor.</string>
+
+    <string name="card_badge_alarm">Wekker</string>
+    <string name="card_badge_notify">Kennisgewing</string>
+    <string name="card_badge_ringing">Lui</string>
+    <string name="card_badge_paused">Gepouseer</string>
+    <string name="card_alerts_within_format">Waarsku binne %s</string>
+    <string name="card_last_triggered_format">Laas geaktiveer: %s</string>
+    <string name="card_paused_body">Gepouseer — tik die skakelaar om te hervat</string>
+    <string name="card_locating">Soek tans ligging…</string>
+    <string name="card_reminder_format">„%s”</string>
+    <string name="card_action_edit">Wysig</string>
+    <string name="card_action_map">Kaart</string>
+    <string name="card_action_remove">Verwyder wekker</string>
+    <string name="card_action_rename">Hernoem wekker</string>
+    <string name="card_action_save_name">Stoor naam</string>
+    <string name="card_action_cancel_rename">Kanselleer hernoeming</string>
+
+    <string name="time_today_format">Vandag %s</string>
+    <string name="time_yesterday_format">Gister %s</string>
+
+    <string name="alarm_config_name_label">Wekkernaam</string>
+    <string name="alarm_config_default_name">Wekker</string>
+    <string name="alarm_config_section_distance">Waarskuafstand</string>
+    <string name="alarm_config_ring_when_within">Lui wanneer binne</string>
+    <string name="alarm_config_reminder_label">Herinneringsnota (opsioneel)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Wys herinnering wanneer wekker lui</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Word op die wekkerskerm en in die kennisgewing vertoon.</string>
+    <string name="alarm_config_section_alert_by">Waarsku via</string>
+    <string name="alarm_config_channel_notify">Kennisgewing</string>
+    <string name="alarm_config_channel_vibrate">Vibreer</string>
+    <string name="alarm_config_channel_sound">Klank</string>
+    <string name="alarm_config_set">Stel wekker</string>
+    <string name="alarm_config_update">Dateer wekker op</string>
+
+    <string name="map_search_placeholder">Soek ’n plek, landmerk, adres…</string>
+    <string name="map_search_clear">Maak skoon</string>
+    <string name="map_search_attribution">Soektog deur LocationIQ.com</string>
+    <string name="map_my_location">My ligging</string>
+    <string name="map_pin_dropped_default">Geplaasde speld</string>
+    <string name="map_pin_loading_address">Laai tans adres...</string>
+    <string name="map_perimeter">Omtrek</string>
+    <string name="map_set_alarm">Stel wekker</string>
+    <string name="map_view_focus_radius_format">Waarskuradius: %s km</string>
+    <string name="map_hint_railway_station">Indië · Treinstasie</string>
+
+    <string name="alarm_screen_wake_up">Word wakker!</string>
+    <string name="alarm_screen_arrived_at">Aangekom by</string>
+    <string name="alarm_screen_dismiss">Stop</string>
+    <string name="alarm_screen_press_button_hint">Druk enige fisiese knoppie om te stop</string>
+    <string name="alarm_screen_default_destination">Bestemming</string>
+
+    <string name="settings_title">Instellings</string>
+    <string name="settings_distance_unit">Afstandeenheid</string>
+    <string name="settings_distance_km">Kilometer</string>
+    <string name="settings_distance_miles">Myl</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Stelselstandaard</string>
+    <string name="settings_theme_light">Lig</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_system">Stelselstandaard</string>
+    <string name="settings_language_more_coming">Meer tale kom binnekort.</string>
+    <string name="settings_alarm_sound">Wekkerklank</string>
+    <string name="settings_alarm_sound_current_format">Huidig: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Klank nie beskikbaar nie — kies weer om dit reg te maak.</string>
+    <string name="settings_alarm_sound_change">Verander</string>
+    <string name="settings_alarm_sound_reselect">Kies weer</string>
+    <string name="settings_alarm_sound_reset">Herstel</string>
+    <string name="settings_alarm_sound_test">Toets wekker (3 sek)</string>
+    <string name="settings_alarm_sound_default_name">Verstekwekker</string>
+    <string name="settings_alarm_sound_custom_name">Eie klank</string>
+    <string name="settings_sound_picker_title">Kies wekkerklank</string>
+    <string name="settings_sound_picker_body">Kies ’n bron vir jou wekkerklank.</string>
+    <string name="settings_sound_picker_system">Stelselluitone</string>
+    <string name="settings_sound_picker_file">Plaaslike lêer</string>
+    <string name="settings_sound_picker_select_title">Kies wekkerklank</string>
+    <string name="settings_audio_routing">Klankroetering</string>
+    <string name="settings_ring_speaker_title">Lui deur luidspreker met oorfone</string>
+    <string name="settings_ring_speaker_subtitle">Hou die foon se luidspreker hard wanneer bedrade of Bluetooth-oudio gekoppel is.</string>
+    <string name="settings_escalating_title">Begin sag, bou op tot volle volume</string>
+    <string name="settings_escalating_subtitle_format">Neem geleidelik toe oor %d sek sodat jy natuurlik wakker word</string>
+    <string name="settings_ramp_duration_format">Opbouduur: %d sek</string>
+    <string name="settings_ramp_15s">15 sek</string>
+    <string name="settings_ramp_60s">60 sek</string>
+    <string name="settings_alarm_duration">Wekkerduur</string>
+    <string name="settings_alarm_duration_subtitle">Hoe lank die wekker lui voordat dit outomaties stop.</string>
+    <string name="settings_alarm_duration_format">Lui vir: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Agtergrondwerking</string>
+    <string name="settings_battery_exemption">Batteryvrystelling</string>
+    <string name="settings_battery_exempt_yes">Onbeperk — wekkers sal betroubaar lui</string>
+    <string name="settings_battery_exempt_no">Beperk — wekkers kan gemis word</string>
+    <string name="settings_battery_open">Maak oop</string>
+    <string name="settings_debug_logs">Ontfoutlogboeke</string>
+    <string name="settings_debug_logs_subtitle">Deel logboeke om wekkerprobleme te diagnoseer.</string>
+    <string name="settings_debug_logs_app">Toeplogboeke</string>
+    <string name="settings_debug_logs_gps">GPS-logboeke</string>
+
+    <string name="about_title">Oor</string>
+    <string name="about_version_format">Weergawe %s</string>
+    <string name="about_privacy">Privaatheidsbeleid</string>
+    <string name="about_terms">Gebruiksvoorwaardes</string>
+    <string name="about_licenses">Oopbronlisensies</string>
+    <string name="about_made_with_love">Met ♥ gemaak vir reisigers.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Wekker gestel vir %s</string>
+    <string name="snackbar_alarm_updated_format">Wekker opgedateer vir %s</string>
+    <string name="snackbar_no_recent_fix">Geen onlangse liggingbepaling nie — probeer om na ’n oop area te beweeg.</string>
+    <string name="snackbar_couldnt_read_location">Kon nie jou ligging lees nie.</string>
+
+    <string name="error_search_timed_out">Soektog het uitgetel — kontroleer jou verbinding.</string>
+    <string name="error_no_internet">Geen internetverbinding nie.</string>
+    <string name="error_too_many_requests">Te veel versoeke — probeer oor ’n oomblik weer.</string>
+    <string name="error_search_down">Soekdiens is af — probeer binnekort weer.</string>
+    <string name="error_search_unavailable_format">Soektog nie beskikbaar nie (%d).</string>
+    <string name="error_search_unavailable">Soektog nie beskikbaar nie.</string>
+
+    <string name="notif_channel_service">Station Alarm-diens</string>
+    <string name="notif_channel_service_desc">Wys naspoorstatus</string>
+    <string name="notif_channel_alerts">Station Alarm-waarskuwings</string>
+    <string name="notif_channel_alerts_desc">Hoëprioriteit-wekkerwaarskuwings</string>
+    <string name="notif_foreground_title">Station Alarm</string>
+    <string name="notif_foreground_stop_all">Stop almal</string>
+    <string name="notif_alert_title_format">Stasie bereik: %s</string>
+    <string name="notif_alert_body_default">Jy het by jou bestemming aangekom.</string>
+    <string name="notif_alert_body_reminder_format">Herinnering: %s</string>
+    <string name="notif_alert_dismiss">Stop</string>
+    <string name="notif_watchdog_title">Soek tans GPS…</string>
+    <string name="notif_watchdog_body_format">Spoor steeds na — laaste ligging %d min gelede.</string>
+    <string name="notif_watchdog_default_body">Spoor steeds na — sal hervat sodra ’n ligging beskikbaar is.</string>
+    <string name="notif_watchdog_location_off_title">Ligging is af</string>
+    <string name="notif_watchdog_location_off_body">Tik om ligging aan te skakel — wekker is gepouseer tot dan.</string>
+    <string name="notif_audio_failure_title">Wekker het stil afgegaan</string>
+    <string name="notif_audio_failure_body_format">Klankstelselfout om %s — slegs vibrasie.</string>
+    <string name="notif_boot_restart_title">Herbegin nodig</string>
+    <string name="notif_boot_restart_body">Maak StationAlarm oop om jou wekkers weer aan te skakel.</string>
+    <string name="notif_nearest_format">Naaste stasie: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Stasies gemonitor: %d...</string>
+    <string name="notif_monitoring_default">Monitor tans stasies...</string>
+    <string name="notif_alarm_ringing_count_format">Wekker lui — stasies bereik: %d</string>
+
+    <string name="force_update_title">Opdatering vereis</string>
+    <string name="force_update_body">’n Nuwer weergawe van StationAlarm is nodig sodat wekkers betroubaar kan werk. Dateer asseblief op om voort te gaan.</string>
+    <string name="force_update_button">Dateer nou op</string>
+    <string name="maintenance_default_body">Diens tydelik nie beskikbaar nie. Ons werk daaraan.</string>
+</resources>

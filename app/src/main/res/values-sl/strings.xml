@@ -1,0 +1,202 @@
+<resources>
+    <!-- Slovenian (sl) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Prekliči</string>
+    <string name="common_remove">Odstrani</string>
+    <string name="common_back">Nazaj</string>
+    <string name="common_open_settings">Odpri nastavitve</string>
+    <string name="common_not_now">Ne zdaj</string>
+
+    <string name="tab_alarms">Alarmi</string>
+    <string name="tab_map">Zemljevid</string>
+    <string name="nav_menu">Meni</string>
+    <string name="nav_settings">Nastavitve</string>
+    <string name="nav_about">O aplikaciji</string>
+    <string name="nav_rate_us">Ocenite nas</string>
+    <string name="nav_share_app">Delite aplikacijo</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Potreben je dostop do lokacije</string>
+    <string name="permission_location_body">Aplikacija StationAlarm potrebuje dostop do lokacije „Dovoli ves čas“, da vas lahko zbudi in sproži alarm, ko se približate cilju, tudi ko je aplikacija zaprta ali je telefon zaklenjen.</string>
+    <string name="permission_location_steps">• Spodaj tapnite „Nastavitve“\n• Tapnite „Dovoljenja“\n• Izberite „Lokacija“\n• Izberite „Dovoli ves čas“</string>
+    <string name="permission_notifications_title">Omogočite obvestila</string>
+    <string name="permission_notifications_body">Aplikacija StationAlarm potrebuje dovoljenje za obvestila, da lahko prikaže alarme na zaklenjenem telefonu. Brez tega alarm morda zazvoni samo tiho v ozadju in zamudili boste svojo postajo.</string>
+
+    <string name="gps_disabled_title">GPS je izklopljen</string>
+    <string name="gps_disabled_body">Aplikaciji StationAlarm dovolite vklop lokacijskih storitev za natančno sledenje.</string>
+    <string name="gps_disabled_turn_on">Vklopi GPS</string>
+
+    <string name="volume_low_title">Glasnost alarma je nizka</string>
+    <string name="volume_low_body">Glasnost alarma je pod 50 %. Povečajte jo, da vas bo alarm zanesljivo zbudil.</string>
+    <string name="volume_low_increase">Povečaj na največjo</string>
+    <string name="volume_low_keep">Obdrži trenutno</string>
+
+    <string name="battery_sheet_title">Zanesljivi alarmi</string>
+    <string name="battery_sheet_body">Pravkar ste nastavili alarm — poskrbimo, da vas bo res zbudil. Brez izjeme pri optimizaciji baterije lahko Android uspava aplikacijo StationAlarm, alarm pa lahko zazvoni pozno ali sploh ne.</string>
+    <string name="battery_sheet_open">Odpri nastavitve</string>
+    <string name="battery_sheet_skip">Zdaj preskoči</string>
+    <string name="battery_sheet_dont_ask_again">Ne sprašuj več</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Preizkusite StationAlarm — alarm glede na lokacijo za vlake in druge kraje.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Delite StationAlarm</string>
+
+    <string name="home_search_placeholder">Poiščite postajo za dodajanje alarma…</string>
+    <string name="home_clear">Počisti</string>
+    <string name="home_hint_type_more">Vnesite vsaj 2 znaka</string>
+    <string name="home_hint_no_stations">Ni najdenih postaj</string>
+    <string name="home_empty_title">Še ni alarmov</string>
+    <string name="home_empty_body">Zgoraj poiščite postajo ali na zemljevid pripnite buciko.</string>
+    <string name="home_empty_open_map">Odpri zemljevid</string>
+    <string name="home_remove_title">Želite odstraniti alarm?</string>
+    <string name="home_remove_body_format">S tem se ustavi spremljanje: %s.</string>
+
+    <string name="card_badge_alarm">Alarm</string>
+    <string name="card_badge_notify">Obvestilo</string>
+    <string name="card_badge_ringing">Zvoni</string>
+    <string name="card_badge_paused">Začasno ustavljen</string>
+    <string name="card_alerts_within_format">Opozorilo na razdalji %s</string>
+    <string name="card_last_triggered_format">Nazadnje sproženo: %s</string>
+    <string name="card_paused_body">Začasno ustavljeno — za nadaljevanje vklopite stikalo</string>
+    <string name="card_locating">Iskanje lokacije…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Uredi</string>
+    <string name="card_action_map">Zemljevid</string>
+    <string name="card_action_remove">Odstrani alarm</string>
+    <string name="card_action_rename">Preimenuj alarm</string>
+    <string name="card_action_save_name">Shrani ime</string>
+    <string name="card_action_cancel_rename">Prekliči preimenovanje</string>
+
+    <string name="time_today_format">Danes %s</string>
+    <string name="time_yesterday_format">Včeraj %s</string>
+
+    <string name="alarm_config_name_label">Ime alarma</string>
+    <string name="alarm_config_default_name">Alarm</string>
+    <string name="alarm_config_section_distance">Razdalja opozorila</string>
+    <string name="alarm_config_ring_when_within">Zazvoni na razdalji</string>
+    <string name="alarm_config_reminder_label">Opomnik (neobvezno)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Pokaži opomnik ob sprožitvi alarma</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Prikazano na zaslonu alarma in v obvestilu.</string>
+    <string name="alarm_config_section_alert_by">Način opozarjanja</string>
+    <string name="alarm_config_channel_notify">Obvestilo</string>
+    <string name="alarm_config_channel_vibrate">Vibriranje</string>
+    <string name="alarm_config_channel_sound">Zvok</string>
+    <string name="alarm_config_set">Nastavi alarm</string>
+    <string name="alarm_config_update">Posodobi alarm</string>
+
+    <string name="map_search_placeholder">Iskanje kraja, znamenitosti, naslova…</string>
+    <string name="map_search_clear">Počisti</string>
+    <string name="map_search_attribution">Iskanje omogoča LocationIQ.com</string>
+    <string name="map_my_location">Moja lokacija</string>
+    <string name="map_pin_dropped_default">Pripeta bucika</string>
+    <string name="map_pin_loading_address">Nalaganje naslova…</string>
+    <string name="map_perimeter">Območje</string>
+    <string name="map_set_alarm">Nastavi alarm</string>
+    <string name="map_view_focus_radius_format">Polmer opozorila: %s km</string>
+    <string name="map_hint_railway_station">Indija · Železniška postaja</string>
+
+    <string name="alarm_screen_wake_up">Zbudite se!</string>
+    <string name="alarm_screen_arrived_at">Prispeli ste</string>
+    <string name="alarm_screen_dismiss">Ustavi</string>
+    <string name="alarm_screen_press_button_hint">Pritisnite katero koli fizično tipko, da ustavite alarm</string>
+    <string name="alarm_screen_default_destination">Cilj</string>
+
+    <string name="settings_title">Nastavitve</string>
+    <string name="settings_distance_unit">Enota razdalje</string>
+    <string name="settings_distance_km">Kilometri</string>
+    <string name="settings_distance_miles">Milje</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Privzeto sistemsko</string>
+    <string name="settings_theme_light">Svetla</string>
+    <string name="settings_theme_dark">Temna</string>
+    <string name="settings_language">Jezik</string>
+    <string name="settings_language_system">Privzeto sistemsko</string>
+    <string name="settings_language_more_coming">Več jezikov bo na voljo kmalu.</string>
+    <string name="settings_alarm_sound">Zvok alarma</string>
+    <string name="settings_alarm_sound_current_format">Trenutni: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Zvok ni na voljo — za popravilo ga izberite znova.</string>
+    <string name="settings_alarm_sound_change">Spremeni</string>
+    <string name="settings_alarm_sound_reselect">Izberi znova</string>
+    <string name="settings_alarm_sound_reset">Ponastavi</string>
+    <string name="settings_alarm_sound_test">Preizkus alarma (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Privzeti alarm</string>
+    <string name="settings_alarm_sound_custom_name">Zvok po meri</string>
+    <string name="settings_sound_picker_title">Izbira zvoka alarma</string>
+    <string name="settings_sound_picker_body">Izberite vir zvoka alarma.</string>
+    <string name="settings_sound_picker_system">Sistemski zvonjenji</string>
+    <string name="settings_sound_picker_file">Lokalna datoteka</string>
+    <string name="settings_sound_picker_select_title">Izberite zvok alarma</string>
+    <string name="settings_audio_routing">Izhod zvoka</string>
+    <string name="settings_ring_speaker_title">Zvonjenje na zvočniku tudi s slušalkami</string>
+    <string name="settings_ring_speaker_subtitle">Zvočnik telefona ostane glasen, tudi ko je priključena žična ali Bluetooth zvočna naprava.</string>
+    <string name="settings_escalating_title">Začni tiho, povečuj do polne glasnosti</string>
+    <string name="settings_escalating_subtitle_format">Glasnost se postopoma povečuje %d s, da se zbudite naravno</string>
+    <string name="settings_ramp_duration_format">Trajanje povečevanja: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Trajanje alarma</string>
+    <string name="settings_alarm_duration_subtitle">Kako dolgo alarm zvoni, preden se samodejno ustavi.</string>
+    <string name="settings_alarm_duration_format">Zvoni: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Delovanje v ozadju</string>
+    <string name="settings_battery_exemption">Izjema pri optimizaciji baterije</string>
+    <string name="settings_battery_exempt_yes">Neomejeno — alarmi bodo zanesljivo zvonili</string>
+    <string name="settings_battery_exempt_no">Omejeno — alarmi lahko izostanejo</string>
+    <string name="settings_battery_open">Odpri</string>
+    <string name="settings_debug_logs">Dnevniki za odpravljanje napak</string>
+    <string name="settings_debug_logs_subtitle">Delite dnevnike za diagnosticiranje težav z alarmom.</string>
+    <string name="settings_debug_logs_app">Dnevniki aplikacije</string>
+    <string name="settings_debug_logs_gps">Dnevniki GPS</string>
+
+    <string name="about_title">O aplikaciji</string>
+    <string name="about_version_format">Različica %s</string>
+    <string name="about_privacy">Pravilnik o zasebnosti</string>
+    <string name="about_terms">Pogoji uporabe</string>
+    <string name="about_licenses">Licence odprte kode</string>
+    <string name="about_made_with_love">Ustvarjeno z ♥ za popotnike.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Alarm nastavljen za: %s</string>
+    <string name="snackbar_alarm_updated_format">Alarm posodobljen za: %s</string>
+    <string name="snackbar_no_recent_fix">Ni nedavnega določanja lokacije — poskusite se premakniti na odprt prostor.</string>
+    <string name="snackbar_couldnt_read_location">Lokacije ni bilo mogoče prebrati.</string>
+
+    <string name="error_search_timed_out">Čas za iskanje je potekel — preverite povezavo.</string>
+    <string name="error_no_internet">Ni internetne povezave.</string>
+    <string name="error_too_many_requests">Preveč zahtev — poskusite znova čez trenutek.</string>
+    <string name="error_search_down">Storitev iskanja ne deluje — poskusite znova čez nekaj časa.</string>
+    <string name="error_search_unavailable_format">Iskanje ni na voljo (%d).</string>
+    <string name="error_search_unavailable">Iskanje ni na voljo.</string>
+
+    <string name="notif_channel_service">Storitev StationAlarm</string>
+    <string name="notif_channel_service_desc">Prikazuje stanje sledenja</string>
+    <string name="notif_channel_alerts">Opozorila StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Opozorila alarma z visoko prioriteto</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Ustavi vse</string>
+    <string name="notif_alert_title_format">Postaja dosežena: %s</string>
+    <string name="notif_alert_body_default">Prispeli ste na cilj.</string>
+    <string name="notif_alert_body_reminder_format">Opomnik: %s</string>
+    <string name="notif_alert_dismiss">Ustavi</string>
+    <string name="notif_watchdog_title">Iskanje GPS…</string>
+    <string name="notif_watchdog_body_format">Sledenje se nadaljuje — zadnja lokacija pred %d min.</string>
+    <string name="notif_watchdog_default_body">Sledenje se nadaljuje — nadaljevalo se bo, ko bo lokacija spet na voljo.</string>
+    <string name="notif_watchdog_location_off_title">Lokacija je izklopljena</string>
+    <string name="notif_watchdog_location_off_body">Tapnite za vklop lokacije — do takrat je alarm začasno ustavljen.</string>
+    <string name="notif_audio_failure_title">Alarm je zazvonil brez zvoka</string>
+    <string name="notif_audio_failure_body_format">Napaka zvočnega sistema ob %s — samo vibriranje.</string>
+    <string name="notif_boot_restart_title">Potreben je ponovni zagon</string>
+    <string name="notif_boot_restart_body">Odprite StationAlarm in znova vklopite svoje alarme.</string>
+    <string name="notif_nearest_format">Najbližja postaja: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Spremljane postaje: %d…</string>
+    <string name="notif_monitoring_default">Spremljanje postaj…</string>
+    <string name="notif_alarm_ringing_count_format">Alarm zvoni — dosežene postaje: %d</string>
+
+    <string name="force_update_title">Potrebna je posodobitev</string>
+    <string name="force_update_body">Za zanesljivo delovanje alarmov je potrebna novejša različica aplikacije StationAlarm. Za nadaljevanje posodobite.</string>
+    <string name="force_update_button">Posodobi zdaj</string>
+    <string name="maintenance_default_body">Storitev je začasno nedosegljiva. Delamo na tem.</string>
+</resources>

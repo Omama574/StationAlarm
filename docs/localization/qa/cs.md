@@ -1,0 +1,6 @@
+# Czech (cs) — QA notes
+Confidence: High
+Register: formal "vy" (vykání)   Script/direction: Latin, LTR
+Android terms used: Settings = "Nastavení", Permissions = "Oprávnění", Location = "Poloha", "Allow all the time" = "Povolit po celou dobu", Notifications = "oznámení", Unrestricted = "Bez omezení" (Android may show "Neomezeno" on some versions). "alarm" is rendered as "budík" throughout; "alert/notify" as "upozornění/oznámení".
+Needs human review (key — why): permission_location_steps — exact Android 'Allow all the time' label varies by Android version ("Povolit po celou dobu" vs "Povolit vždy"); battery_sheet_body / settings_battery_exemption — "výjimka z optimalizace baterie" is a descriptive phrase, not a fixed Android label; alarm_screen_arrived_at — rendered as "Jste na místě" (station name shown below it) to avoid a case problem; notif_channel_* / notif_foreground_title — source "Station Alarm" rendered with the brand "StationAlarm".
+Layout risks: card_alerts_within_format ("Upozornění do vzdálenosti %s"), settings_ring_speaker_subtitle, permission_location_body and settings_escalating_subtitle_format are longer than English; settings_theme_system / settings_language_system use the short "Podle systému".

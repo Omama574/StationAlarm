@@ -1,0 +1,202 @@
+<resources>
+    <!-- Chinese, Simplified (zh-CN) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">取消</string>
+    <string name="common_remove">移除</string>
+    <string name="common_back">返回</string>
+    <string name="common_open_settings">打开设置</string>
+    <string name="common_not_now">暂不</string>
+
+    <string name="tab_alarms">闹钟</string>
+    <string name="tab_map">地图</string>
+    <string name="nav_menu">菜单</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_about">关于</string>
+    <string name="nav_rate_us">给我们评分</string>
+    <string name="nav_share_app">分享应用</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">需要位置信息权限</string>
+    <string name="permission_location_body">StationAlarm 需要“始终允许”的位置信息权限，这样在应用已关闭或手机已锁屏时，您接近目的地后仍能被叫醒并听到闹钟响起。</string>
+    <string name="permission_location_steps">• 点按下方的“设置”\n• 点按“权限”\n• 选择“位置信息”\n• 选择“始终允许”</string>
+    <string name="permission_notifications_title">开启通知</string>
+    <string name="permission_notifications_body">StationAlarm 需要通知权限，才能在手机锁屏时显示闹钟。如果没有此权限，闹钟可能在后台无声响起，导致您错过下车的站点。</string>
+
+    <string name="gps_disabled_title">GPS 已关闭</string>
+    <string name="gps_disabled_body">请允许 StationAlarm 开启位置信息服务，以便精确追踪。</string>
+    <string name="gps_disabled_turn_on">开启 GPS</string>
+
+    <string name="volume_low_title">闹钟音量过低</string>
+    <string name="volume_low_body">您的闹钟音量低于 50%。请立即调高，以确保闹钟能可靠地叫醒您。</string>
+    <string name="volume_low_increase">调到最大</string>
+    <string name="volume_low_keep">保持当前</string>
+
+    <string name="battery_sheet_title">确保闹钟可靠响起</string>
+    <string name="battery_sheet_body">您刚刚设置了闹钟——请确保它真的能叫醒您。如果没有电池优化豁免，Android 可能会让 StationAlarm 进入休眠，导致闹钟延迟响起，甚至完全不响。</string>
+    <string name="battery_sheet_open">打开设置</string>
+    <string name="battery_sheet_skip">暂时跳过</string>
+    <string name="battery_sheet_dont_ask_again">不再询问</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">来看看 StationAlarm——一款基于位置的列车/地点闹钟应用。\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">分享 StationAlarm</string>
+
+    <string name="home_search_placeholder">搜索车站以添加闹钟…</string>
+    <string name="home_clear">清除</string>
+    <string name="home_hint_type_more">请至少输入 2 个字符</string>
+    <string name="home_hint_no_stations">未找到车站</string>
+    <string name="home_empty_title">还没有闹钟</string>
+    <string name="home_empty_body">在上方搜索车站，或在地图上放置图钉。</string>
+    <string name="home_empty_open_map">打开地图</string>
+    <string name="home_remove_title">移除闹钟？</string>
+    <string name="home_remove_body_format">这将停止监控%s。</string>
+
+    <string name="card_badge_alarm">闹钟</string>
+    <string name="card_badge_notify">通知</string>
+    <string name="card_badge_ringing">响铃中</string>
+    <string name="card_badge_paused">已暂停</string>
+    <string name="card_alerts_within_format">%s 内提醒</string>
+    <string name="card_last_triggered_format">上次触发：%s</string>
+    <string name="card_paused_body">已暂停——打开开关即可恢复</string>
+    <string name="card_locating">定位中…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">编辑</string>
+    <string name="card_action_map">地图</string>
+    <string name="card_action_remove">移除闹钟</string>
+    <string name="card_action_rename">重命名闹钟</string>
+    <string name="card_action_save_name">保存名称</string>
+    <string name="card_action_cancel_rename">取消重命名</string>
+
+    <string name="time_today_format">今天 %s</string>
+    <string name="time_yesterday_format">昨天 %s</string>
+
+    <string name="alarm_config_name_label">闹钟名称</string>
+    <string name="alarm_config_default_name">闹钟</string>
+    <string name="alarm_config_section_distance">提醒距离</string>
+    <string name="alarm_config_ring_when_within">进入以下距离时响铃</string>
+    <string name="alarm_config_reminder_label">提醒备注（可选）</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">闹钟响起时显示提醒</string>
+    <string name="alarm_config_reminder_toggle_subtitle">显示在闹钟界面和通知中。</string>
+    <string name="alarm_config_section_alert_by">提醒方式</string>
+    <string name="alarm_config_channel_notify">通知</string>
+    <string name="alarm_config_channel_vibrate">振动</string>
+    <string name="alarm_config_channel_sound">声音</string>
+    <string name="alarm_config_set">设置闹钟</string>
+    <string name="alarm_config_update">更新闹钟</string>
+
+    <string name="map_search_placeholder">搜索地点、地标、地址…</string>
+    <string name="map_search_clear">清除</string>
+    <string name="map_search_attribution">搜索服务由 LocationIQ.com 提供</string>
+    <string name="map_my_location">我的位置</string>
+    <string name="map_pin_dropped_default">放置的图钉</string>
+    <string name="map_pin_loading_address">正在加载地址…</string>
+    <string name="map_perimeter">范围</string>
+    <string name="map_set_alarm">设置闹钟</string>
+    <string name="map_view_focus_radius_format">提醒半径：%s 公里</string>
+    <string name="map_hint_railway_station">印度 · 火车站</string>
+
+    <string name="alarm_screen_wake_up">快醒醒！</string>
+    <string name="alarm_screen_arrived_at">已到达</string>
+    <string name="alarm_screen_dismiss">关闭</string>
+    <string name="alarm_screen_press_button_hint">按任意实体按键即可关闭</string>
+    <string name="alarm_screen_default_destination">目的地</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_distance_unit">距离单位</string>
+    <string name="settings_distance_km">公里</string>
+    <string name="settings_distance_miles">英里</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_system">系统默认</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_language_system">系统默认</string>
+    <string name="settings_language_more_coming">更多语言即将推出。</string>
+    <string name="settings_alarm_sound">闹钟铃声</string>
+    <string name="settings_alarm_sound_current_format">当前：%s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ 铃声不可用——请重新选择以修复。</string>
+    <string name="settings_alarm_sound_change">更改</string>
+    <string name="settings_alarm_sound_reselect">重新选择</string>
+    <string name="settings_alarm_sound_reset">重置</string>
+    <string name="settings_alarm_sound_test">测试闹钟（3 秒）</string>
+    <string name="settings_alarm_sound_default_name">默认闹钟</string>
+    <string name="settings_alarm_sound_custom_name">自定义铃声</string>
+    <string name="settings_sound_picker_title">选择闹钟铃声</string>
+    <string name="settings_sound_picker_body">请选择闹钟铃声的来源。</string>
+    <string name="settings_sound_picker_system">系统铃声</string>
+    <string name="settings_sound_picker_file">本地文件</string>
+    <string name="settings_sound_picker_select_title">选择闹钟铃声</string>
+    <string name="settings_audio_routing">音频输出</string>
+    <string name="settings_ring_speaker_title">连接耳机时仍用扬声器响铃</string>
+    <string name="settings_ring_speaker_subtitle">连接有线或蓝牙音频设备时，保持手机扬声器大声播放。</string>
+    <string name="settings_escalating_title">由轻到响，逐渐增至最大音量</string>
+    <string name="settings_escalating_subtitle_format">在 %d 秒内逐渐增大音量，让您自然醒来</string>
+    <string name="settings_ramp_duration_format">渐强时长：%d 秒</string>
+    <string name="settings_ramp_15s">15 秒</string>
+    <string name="settings_ramp_60s">60 秒</string>
+    <string name="settings_alarm_duration">响铃时长</string>
+    <string name="settings_alarm_duration_subtitle">闹钟自动停止前的响铃时间。</string>
+    <string name="settings_alarm_duration_format">持续响铃：%d 分钟</string>
+    <string name="settings_alarm_duration_min">1 分钟</string>
+    <string name="settings_alarm_duration_max">15 分钟</string>
+    <string name="settings_background_running">后台运行</string>
+    <string name="settings_battery_exemption">电池优化豁免</string>
+    <string name="settings_battery_exempt_yes">不受限制——闹钟将可靠响起</string>
+    <string name="settings_battery_exempt_no">受限制——可能错过闹钟</string>
+    <string name="settings_battery_open">打开</string>
+    <string name="settings_debug_logs">调试日志</string>
+    <string name="settings_debug_logs_subtitle">分享日志以排查闹钟问题。</string>
+    <string name="settings_debug_logs_app">应用日志</string>
+    <string name="settings_debug_logs_gps">GPS 日志</string>
+
+    <string name="about_title">关于</string>
+    <string name="about_version_format">版本 %s</string>
+    <string name="about_privacy">隐私政策</string>
+    <string name="about_terms">使用条款</string>
+    <string name="about_licenses">开源许可</string>
+    <string name="about_made_with_love">怀着 ♥ 为旅行者倾心打造。</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">已为%s设置闹钟</string>
+    <string name="snackbar_alarm_updated_format">已更新%s的闹钟</string>
+    <string name="snackbar_no_recent_fix">近期没有定位信息——请移动到开阔区域。</string>
+    <string name="snackbar_couldnt_read_location">无法获取您的位置。</string>
+
+    <string name="error_search_timed_out">搜索超时——请检查网络连接。</string>
+    <string name="error_no_internet">无网络连接。</string>
+    <string name="error_too_many_requests">请求过于频繁——请稍后再试。</string>
+    <string name="error_search_down">搜索服务暂时不可用——请稍后再试。</string>
+    <string name="error_search_unavailable_format">搜索不可用（%d）。</string>
+    <string name="error_search_unavailable">搜索不可用。</string>
+
+    <string name="notif_channel_service">StationAlarm 服务</string>
+    <string name="notif_channel_service_desc">显示追踪状态</string>
+    <string name="notif_channel_alerts">StationAlarm 提醒</string>
+    <string name="notif_channel_alerts_desc">高优先级闹钟提醒</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">全部停止</string>
+    <string name="notif_alert_title_format">已到站：%s</string>
+    <string name="notif_alert_body_default">您已到达目的地。</string>
+    <string name="notif_alert_body_reminder_format">提醒：%s</string>
+    <string name="notif_alert_dismiss">关闭</string>
+    <string name="notif_watchdog_title">正在搜索 GPS…</string>
+    <string name="notif_watchdog_body_format">仍在追踪——上次定位在 %d 分钟前。</string>
+    <string name="notif_watchdog_default_body">仍在追踪——重新获得定位后将继续。</string>
+    <string name="notif_watchdog_location_off_title">位置信息已关闭</string>
+    <string name="notif_watchdog_location_off_body">点按以开启位置信息——在此之前闹钟已暂停。</string>
+    <string name="notif_audio_failure_title">闹钟已触发但没有声音</string>
+    <string name="notif_audio_failure_body_format">音频系统于 %s 出错——仅振动。</string>
+    <string name="notif_boot_restart_title">需要重新启动</string>
+    <string name="notif_boot_restart_body">请打开 StationAlarm，重新启用您的闹钟。</string>
+    <string name="notif_nearest_format">最近的车站：%1$s——%2$s 公里</string>
+    <string name="notif_monitoring_count_format">正在监控 %d 个车站…</string>
+    <string name="notif_monitoring_default">正在监控车站…</string>
+    <string name="notif_alarm_ringing_count_format">闹钟响铃——已到达 %d 个车站</string>
+
+    <string name="force_update_title">需要更新</string>
+    <string name="force_update_body">需要更新到较新版本的 StationAlarm，才能确保闹钟持续可靠运行。请更新后继续使用。</string>
+    <string name="force_update_button">立即更新</string>
+    <string name="maintenance_default_body">服务暂时不可用，我们正在处理。</string>
+</resources>

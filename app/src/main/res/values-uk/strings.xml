@@ -1,0 +1,202 @@
+<resources>
+    <!-- Ukrainian (uk) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Скасувати</string>
+    <string name="common_remove">Видалити</string>
+    <string name="common_back">Назад</string>
+    <string name="common_open_settings">Відкрити налаштування</string>
+    <string name="common_not_now">Не зараз</string>
+
+    <string name="tab_alarms">Будильники</string>
+    <string name="tab_map">Карта</string>
+    <string name="nav_menu">Меню</string>
+    <string name="nav_settings">Налаштування</string>
+    <string name="nav_about">Про додаток</string>
+    <string name="nav_rate_us">Оцінити додаток</string>
+    <string name="nav_share_app">Поділитися додатком</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Потрібен доступ до місцезнаходження</string>
+    <string name="permission_location_body">StationAlarm потрібен доступ до місцезнаходження «Дозволити постійно», щоб розбудити вас і подати сигнал, коли ви наблизитеся до пункту призначення, навіть якщо додаток закрито або телефон заблоковано.</string>
+    <string name="permission_location_steps">• Натисніть «Налаштування» нижче\n• Натисніть «Дозволи»\n• Виберіть «Місцезнаходження»\n• Виберіть «Дозволити постійно»</string>
+    <string name="permission_notifications_title">Увімкніть сповіщення</string>
+    <string name="permission_notifications_body">StationAlarm потрібен дозвіл на сповіщення, щоб показувати будильники на заблокованому телефоні. Без нього будильник може спрацювати без звуку у фоновому режимі, і ви проґавите свою зупинку.</string>
+
+    <string name="gps_disabled_title">GPS вимкнено</string>
+    <string name="gps_disabled_body">Будь ласка, дозвольте StationAlarm увімкнути служби геолокації для точного відстеження.</string>
+    <string name="gps_disabled_turn_on">Увімкнути GPS</string>
+
+    <string name="volume_low_title">Низька гучність будильника</string>
+    <string name="volume_low_body">Гучність будильника нижча за 50%. Збільште її зараз, щоб будильник надійно вас розбудив.</string>
+    <string name="volume_low_increase">Збільшити до максимуму</string>
+    <string name="volume_low_keep">Залишити як є</string>
+
+    <string name="battery_sheet_title">Надійна робота будильників</string>
+    <string name="battery_sheet_body">Ви щойно налаштували будильник — переконаймося, що він справді вас розбудить. Без виключення з оптимізації батареї Android може перевести StationAlarm у сплячий режим, і будильник спрацює із запізненням або взагалі не спрацює.</string>
+    <string name="battery_sheet_open">Відкрити налаштування</string>
+    <string name="battery_sheet_skip">Пропустити</string>
+    <string name="battery_sheet_dont_ask_again">Більше не питати</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Спробуйте StationAlarm — додаток-будильник для поїздів і місць на основі геолокації.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Поділитися StationAlarm</string>
+
+    <string name="home_search_placeholder">Знайдіть станцію, щоб додати будильник…</string>
+    <string name="home_clear">Очистити</string>
+    <string name="home_hint_type_more">Введіть щонайменше 2 символи</string>
+    <string name="home_hint_no_stations">Станцій не знайдено</string>
+    <string name="home_empty_title">Будильників ще немає</string>
+    <string name="home_empty_body">Знайдіть станцію вище або поставте позначку на карті.</string>
+    <string name="home_empty_open_map">Відкрити карту</string>
+    <string name="home_remove_title">Видалити будильник?</string>
+    <string name="home_remove_body_format">Це зупинить відстеження: %s.</string>
+
+    <string name="card_badge_alarm">Будильник</string>
+    <string name="card_badge_notify">Сповіщення</string>
+    <string name="card_badge_ringing">Дзвенить</string>
+    <string name="card_badge_paused">Призупинено</string>
+    <string name="card_alerts_within_format">Спрацює в межах %s</string>
+    <string name="card_last_triggered_format">Останнє спрацювання: %s</string>
+    <string name="card_paused_body">Призупинено — увімкніть перемикач, щоб відновити</string>
+    <string name="card_locating">Визначення місцезнаходження…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">Змінити</string>
+    <string name="card_action_map">Карта</string>
+    <string name="card_action_remove">Видалити будильник</string>
+    <string name="card_action_rename">Перейменувати будильник</string>
+    <string name="card_action_save_name">Зберегти назву</string>
+    <string name="card_action_cancel_rename">Скасувати перейменування</string>
+
+    <string name="time_today_format">Сьогодні %s</string>
+    <string name="time_yesterday_format">Учора %s</string>
+
+    <string name="alarm_config_name_label">Назва будильника</string>
+    <string name="alarm_config_default_name">Будильник</string>
+    <string name="alarm_config_section_distance">Відстань спрацювання</string>
+    <string name="alarm_config_ring_when_within">Дзвонити, коли ближче ніж</string>
+    <string name="alarm_config_reminder_label">Нагадування (необов’язково)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Показувати нагадування, коли спрацьовує будильник</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Відображається на екрані будильника та в сповіщенні.</string>
+    <string name="alarm_config_section_alert_by">Спосіб сповіщення</string>
+    <string name="alarm_config_channel_notify">Сповіщення</string>
+    <string name="alarm_config_channel_vibrate">Вібрація</string>
+    <string name="alarm_config_channel_sound">Звук</string>
+    <string name="alarm_config_set">Встановити будильник</string>
+    <string name="alarm_config_update">Оновити будильник</string>
+
+    <string name="map_search_placeholder">Шукайте місце, орієнтир, адресу…</string>
+    <string name="map_search_clear">Очистити</string>
+    <string name="map_search_attribution">Пошук від LocationIQ.com</string>
+    <string name="map_my_location">Моє місцезнаходження</string>
+    <string name="map_pin_dropped_default">Позначка на карті</string>
+    <string name="map_pin_loading_address">Завантаження адреси…</string>
+    <string name="map_perimeter">Периметр</string>
+    <string name="map_set_alarm">Встановити будильник</string>
+    <string name="map_view_focus_radius_format">Радіус сповіщення: %s км</string>
+    <string name="map_hint_railway_station">Індія · Залізнична станція</string>
+
+    <string name="alarm_screen_wake_up">Прокидайтеся!</string>
+    <string name="alarm_screen_arrived_at">Ви прибули:</string>
+    <string name="alarm_screen_dismiss">Вимкнути</string>
+    <string name="alarm_screen_press_button_hint">Натисніть будь-яку фізичну кнопку, щоб вимкнути</string>
+    <string name="alarm_screen_default_destination">Пункт призначення</string>
+
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_distance_unit">Одиниця відстані</string>
+    <string name="settings_distance_km">Кілометри</string>
+    <string name="settings_distance_miles">Милі</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_system">Як у системі</string>
+    <string name="settings_theme_light">Світла</string>
+    <string name="settings_theme_dark">Темна</string>
+    <string name="settings_language">Мова</string>
+    <string name="settings_language_system">Як у системі</string>
+    <string name="settings_language_more_coming">Незабаром з’являться інші мови.</string>
+    <string name="settings_alarm_sound">Звук будильника</string>
+    <string name="settings_alarm_sound_current_format">Поточний: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Звук недоступний — виберіть знову, щоб виправити.</string>
+    <string name="settings_alarm_sound_change">Змінити</string>
+    <string name="settings_alarm_sound_reselect">Вибрати знову</string>
+    <string name="settings_alarm_sound_reset">Скинути</string>
+    <string name="settings_alarm_sound_test">Перевірити будильник (3 с)</string>
+    <string name="settings_alarm_sound_default_name">Стандартний будильник</string>
+    <string name="settings_alarm_sound_custom_name">Власний звук</string>
+    <string name="settings_sound_picker_title">Вибір звуку будильника</string>
+    <string name="settings_sound_picker_body">Виберіть джерело звуку будильника.</string>
+    <string name="settings_sound_picker_system">Системні мелодії</string>
+    <string name="settings_sound_picker_file">Локальний файл</string>
+    <string name="settings_sound_picker_select_title">Виберіть звук будильника</string>
+    <string name="settings_audio_routing">Вивід звуку</string>
+    <string name="settings_ring_speaker_title">Дзвінок через динамік і з навушниками</string>
+    <string name="settings_ring_speaker_subtitle">Залишати гучним динамік телефону, коли підключено дротові або Bluetooth-навушники.</string>
+    <string name="settings_escalating_title">Починати тихо, наростати до повної гучності</string>
+    <string name="settings_escalating_subtitle_format">Поступово посилюється протягом %d с, щоб ви прокинулися м’яко</string>
+    <string name="settings_ramp_duration_format">Тривалість наростання: %d с</string>
+    <string name="settings_ramp_15s">15 с</string>
+    <string name="settings_ramp_60s">60 с</string>
+    <string name="settings_alarm_duration">Тривалість сигналу</string>
+    <string name="settings_alarm_duration_subtitle">Як довго дзвенить будильник до автоматичного вимкнення.</string>
+    <string name="settings_alarm_duration_format">Дзвенить: %d хв</string>
+    <string name="settings_alarm_duration_min">1 хв</string>
+    <string name="settings_alarm_duration_max">15 хв</string>
+    <string name="settings_background_running">Робота у фоновому режимі</string>
+    <string name="settings_battery_exemption">Виняток з оптимізації батареї</string>
+    <string name="settings_battery_exempt_yes">Без обмежень — будильники спрацьовуватимуть надійно</string>
+    <string name="settings_battery_exempt_no">З обмеженнями — будильник може не спрацювати</string>
+    <string name="settings_battery_open">Відкрити</string>
+    <string name="settings_debug_logs">Журнали налагодження</string>
+    <string name="settings_debug_logs_subtitle">Надішліть журнали для діагностики проблем із будильником.</string>
+    <string name="settings_debug_logs_app">Журнали додатка</string>
+    <string name="settings_debug_logs_gps">Журнали GPS</string>
+
+    <string name="about_title">Про додаток</string>
+    <string name="about_version_format">Версія %s</string>
+    <string name="about_privacy">Політика конфіденційності</string>
+    <string name="about_terms">Умови використання</string>
+    <string name="about_licenses">Ліцензії відкритого коду</string>
+    <string name="about_made_with_love">Зроблено з ♥ для мандрівників.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Будильник встановлено для %s</string>
+    <string name="snackbar_alarm_updated_format">Будильник для %s оновлено</string>
+    <string name="snackbar_no_recent_fix">Немає свіжих даних про місцезнаходження — спробуйте вийти на відкрите місце.</string>
+    <string name="snackbar_couldnt_read_location">Не вдалося визначити ваше місцезнаходження.</string>
+
+    <string name="error_search_timed_out">Час очікування пошуку минув — перевірте з’єднання.</string>
+    <string name="error_no_internet">Немає підключення до інтернету.</string>
+    <string name="error_too_many_requests">Забагато запитів — спробуйте за мить.</string>
+    <string name="error_search_down">Служба пошуку не працює — спробуйте пізніше.</string>
+    <string name="error_search_unavailable_format">Пошук недоступний (%d).</string>
+    <string name="error_search_unavailable">Пошук недоступний.</string>
+
+    <string name="notif_channel_service">Служба StationAlarm</string>
+    <string name="notif_channel_service_desc">Показує стан відстеження</string>
+    <string name="notif_channel_alerts">Сигнали StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Сигнали будильника з високим пріоритетом</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Зупинити все</string>
+    <string name="notif_alert_title_format">Станцію досягнуто: %s</string>
+    <string name="notif_alert_body_default">Ви прибули до пункту призначення.</string>
+    <string name="notif_alert_body_reminder_format">Нагадування: %s</string>
+    <string name="notif_alert_dismiss">Вимкнути</string>
+    <string name="notif_watchdog_title">Пошук GPS…</string>
+    <string name="notif_watchdog_body_format">Відстеження триває — останнє визначення %d хв тому.</string>
+    <string name="notif_watchdog_default_body">Відстеження триває — відновиться, коли з’являться дані про місцезнаходження.</string>
+    <string name="notif_watchdog_location_off_title">Геолокацію вимкнено</string>
+    <string name="notif_watchdog_location_off_body">Торкніться, щоб увімкнути геолокацію — до того часу будильник призупинено.</string>
+    <string name="notif_audio_failure_title">Будильник спрацював без звуку</string>
+    <string name="notif_audio_failure_body_format">Помилка аудіосистеми о %s — лише вібрація.</string>
+    <string name="notif_boot_restart_title">Потрібен перезапуск</string>
+    <string name="notif_boot_restart_body">Відкрийте StationAlarm, щоб знову активувати будильники.</string>
+    <string name="notif_nearest_format">Найближча станція: %1$s — %2$s км</string>
+    <string name="notif_monitoring_count_format">Відстежується станцій: %d…</string>
+    <string name="notif_monitoring_default">Відстеження станцій…</string>
+    <string name="notif_alarm_ringing_count_format">Будильник дзвенить — досягнуто станцій: %d</string>
+
+    <string name="force_update_title">Потрібне оновлення</string>
+    <string name="force_update_body">Для надійної роботи будильників потрібна новіша версія StationAlarm. Оновіть додаток, щоб продовжити.</string>
+    <string name="force_update_button">Оновити зараз</string>
+    <string name="maintenance_default_body">Служба тимчасово недоступна. Ми вже працюємо над цим.</string>
+</resources>

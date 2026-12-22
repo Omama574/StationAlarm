@@ -1,0 +1,6 @@
+# Slovak (sk) — QA notes
+Confidence: High
+Register: formal "vy" (vykanie)   Script/direction: Latin, LTR
+Android terms used: Settings = "Nastavenia", Permissions = "Povolenia", Location = "Poloha", "Allow all the time" = "Povoliť po celý čas", Notifications = "upozornenia" (Android's Slovak label), Unrestricted = "Bez obmedzení", Restricted = "Obmedzené". "alarm" is rendered as "budík" throughout.
+Needs human review (key — why): permission_location_steps / permission_location_body — exact Android label for 'Allow all the time' differs by Android version ("Povoliť po celý čas" vs "Povoliť vždy"); card_badge_notify / alarm_config_section_distance — Slovak Android uses "upozornenie" for notifications, so "notify" and "alert" share one word (context separates them); battery_sheet_body / settings_battery_exemption — "výnimka z optimalizácie batérie" is descriptive, not a fixed Android label; alarm_screen_arrived_at — "Ste na mieste" (station name is shown below); notif_channel_* / notif_foreground_title — source "Station Alarm" rendered as the brand "StationAlarm".
+Layout risks: card_alerts_within_format ("Upozornenie do vzdialenosti %s"), settings_ring_speaker_subtitle, permission_location_body, settings_escalating_subtitle_format are longer than English.

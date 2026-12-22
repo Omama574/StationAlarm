@@ -1,0 +1,202 @@
+<resources>
+    <!-- Khmer (km) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">បោះបង់</string>
+    <string name="common_remove">លុបចេញ</string>
+    <string name="common_back">ត្រឡប់ក្រោយ</string>
+    <string name="common_open_settings">បើកការកំណត់</string>
+    <string name="common_not_now">មិនមែនពេលនេះ</string>
+
+    <string name="tab_alarms">ម៉ោងរោទិ៍</string>
+    <string name="tab_map">ផែនទី</string>
+    <string name="nav_menu">ម៉ឺនុយ</string>
+    <string name="nav_settings">ការកំណត់</string>
+    <string name="nav_about">អំពី</string>
+    <string name="nav_rate_us">វាយតម្លៃយើងខ្ញុំ</string>
+    <string name="nav_share_app">ចែករំលែកកម្មវិធី</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">ត្រូវការសិទ្ធិចូលប្រើទីតាំង</string>
+    <string name="permission_location_body">StationAlarm ត្រូវការសិទ្ធិចូលប្រើទីតាំង “អនុញ្ញាតគ្រប់ពេល” ដើម្បីដាស់អ្នក និងបន្លឺម៉ោងរោទិ៍ នៅពេលអ្នកមកដល់ជិតគោលដៅ ទោះបីជាកម្មវិធីបិទ ឬទូរសព្ទជាប់សោក៏ដោយ។</string>
+    <string name="permission_location_steps">• ចុច “ការកំណត់” ខាងក្រោម\n• ចុច “ការអនុញ្ញាត”\n• ជ្រើសរើស “ទីតាំង”\n• ជ្រើសរើស “អនុញ្ញាតគ្រប់ពេល”</string>
+    <string name="permission_notifications_title">បើកការជូនដំណឹង</string>
+    <string name="permission_notifications_body">StationAlarm ត្រូវការការអនុញ្ញាតជូនដំណឹង ដើម្បីបង្ហាញម៉ោងរោទិ៍ នៅពេលទូរសព្ទជាប់សោ។ បើគ្មានការអនុញ្ញាតនេះ ម៉ោងរោទិ៍អាចរោទិ៍ដោយគ្មានសំឡេងនៅផ្ទៃខាងក្រោយ ហើយអ្នកអាចខកខានចំណតដែលអ្នកត្រូវចុះ។</string>
+
+    <string name="gps_disabled_title">GPS ត្រូវបានបិទ</string>
+    <string name="gps_disabled_body">សូមអនុញ្ញាតឱ្យ StationAlarm បើកសេវាកម្មទីតាំង ដើម្បីតាមដានបានត្រឹមត្រូវ។</string>
+    <string name="gps_disabled_turn_on">បើក GPS</string>
+
+    <string name="volume_low_title">កម្រិតសំឡេងម៉ោងរោទិ៍ទាប</string>
+    <string name="volume_low_body">កម្រិតសំឡេងម៉ោងរោទិ៍របស់អ្នកទាបជាង 50%។ សូមបង្កើនឥឡូវនេះ ដើម្បីឱ្យម៉ោងរោទិ៍ដាស់អ្នកបានប្រាកដ។</string>
+    <string name="volume_low_increase">បង្កើនដល់អតិបរមា</string>
+    <string name="volume_low_keep">រក្សាកម្រិតបច្ចុប្បន្ន</string>
+
+    <string name="battery_sheet_title">ធ្វើឱ្យម៉ោងរោទិ៍ដំណើរការបានដោយទុកចិត្ត</string>
+    <string name="battery_sheet_body">អ្នកទើបតែកំណត់ម៉ោងរោទិ៍ — សូមប្រាកដថាវាដាស់អ្នកបានពិតប្រាកដ។ បើគ្មានការលើកលែងពីការបង្កើនប្រសិទ្ធភាពថ្ម Android អាចដាក់ StationAlarm ឱ្យដេក ហើយម៉ោងរោទិ៍របស់អ្នកអាចរោទិ៍យឺត ឬមិនរោទិ៍សោះ។</string>
+    <string name="battery_sheet_open">បើកការកំណត់</string>
+    <string name="battery_sheet_skip">រំលងសិន</string>
+    <string name="battery_sheet_dont_ask_again">កុំសួរម្ដងទៀត</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">សាកល្បង StationAlarm — កម្មវិធីម៉ោងរោទិ៍តាមទីតាំងសម្រាប់រថភ្លើង/ទីកន្លែង។\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">ចែករំលែក StationAlarm</string>
+
+    <string name="home_search_placeholder">ស្វែងរកស្ថានីដើម្បីបន្ថែមម៉ោងរោទិ៍…</string>
+    <string name="home_clear">សម្អាត</string>
+    <string name="home_hint_type_more">វាយបញ្ចូលយ៉ាងហោចណាស់ 2 តួអក្សរ</string>
+    <string name="home_hint_no_stations">រកមិនឃើញស្ថានីទេ</string>
+    <string name="home_empty_title">មិនទាន់មានម៉ោងរោទិ៍ទេ</string>
+    <string name="home_empty_body">ស្វែងរកស្ថានីខាងលើ ឬបោះម្ជុលនៅលើផែនទី។</string>
+    <string name="home_empty_open_map">បើកផែនទី</string>
+    <string name="home_remove_title">លុបម៉ោងរោទិ៍ចេញឬ?</string>
+    <string name="home_remove_body_format">វានឹងឈប់តាមដាន %s។</string>
+
+    <string name="card_badge_alarm">ម៉ោងរោទិ៍</string>
+    <string name="card_badge_notify">ជូនដំណឹង</string>
+    <string name="card_badge_ringing">កំពុងរោទិ៍</string>
+    <string name="card_badge_paused">ផ្អាក</string>
+    <string name="card_alerts_within_format">ជូនដំណឹងក្នុងចម្ងាយ %s</string>
+    <string name="card_last_triggered_format">ដំណើរការចុងក្រោយ៖ %s</string>
+    <string name="card_paused_body">ផ្អាក — បើកកុងតាក់ដើម្បីបន្ត</string>
+    <string name="card_locating">កំពុងកំណត់ទីតាំង…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">កែសម្រួល</string>
+    <string name="card_action_map">ផែនទី</string>
+    <string name="card_action_remove">លុបម៉ោងរោទិ៍</string>
+    <string name="card_action_rename">ប្តូរឈ្មោះម៉ោងរោទិ៍</string>
+    <string name="card_action_save_name">រក្សាទុកឈ្មោះ</string>
+    <string name="card_action_cancel_rename">បោះបង់ការប្តូរឈ្មោះ</string>
+
+    <string name="time_today_format">ថ្ងៃនេះ %s</string>
+    <string name="time_yesterday_format">ម្សិលមិញ %s</string>
+
+    <string name="alarm_config_name_label">ឈ្មោះម៉ោងរោទិ៍</string>
+    <string name="alarm_config_default_name">ម៉ោងរោទិ៍</string>
+    <string name="alarm_config_section_distance">ចម្ងាយជូនដំណឹង</string>
+    <string name="alarm_config_ring_when_within">រោទិ៍នៅពេលក្នុងចម្ងាយ</string>
+    <string name="alarm_config_reminder_label">កំណត់ចំណាំរំលឹក (ស្រេចចិត្ត)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">បង្ហាញការរំលឹកនៅពេលម៉ោងរោទិ៍ដំណើរការ</string>
+    <string name="alarm_config_reminder_toggle_subtitle">បង្ហាញនៅលើអេក្រង់ម៉ោងរោទិ៍ និងក្នុងការជូនដំណឹង។</string>
+    <string name="alarm_config_section_alert_by">ជូនដំណឹងតាមរយៈ</string>
+    <string name="alarm_config_channel_notify">ជូនដំណឹង</string>
+    <string name="alarm_config_channel_vibrate">ញ័រ</string>
+    <string name="alarm_config_channel_sound">សំឡេង</string>
+    <string name="alarm_config_set">កំណត់ម៉ោងរោទិ៍</string>
+    <string name="alarm_config_update">ធ្វើបច្ចុប្បន្នភាពម៉ោងរោទិ៍</string>
+
+    <string name="map_search_placeholder">ស្វែងរកទីកន្លែង ទីសម្គាល់ អាសយដ្ឋាន…</string>
+    <string name="map_search_clear">សម្អាត</string>
+    <string name="map_search_attribution">ស្វែងរកដោយ LocationIQ.com</string>
+    <string name="map_my_location">ទីតាំងរបស់ខ្ញុំ</string>
+    <string name="map_pin_dropped_default">ម្ជុលដែលបានបោះ</string>
+    <string name="map_pin_loading_address">កំពុងផ្ទុកអាសយដ្ឋាន…</string>
+    <string name="map_perimeter">បរិមាត្រ</string>
+    <string name="map_set_alarm">កំណត់ម៉ោងរោទិ៍</string>
+    <string name="map_view_focus_radius_format">កាំជូនដំណឹង៖ %s គ.ម</string>
+    <string name="map_hint_railway_station">ឥណ្ឌា · ស្ថានីរថភ្លើង</string>
+
+    <string name="alarm_screen_wake_up">ភ្ញាក់ឡើង!</string>
+    <string name="alarm_screen_arrived_at">បានមកដល់</string>
+    <string name="alarm_screen_dismiss">បិទ</string>
+    <string name="alarm_screen_press_button_hint">ចុចប៊ូតុងរូបវន្តណាមួយដើម្បីបិទ</string>
+    <string name="alarm_screen_default_destination">គោលដៅ</string>
+
+    <string name="settings_title">ការកំណត់</string>
+    <string name="settings_distance_unit">ឯកតាចម្ងាយ</string>
+    <string name="settings_distance_km">គីឡូម៉ែត្រ</string>
+    <string name="settings_distance_miles">ម៉ាយល៍</string>
+    <string name="settings_theme">រចនាប័ទ្ម</string>
+    <string name="settings_theme_system">លំនាំដើមរបស់ប្រព័ន្ធ</string>
+    <string name="settings_theme_light">ភ្លឺ</string>
+    <string name="settings_theme_dark">ងងឹត</string>
+    <string name="settings_language">ភាសា</string>
+    <string name="settings_language_system">លំនាំដើមរបស់ប្រព័ន្ធ</string>
+    <string name="settings_language_more_coming">ភាសាបន្ថែមទៀតនឹងមកដល់ឆាប់ៗនេះ។</string>
+    <string name="settings_alarm_sound">សំឡេងម៉ោងរោទិ៍</string>
+    <string name="settings_alarm_sound_current_format">បច្ចុប្បន្ន៖ %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ សំឡេងមិនអាចប្រើបាន — ជ្រើសរើសម្ដងទៀតដើម្បីកែ។</string>
+    <string name="settings_alarm_sound_change">ប្តូរ</string>
+    <string name="settings_alarm_sound_reselect">ជ្រើសរើសម្ដងទៀត</string>
+    <string name="settings_alarm_sound_reset">កំណត់ឡើងវិញ</string>
+    <string name="settings_alarm_sound_test">សាកល្បងម៉ោងរោទិ៍ (3 វិនាទី)</string>
+    <string name="settings_alarm_sound_default_name">ម៉ោងរោទិ៍លំនាំដើម</string>
+    <string name="settings_alarm_sound_custom_name">សំឡេងផ្ទាល់ខ្លួន</string>
+    <string name="settings_sound_picker_title">ជ្រើសរើសសំឡេងម៉ោងរោទិ៍</string>
+    <string name="settings_sound_picker_body">ជ្រើសរើសប្រភពសម្រាប់សំឡេងម៉ោងរោទិ៍របស់អ្នក។</string>
+    <string name="settings_sound_picker_system">សំឡេងរោទ៍របស់ប្រព័ន្ធ</string>
+    <string name="settings_sound_picker_file">ឯកសារក្នុងឧបករណ៍</string>
+    <string name="settings_sound_picker_select_title">ជ្រើសរើសសំឡេងម៉ោងរោទិ៍</string>
+    <string name="settings_audio_routing">ការបញ្ជូនសំឡេង</string>
+    <string name="settings_ring_speaker_title">បន្លឺតាមឧបករណ៍បំពងសំឡេង ទោះភ្ជាប់កាស</string>
+    <string name="settings_ring_speaker_subtitle">រក្សាឧបករណ៍បំពងសំឡេងរបស់ទូរសព្ទឱ្យខ្លាំង នៅពេលភ្ជាប់សំឡេងតាមខ្សែ ឬប៊្លូធូស។</string>
+    <string name="settings_escalating_title">ចាប់ផ្តើមស្ងាត់ រួចកើនដល់សំឡេងពេញ</string>
+    <string name="settings_escalating_subtitle_format">បង្កើនសំឡេងបន្តិចម្តងៗក្នុងរយៈពេល %d វិនាទី ដើម្បីឱ្យអ្នកភ្ញាក់ដោយធម្មជាតិ</string>
+    <string name="settings_ramp_duration_format">រយៈពេលបង្កើនសំឡេង៖ %d វិនាទី</string>
+    <string name="settings_ramp_15s">15 វិនាទី</string>
+    <string name="settings_ramp_60s">60 វិនាទី</string>
+    <string name="settings_alarm_duration">រយៈពេលម៉ោងរោទិ៍</string>
+    <string name="settings_alarm_duration_subtitle">រយៈពេលដែលម៉ោងរោទិ៍រោទិ៍មុនឈប់ដោយស្វ័យប្រវត្តិ។</string>
+    <string name="settings_alarm_duration_format">រោទិ៍រយៈពេល៖ %d នាទី</string>
+    <string name="settings_alarm_duration_min">1 នាទី</string>
+    <string name="settings_alarm_duration_max">15 នាទី</string>
+    <string name="settings_background_running">ដំណើរការនៅផ្ទៃខាងក្រោយ</string>
+    <string name="settings_battery_exemption">ការលើកលែងថ្ម</string>
+    <string name="settings_battery_exempt_yes">គ្មានការដាក់កម្រិត — ម៉ោងរោទិ៍នឹងរោទិ៍បានប្រាកដ</string>
+    <string name="settings_battery_exempt_no">មានការដាក់កម្រិត — ម៉ោងរោទិ៍អាចខកខាន</string>
+    <string name="settings_battery_open">បើក</string>
+    <string name="settings_debug_logs">កំណត់ហេតុបំបាត់កំហុស</string>
+    <string name="settings_debug_logs_subtitle">ចែករំលែកកំណត់ហេតុដើម្បីវិនិច្ឆ័យបញ្ហាម៉ោងរោទិ៍។</string>
+    <string name="settings_debug_logs_app">កំណត់ហេតុកម្មវិធី</string>
+    <string name="settings_debug_logs_gps">កំណត់ហេតុ GPS</string>
+
+    <string name="about_title">អំពី</string>
+    <string name="about_version_format">កំណែ %s</string>
+    <string name="about_privacy">គោលការណ៍ឯកជនភាព</string>
+    <string name="about_terms">លក្ខខណ្ឌប្រើប្រាស់</string>
+    <string name="about_licenses">អាជ្ញាប័ណ្ណកូដចំហ</string>
+    <string name="about_made_with_love">បង្កើតដោយ ♥ សម្រាប់អ្នកធ្វើដំណើរ។</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">បានកំណត់ម៉ោងរោទិ៍សម្រាប់ %s</string>
+    <string name="snackbar_alarm_updated_format">បានធ្វើបច្ចុប្បន្នភាពម៉ោងរោទិ៍សម្រាប់ %s</string>
+    <string name="snackbar_no_recent_fix">មិនមានទីតាំងថ្មីៗទេ — សូមសាកល្បងផ្លាស់ទីទៅកន្លែងបើកចំហ។</string>
+    <string name="snackbar_couldnt_read_location">មិនអាចអានទីតាំងរបស់អ្នកបានទេ។</string>
+
+    <string name="error_search_timed_out">ការស្វែងរកអស់ពេល — សូមពិនិត្យការតភ្ជាប់របស់អ្នក។</string>
+    <string name="error_no_internet">គ្មានការតភ្ជាប់អ៊ីនធឺណិតទេ។</string>
+    <string name="error_too_many_requests">សំណើច្រើនពេក — សូមព្យាយាមម្តងទៀតបន្តិចទៀត។</string>
+    <string name="error_search_down">សេវាកម្មស្វែងរកដាច់ — សូមព្យាយាមម្តងទៀតបន្តិចទៀត។</string>
+    <string name="error_search_unavailable_format">ការស្វែងរកមិនអាចប្រើបាន (%d)។</string>
+    <string name="error_search_unavailable">ការស្វែងរកមិនអាចប្រើបានទេ។</string>
+
+    <string name="notif_channel_service">សេវាកម្ម StationAlarm</string>
+    <string name="notif_channel_service_desc">បង្ហាញស្ថានភាពតាមដាន</string>
+    <string name="notif_channel_alerts">ការជូនដំណឹង StationAlarm</string>
+    <string name="notif_channel_alerts_desc">ការជូនដំណឹងម៉ោងរោទិ៍ដែលមានអាទិភាពខ្ពស់</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">បញ្ឈប់ទាំងអស់</string>
+    <string name="notif_alert_title_format">បានដល់ស្ថានី៖ %s</string>
+    <string name="notif_alert_body_default">អ្នកបានមកដល់គោលដៅរបស់អ្នកហើយ។</string>
+    <string name="notif_alert_body_reminder_format">ការរំលឹក៖ %s</string>
+    <string name="notif_alert_dismiss">បិទ</string>
+    <string name="notif_watchdog_title">កំពុងស្វែងរក GPS…</string>
+    <string name="notif_watchdog_body_format">នៅតែតាមដាន — ទីតាំងចុងក្រោយ %d នាទីមុន។</string>
+    <string name="notif_watchdog_default_body">នៅតែតាមដាន — នឹងបន្តនៅពេលមានទីតាំងវិញ។</string>
+    <string name="notif_watchdog_location_off_title">ទីតាំងត្រូវបានបិទ</string>
+    <string name="notif_watchdog_location_off_body">ចុចដើម្បីបើកទីតាំង — ម៉ោងរោទិ៍ត្រូវបានផ្អាករហូតដល់ពេលនោះ។</string>
+    <string name="notif_audio_failure_title">ម៉ោងរោទិ៍រោទិ៍ដោយគ្មានសំឡេង</string>
+    <string name="notif_audio_failure_body_format">កំហុសប្រព័ន្ធសំឡេងនៅ %s — ញ័រតែប៉ុណ្ណោះ។</string>
+    <string name="notif_boot_restart_title">ត្រូវការចាប់ផ្តើមឡើងវិញ</string>
+    <string name="notif_boot_restart_body">បើក StationAlarm ដើម្បីកំណត់ម៉ោងរោទិ៍របស់អ្នកឡើងវិញ។</string>
+    <string name="notif_nearest_format">ស្ថានីជិតបំផុត៖ %1$s — %2$s គ.ម</string>
+    <string name="notif_monitoring_count_format">កំពុងតាមដាន %d ស្ថានី…</string>
+    <string name="notif_monitoring_default">កំពុងតាមដានស្ថានី…</string>
+    <string name="notif_alarm_ringing_count_format">ម៉ោងរោទិ៍កំពុងរោទិ៍ — បានដល់ %d ស្ថានី</string>
+
+    <string name="force_update_title">ត្រូវការធ្វើបច្ចុប្បន្នភាព</string>
+    <string name="force_update_body">ត្រូវការ StationAlarm កំណែថ្មីជាងនេះ ដើម្បីឱ្យម៉ោងរោទិ៍ដំណើរការបានដោយទុកចិត្ត។ សូមធ្វើបច្ចុប្បន្នភាពដើម្បីបន្ត។</string>
+    <string name="force_update_button">ធ្វើបច្ចុប្បន្នភាពឥឡូវនេះ</string>
+    <string name="maintenance_default_body">សេវាកម្មមិនអាចប្រើបានជាបណ្ដោះអាសន្ន។ យើងកំពុងដោះស្រាយ។</string>
+</resources>

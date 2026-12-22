@@ -1,0 +1,202 @@
+<resources>
+    <!-- Thai (th) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">ยกเลิก</string>
+    <string name="common_remove">ลบ</string>
+    <string name="common_back">กลับ</string>
+    <string name="common_open_settings">เปิดการตั้งค่า</string>
+    <string name="common_not_now">ไม่ใช่ตอนนี้</string>
+
+    <string name="tab_alarms">นาฬิกาปลุก</string>
+    <string name="tab_map">แผนที่</string>
+    <string name="nav_menu">เมนู</string>
+    <string name="nav_settings">การตั้งค่า</string>
+    <string name="nav_about">เกี่ยวกับ</string>
+    <string name="nav_rate_us">ให้คะแนนเรา</string>
+    <string name="nav_share_app">แชร์แอป</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">ต้องการสิทธิ์เข้าถึงตำแหน่ง</string>
+    <string name="permission_location_body">StationAlarm ต้องการสิทธิ์เข้าถึงตำแหน่งแบบ “อนุญาตตลอดเวลา” เพื่อปลุกคุณและให้นาฬิกาปลุกดังเมื่อคุณเข้าใกล้ปลายทาง แม้จะปิดแอปหรือล็อกโทรศัพท์อยู่ก็ตาม</string>
+    <string name="permission_location_steps">• แตะ “การตั้งค่า” ด้านล่าง\n• แตะ “สิทธิ์”\n• เลือก “ตำแหน่ง”\n• เลือก “อนุญาตตลอดเวลา”</string>
+    <string name="permission_notifications_title">เปิดการแจ้งเตือน</string>
+    <string name="permission_notifications_body">StationAlarm ต้องใช้สิทธิ์การแจ้งเตือนเพื่อแสดงนาฬิกาปลุกขณะล็อกโทรศัพท์ หากไม่มีสิทธิ์นี้ นาฬิกาปลุกอาจทำงานโดยไม่มีเสียงอยู่เบื้องหลัง และคุณอาจพลาดจุดที่ต้องลง</string>
+
+    <string name="gps_disabled_title">GPS ปิดอยู่</string>
+    <string name="gps_disabled_body">กรุณาอนุญาตให้ StationAlarm เปิดบริการตำแหน่งเพื่อการติดตามที่แม่นยำ</string>
+    <string name="gps_disabled_turn_on">เปิด GPS</string>
+
+    <string name="volume_low_title">เสียงปลุกต่ำเกินไป</string>
+    <string name="volume_low_body">ระดับเสียงปลุกของคุณต่ำกว่า 50% โปรดเพิ่มระดับเสียงตอนนี้เพื่อให้ปลุกคุณตื่นได้อย่างแน่นอน</string>
+    <string name="volume_low_increase">เพิ่มเป็นสูงสุด</string>
+    <string name="volume_low_keep">คงระดับปัจจุบัน</string>
+
+    <string name="battery_sheet_title">ให้นาฬิกาปลุกทำงานได้อย่างเชื่อถือได้</string>
+    <string name="battery_sheet_body">คุณเพิ่งตั้งนาฬิกาปลุก มาตรวจสอบให้แน่ใจว่าปลุกคุณตื่นได้จริง หากไม่ได้ยกเว้นการเพิ่มประสิทธิภาพแบตเตอรี่ Android อาจสั่งให้ StationAlarm หยุดทำงานชั่วคราว ทำให้นาฬิกาปลุกดังช้าหรือไม่ดังเลย</string>
+    <string name="battery_sheet_open">เปิดการตั้งค่า</string>
+    <string name="battery_sheet_skip">ข้ามไปก่อน</string>
+    <string name="battery_sheet_dont_ask_again">ไม่ต้องถามอีก</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">ลองใช้ StationAlarm — แอปนาฬิกาปลุกตามตำแหน่งสำหรับรถไฟ/สถานที่\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">แชร์ StationAlarm</string>
+
+    <string name="home_search_placeholder">ค้นหาสถานีเพื่อเพิ่มนาฬิกาปลุก…</string>
+    <string name="home_clear">ล้าง</string>
+    <string name="home_hint_type_more">พิมพ์อย่างน้อย 2 ตัวอักษร</string>
+    <string name="home_hint_no_stations">ไม่พบสถานี</string>
+    <string name="home_empty_title">ยังไม่มีนาฬิกาปลุก</string>
+    <string name="home_empty_body">ค้นหาสถานีด้านบน หรือปักหมุดบนแผนที่</string>
+    <string name="home_empty_open_map">เปิดแผนที่</string>
+    <string name="home_remove_title">ลบนาฬิกาปลุกหรือไม่</string>
+    <string name="home_remove_body_format">การดำเนินการนี้จะหยุดติดตาม %s</string>
+
+    <string name="card_badge_alarm">ปลุก</string>
+    <string name="card_badge_notify">แจ้งเตือน</string>
+    <string name="card_badge_ringing">กำลังดัง</string>
+    <string name="card_badge_paused">หยุดชั่วคราว</string>
+    <string name="card_alerts_within_format">แจ้งเตือนเมื่ออยู่ในระยะ %s</string>
+    <string name="card_last_triggered_format">ทำงานล่าสุด: %s</string>
+    <string name="card_paused_body">หยุดชั่วคราว — เปิดสวิตช์เพื่อกลับมาทำงานต่อ</string>
+    <string name="card_locating">กำลังระบุตำแหน่ง…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">แก้ไข</string>
+    <string name="card_action_map">แผนที่</string>
+    <string name="card_action_remove">ลบนาฬิกาปลุก</string>
+    <string name="card_action_rename">เปลี่ยนชื่อนาฬิกาปลุก</string>
+    <string name="card_action_save_name">บันทึกชื่อ</string>
+    <string name="card_action_cancel_rename">ยกเลิกการเปลี่ยนชื่อ</string>
+
+    <string name="time_today_format">วันนี้ %s</string>
+    <string name="time_yesterday_format">เมื่อวาน %s</string>
+
+    <string name="alarm_config_name_label">ชื่อนาฬิกาปลุก</string>
+    <string name="alarm_config_default_name">นาฬิกาปลุก</string>
+    <string name="alarm_config_section_distance">ระยะแจ้งเตือน</string>
+    <string name="alarm_config_ring_when_within">ปลุกเมื่ออยู่ในระยะ</string>
+    <string name="alarm_config_reminder_label">โน้ตเตือนความจำ (ไม่บังคับ)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">แสดงโน้ตเตือนเมื่อนาฬิกาปลุกดัง</string>
+    <string name="alarm_config_reminder_toggle_subtitle">แสดงบนหน้าจอปลุกและในการแจ้งเตือน</string>
+    <string name="alarm_config_section_alert_by">แจ้งเตือนด้วย</string>
+    <string name="alarm_config_channel_notify">แจ้งเตือน</string>
+    <string name="alarm_config_channel_vibrate">สั่น</string>
+    <string name="alarm_config_channel_sound">เสียง</string>
+    <string name="alarm_config_set">ตั้งนาฬิกาปลุก</string>
+    <string name="alarm_config_update">อัปเดตนาฬิกาปลุก</string>
+
+    <string name="map_search_placeholder">ค้นหาสถานที่ จุดสังเกต ที่อยู่…</string>
+    <string name="map_search_clear">ล้าง</string>
+    <string name="map_search_attribution">ค้นหาโดย LocationIQ.com</string>
+    <string name="map_my_location">ตำแหน่งของฉัน</string>
+    <string name="map_pin_dropped_default">หมุดที่ปัก</string>
+    <string name="map_pin_loading_address">กำลังโหลดที่อยู่…</string>
+    <string name="map_perimeter">ขอบเขต</string>
+    <string name="map_set_alarm">ตั้งนาฬิกาปลุก</string>
+    <string name="map_view_focus_radius_format">รัศมีแจ้งเตือน: %s กม.</string>
+    <string name="map_hint_railway_station">อินเดีย · สถานีรถไฟ</string>
+
+    <string name="alarm_screen_wake_up">ตื่นได้แล้ว!</string>
+    <string name="alarm_screen_arrived_at">ถึงแล้วที่</string>
+    <string name="alarm_screen_dismiss">ปิด</string>
+    <string name="alarm_screen_press_button_hint">กดปุ่มใดก็ได้บนตัวเครื่องเพื่อปิด</string>
+    <string name="alarm_screen_default_destination">ปลายทาง</string>
+
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_distance_unit">หน่วยระยะทาง</string>
+    <string name="settings_distance_km">กิโลเมตร</string>
+    <string name="settings_distance_miles">ไมล์</string>
+    <string name="settings_theme">ธีม</string>
+    <string name="settings_theme_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="settings_theme_light">สว่าง</string>
+    <string name="settings_theme_dark">มืด</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="settings_language_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="settings_language_more_coming">เร็วๆ นี้จะมีภาษาเพิ่มเติม</string>
+    <string name="settings_alarm_sound">เสียงปลุก</string>
+    <string name="settings_alarm_sound_current_format">ปัจจุบัน: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ ใช้เสียงนี้ไม่ได้ — เลือกใหม่เพื่อแก้ไข</string>
+    <string name="settings_alarm_sound_change">เปลี่ยน</string>
+    <string name="settings_alarm_sound_reselect">เลือกใหม่</string>
+    <string name="settings_alarm_sound_reset">รีเซ็ต</string>
+    <string name="settings_alarm_sound_test">ทดสอบเสียงปลุก (3 วินาที)</string>
+    <string name="settings_alarm_sound_default_name">เสียงปลุกเริ่มต้น</string>
+    <string name="settings_alarm_sound_custom_name">เสียงที่กำหนดเอง</string>
+    <string name="settings_sound_picker_title">เลือกเสียงปลุก</string>
+    <string name="settings_sound_picker_body">เลือกแหล่งที่มาของเสียงปลุกของคุณ</string>
+    <string name="settings_sound_picker_system">เสียงเรียกเข้าของระบบ</string>
+    <string name="settings_sound_picker_file">ไฟล์ในเครื่อง</string>
+    <string name="settings_sound_picker_select_title">เลือกเสียงปลุก</string>
+    <string name="settings_audio_routing">ช่องทางส่งเสียงออก</string>
+    <string name="settings_ring_speaker_title">ให้ลำโพงดังแม้เสียบหูฟัง</string>
+    <string name="settings_ring_speaker_subtitle">คงให้ลำโพงโทรศัพท์ดังเมื่อเชื่อมต่อเสียงผ่านสายหรือบลูทูธ</string>
+    <string name="settings_escalating_title">เริ่มจากเบา แล้วค่อยๆ ดังเต็มที่</string>
+    <string name="settings_escalating_subtitle_format">เสียงค่อยๆ ดังขึ้นภายใน %d วินาที เพื่อให้คุณตื่นอย่างเป็นธรรมชาติ</string>
+    <string name="settings_ramp_duration_format">ระยะเวลาเพิ่มเสียง: %d วินาที</string>
+    <string name="settings_ramp_15s">15 วินาที</string>
+    <string name="settings_ramp_60s">60 วินาที</string>
+    <string name="settings_alarm_duration">ระยะเวลาปลุก</string>
+    <string name="settings_alarm_duration_subtitle">ระยะเวลาที่เสียงปลุกดังก่อนหยุดอัตโนมัติ</string>
+    <string name="settings_alarm_duration_format">ดังนาน: %d นาที</string>
+    <string name="settings_alarm_duration_min">1 นาที</string>
+    <string name="settings_alarm_duration_max">15 นาที</string>
+    <string name="settings_background_running">การทำงานเบื้องหลัง</string>
+    <string name="settings_battery_exemption">ยกเว้นการเพิ่มประสิทธิภาพแบตเตอรี่</string>
+    <string name="settings_battery_exempt_yes">ไม่จำกัด — นาฬิกาปลุกจะทำงานได้อย่างเชื่อถือได้</string>
+    <string name="settings_battery_exempt_no">จำกัด — อาจพลาดนาฬิกาปลุก</string>
+    <string name="settings_battery_open">เปิด</string>
+    <string name="settings_debug_logs">บันทึกดีบัก</string>
+    <string name="settings_debug_logs_subtitle">แชร์บันทึกเพื่อวิเคราะห์ปัญหาของนาฬิกาปลุก</string>
+    <string name="settings_debug_logs_app">บันทึกของแอป</string>
+    <string name="settings_debug_logs_gps">บันทึก GPS</string>
+
+    <string name="about_title">เกี่ยวกับ</string>
+    <string name="about_version_format">เวอร์ชัน %s</string>
+    <string name="about_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="about_terms">ข้อกำหนดการใช้งาน</string>
+    <string name="about_licenses">ใบอนุญาตโอเพนซอร์ส</string>
+    <string name="about_made_with_love">สร้างด้วย ♥ เพื่อนักเดินทาง</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">ตั้งนาฬิกาปลุกสำหรับ %s แล้ว</string>
+    <string name="snackbar_alarm_updated_format">อัปเดตนาฬิกาปลุกสำหรับ %s แล้ว</string>
+    <string name="snackbar_no_recent_fix">ไม่พบตำแหน่งล่าสุด — ลองเคลื่อนที่ไปยังที่โล่ง</string>
+    <string name="snackbar_couldnt_read_location">ไม่สามารถอ่านตำแหน่งของคุณได้</string>
+
+    <string name="error_search_timed_out">การค้นหาหมดเวลา — โปรดตรวจสอบการเชื่อมต่อของคุณ</string>
+    <string name="error_no_internet">ไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="error_too_many_requests">มีคำขอมากเกินไป — โปรดลองอีกครั้งในอีกสักครู่</string>
+    <string name="error_search_down">บริการค้นหาขัดข้อง — โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="error_search_unavailable_format">ใช้การค้นหาไม่ได้ (%d)</string>
+    <string name="error_search_unavailable">ใช้การค้นหาไม่ได้</string>
+
+    <string name="notif_channel_service">บริการ StationAlarm</string>
+    <string name="notif_channel_service_desc">แสดงสถานะการติดตาม</string>
+    <string name="notif_channel_alerts">การแจ้งเตือนของ StationAlarm</string>
+    <string name="notif_channel_alerts_desc">การแจ้งเตือนนาฬิกาปลุกที่มีลำดับความสำคัญสูง</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">หยุดทั้งหมด</string>
+    <string name="notif_alert_title_format">ถึงสถานีแล้ว: %s</string>
+    <string name="notif_alert_body_default">คุณมาถึงปลายทางแล้ว</string>
+    <string name="notif_alert_body_reminder_format">เตือนความจำ: %s</string>
+    <string name="notif_alert_dismiss">ปิด</string>
+    <string name="notif_watchdog_title">กำลังค้นหา GPS…</string>
+    <string name="notif_watchdog_body_format">ยังติดตามอยู่ — ระบุตำแหน่งได้ล่าสุดเมื่อ %d นาทีที่แล้ว</string>
+    <string name="notif_watchdog_default_body">ยังติดตามอยู่ — จะทำงานต่อเมื่อระบุตำแหน่งได้อีกครั้ง</string>
+    <string name="notif_watchdog_location_off_title">ตำแหน่งปิดอยู่</string>
+    <string name="notif_watchdog_location_off_body">แตะเพื่อเปิดตำแหน่ง — นาฬิกาปลุกจะหยุดชั่วคราวจนกว่าจะเปิด</string>
+    <string name="notif_audio_failure_title">นาฬิกาปลุกทำงานแต่ไม่มีเสียง</string>
+    <string name="notif_audio_failure_body_format">ระบบเสียงขัดข้องเมื่อ %s — สั่นอย่างเดียว</string>
+    <string name="notif_boot_restart_title">ต้องรีสตาร์ท</string>
+    <string name="notif_boot_restart_body">เปิด StationAlarm เพื่อตั้งนาฬิกาปลุกให้พร้อมทำงานอีกครั้ง</string>
+    <string name="notif_nearest_format">สถานีใกล้สุด: %1$s — %2$s กม.</string>
+    <string name="notif_monitoring_count_format">กำลังติดตาม %d สถานี…</string>
+    <string name="notif_monitoring_default">กำลังติดตามสถานี…</string>
+    <string name="notif_alarm_ringing_count_format">นาฬิกาปลุกดังอยู่ — ถึง %d สถานีแล้ว</string>
+
+    <string name="force_update_title">ต้องอัปเดต</string>
+    <string name="force_update_body">ต้องอัปเดต StationAlarm เป็นเวอร์ชันใหม่เพื่อให้นาฬิกาปลุกทำงานได้อย่างเชื่อถือได้ โปรดอัปเดตเพื่อใช้งานต่อ</string>
+    <string name="force_update_button">อัปเดตตอนนี้</string>
+    <string name="maintenance_default_body">ขณะนี้ไม่สามารถใช้บริการได้ชั่วคราว เรากำลังแก้ไข</string>
+</resources>

@@ -1,0 +1,202 @@
+<resources>
+    <!-- Estonian (et) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Tühista</string>
+    <string name="common_remove">Eemalda</string>
+    <string name="common_back">Tagasi</string>
+    <string name="common_open_settings">Ava seaded</string>
+    <string name="common_not_now">Mitte praegu</string>
+
+    <string name="tab_alarms">Äratused</string>
+    <string name="tab_map">Kaart</string>
+    <string name="nav_menu">Menüü</string>
+    <string name="nav_settings">Seaded</string>
+    <string name="nav_about">Teave</string>
+    <string name="nav_rate_us">Hinda meid</string>
+    <string name="nav_share_app">Jaga rakendust</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Vaja on juurdepääsu asukohale</string>
+    <string name="permission_location_body">StationAlarm vajab asukohale juurdepääsu valikuga „Luba alati“, et sind äratada ja äratus helisema panna, kui sihtkohale lähened, ka siis, kui rakendus on suletud või telefon lukus.</string>
+    <string name="permission_location_steps">• Puuduta allpool valikut „Seaded“\n• Puuduta valikut „Load“\n• Vali „Asukoht“\n• Vali „Luba alati“</string>
+    <string name="permission_notifications_title">Lülita teatised sisse</string>
+    <string name="permission_notifications_body">StationAlarm vajab teatiste luba, et kuvada äratusi, kui telefon on lukus. Ilma selleta võib äratus taustal hääletult heliseda ja sa võid oma peatuse maha magada.</string>
+
+    <string name="gps_disabled_title">GPS on välja lülitatud</string>
+    <string name="gps_disabled_body">Luba rakendusel StationAlarm lülitada täpse jälgimise jaoks sisse asukohateenused.</string>
+    <string name="gps_disabled_turn_on">Lülita GPS sisse</string>
+
+    <string name="volume_low_title">Äratuse helitugevus on madal</string>
+    <string name="volume_low_body">Äratuse helitugevus on alla 50%. Suurenda seda kohe, et äratus sind kindlasti äratab.</string>
+    <string name="volume_low_increase">Suurenda maksimumini</string>
+    <string name="volume_low_keep">Jäta praegune</string>
+
+    <string name="battery_sheet_title">Hoia äratused töökindlad</string>
+    <string name="battery_sheet_body">Sa just seadistasid äratuse — veendume, et see sind tõesti äratab. Ilma akukasutuse optimeerimise erandita võib Android panna rakenduse StationAlarm unerežiimi ja äratus võib hilineda või üldse mitte helisema hakata.</string>
+    <string name="battery_sheet_open">Ava seaded</string>
+    <string name="battery_sheet_skip">Jäta praegu vahele</string>
+    <string name="battery_sheet_dont_ask_again">Ära küsi uuesti</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Vaata rakendust StationAlarm — asukohapõhine rongi- ja kohaäratuse rakendus.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Jaga rakendust StationAlarm</string>
+
+    <string name="home_search_placeholder">Otsi jaama äratuse lisamiseks…</string>
+    <string name="home_clear">Tühjenda</string>
+    <string name="home_hint_type_more">Sisesta vähemalt 2 tähemärki</string>
+    <string name="home_hint_no_stations">Jaamu ei leitud</string>
+    <string name="home_empty_title">Äratusi pole veel</string>
+    <string name="home_empty_body">Otsi ülalt jaama või pane kaardile nööpnõel.</string>
+    <string name="home_empty_open_map">Ava kaart</string>
+    <string name="home_remove_title">Kas eemaldada äratus?</string>
+    <string name="home_remove_body_format">See lõpetab jälgimise: %s.</string>
+
+    <string name="card_badge_alarm">Äratus</string>
+    <string name="card_badge_notify">Teavitus</string>
+    <string name="card_badge_ringing">Heliseb</string>
+    <string name="card_badge_paused">Pausil</string>
+    <string name="card_alerts_within_format">Äratab %s raadiuses</string>
+    <string name="card_last_triggered_format">Viimati käivitunud: %s</string>
+    <string name="card_paused_body">Pausil — jätkamiseks lülita lüliti sisse</string>
+    <string name="card_locating">Asukoha otsimine…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Muuda</string>
+    <string name="card_action_map">Kaart</string>
+    <string name="card_action_remove">Eemalda äratus</string>
+    <string name="card_action_rename">Nimeta äratus ümber</string>
+    <string name="card_action_save_name">Salvesta nimi</string>
+    <string name="card_action_cancel_rename">Tühista ümbernimetamine</string>
+
+    <string name="time_today_format">Täna kell %s</string>
+    <string name="time_yesterday_format">Eile kell %s</string>
+
+    <string name="alarm_config_name_label">Äratuse nimi</string>
+    <string name="alarm_config_default_name">Äratus</string>
+    <string name="alarm_config_section_distance">Äratuse kaugus</string>
+    <string name="alarm_config_ring_when_within">Äratus heliseb, kui kaugus on alla</string>
+    <string name="alarm_config_reminder_label">Meeldetuletus (valikuline)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Kuva meeldetuletus äratuse käivitumisel</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Kuvatakse äratuse ekraanil ja teavituses.</string>
+    <string name="alarm_config_section_alert_by">Teavitusviis</string>
+    <string name="alarm_config_channel_notify">Teavitus</string>
+    <string name="alarm_config_channel_vibrate">Vibreerimine</string>
+    <string name="alarm_config_channel_sound">Heli</string>
+    <string name="alarm_config_set">Määra äratus</string>
+    <string name="alarm_config_update">Värskenda äratust</string>
+
+    <string name="map_search_placeholder">Otsi kohta, vaatamisväärsust, aadressi…</string>
+    <string name="map_search_clear">Tühjenda</string>
+    <string name="map_search_attribution">Otsingu pakub LocationIQ.com</string>
+    <string name="map_my_location">Minu asukoht</string>
+    <string name="map_pin_dropped_default">Asetatud nööpnõel</string>
+    <string name="map_pin_loading_address">Aadressi laadimine...</string>
+    <string name="map_perimeter">Äratustsoon</string>
+    <string name="map_set_alarm">Määra äratus</string>
+    <string name="map_view_focus_radius_format">Äratuse raadius: %s km</string>
+    <string name="map_hint_railway_station">India · Raudteejaam</string>
+
+    <string name="alarm_screen_wake_up">Ärka!</string>
+    <string name="alarm_screen_arrived_at">Oled kohal</string>
+    <string name="alarm_screen_dismiss">Lülita välja</string>
+    <string name="alarm_screen_press_button_hint">Väljalülitamiseks vajuta mis tahes füüsilist nuppu</string>
+    <string name="alarm_screen_default_destination">Sihtkoht</string>
+
+    <string name="settings_title">Seaded</string>
+    <string name="settings_distance_unit">Kaugusühik</string>
+    <string name="settings_distance_km">Kilomeetrid</string>
+    <string name="settings_distance_miles">Miilid</string>
+    <string name="settings_theme">Teema</string>
+    <string name="settings_theme_system">Süsteemi vaikeseade</string>
+    <string name="settings_theme_light">Hele</string>
+    <string name="settings_theme_dark">Tume</string>
+    <string name="settings_language">Keel</string>
+    <string name="settings_language_system">Süsteemi vaikeseade</string>
+    <string name="settings_language_more_coming">Rohkem keeli lisandub peagi.</string>
+    <string name="settings_alarm_sound">Äratusheli</string>
+    <string name="settings_alarm_sound_current_format">Praegune: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Heli pole saadaval — parandamiseks vali uuesti.</string>
+    <string name="settings_alarm_sound_change">Muuda</string>
+    <string name="settings_alarm_sound_reselect">Vali uuesti</string>
+    <string name="settings_alarm_sound_reset">Lähtesta</string>
+    <string name="settings_alarm_sound_test">Testi äratust (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Vaikeäratus</string>
+    <string name="settings_alarm_sound_custom_name">Kohandatud heli</string>
+    <string name="settings_sound_picker_title">Vali äratusheli</string>
+    <string name="settings_sound_picker_body">Vali äratuseheli allikas.</string>
+    <string name="settings_sound_picker_system">Süsteemi helinad</string>
+    <string name="settings_sound_picker_file">Kohalik fail</string>
+    <string name="settings_sound_picker_select_title">Vali äratusheli</string>
+    <string name="settings_audio_routing">Heliväljund</string>
+    <string name="settings_ring_speaker_title">Helise kõlaris ka kõrvaklappidega</string>
+    <string name="settings_ring_speaker_subtitle">Hoia telefoni kõlar valjuna, kui ühendatud on juhtmega kõrvaklapid või Bluetooth-heliseade.</string>
+    <string name="settings_escalating_title">Alusta vaikselt, suurenda täishelitugevuseni</string>
+    <string name="settings_escalating_subtitle_format">Suureneb järk-järgult %d s jooksul, et ärkaksid loomulikult</string>
+    <string name="settings_ramp_duration_format">Tõusu kestus: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Äratuse kestus</string>
+    <string name="settings_alarm_duration_subtitle">Kui kaua äratus heliseb enne automaatset peatumist.</string>
+    <string name="settings_alarm_duration_format">Heliseb: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Taustal töötamine</string>
+    <string name="settings_battery_exemption">Akukasutuse optimeerimise erand</string>
+    <string name="settings_battery_exempt_yes">Piiranguteta — äratused töötavad töökindlalt</string>
+    <string name="settings_battery_exempt_no">Piiratud — äratused võivad jääda käivitumata</string>
+    <string name="settings_battery_open">Ava</string>
+    <string name="settings_debug_logs">Silumislogid</string>
+    <string name="settings_debug_logs_subtitle">Jaga logisid äratusprobleemide diagnoosimiseks.</string>
+    <string name="settings_debug_logs_app">Rakenduse logid</string>
+    <string name="settings_debug_logs_gps">GPS-i logid</string>
+
+    <string name="about_title">Teave</string>
+    <string name="about_version_format">Versioon %s</string>
+    <string name="about_privacy">Privaatsuspoliitika</string>
+    <string name="about_terms">Kasutustingimused</string>
+    <string name="about_licenses">Avatud lähtekoodiga litsentsid</string>
+    <string name="about_made_with_love">Tehtud armastusega ♥ reisijatele.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Äratus määratud: %s</string>
+    <string name="snackbar_alarm_updated_format">Äratus värskendatud: %s</string>
+    <string name="snackbar_no_recent_fix">Hiljutist asukohta pole — proovi liikuda avatud alale.</string>
+    <string name="snackbar_couldnt_read_location">Sinu asukohta ei õnnestunud lugeda.</string>
+
+    <string name="error_search_timed_out">Otsing aegus — kontrolli ühendust.</string>
+    <string name="error_no_internet">Internetiühendus puudub.</string>
+    <string name="error_too_many_requests">Liiga palju päringuid — proovi hetke pärast uuesti.</string>
+    <string name="error_search_down">Otsinguteenus ei tööta — proovi varsti uuesti.</string>
+    <string name="error_search_unavailable_format">Otsing pole saadaval (%d).</string>
+    <string name="error_search_unavailable">Otsing pole saadaval.</string>
+
+    <string name="notif_channel_service">Jaama äratuse teenus</string>
+    <string name="notif_channel_service_desc">Kuvab jälgimise olekut</string>
+    <string name="notif_channel_alerts">Jaama äratuse teavitused</string>
+    <string name="notif_channel_alerts_desc">Kõrge prioriteediga äratusteavitused</string>
+    <string name="notif_foreground_title">Jaama äratus</string>
+    <string name="notif_foreground_stop_all">Peata kõik</string>
+    <string name="notif_alert_title_format">Jõudsid kohale: %s</string>
+    <string name="notif_alert_body_default">Oled jõudnud sihtkohta.</string>
+    <string name="notif_alert_body_reminder_format">Meeldetuletus: %s</string>
+    <string name="notif_alert_dismiss">Lülita välja</string>
+    <string name="notif_watchdog_title">GPS-i otsimine…</string>
+    <string name="notif_watchdog_body_format">Jälgimine jätkub — viimane asukoht %d min tagasi.</string>
+    <string name="notif_watchdog_default_body">Jälgimine jätkub — taastub, kui asukoht on olemas.</string>
+    <string name="notif_watchdog_location_off_title">Asukoht on välja lülitatud</string>
+    <string name="notif_watchdog_location_off_body">Puuduta asukoha sisselülitamiseks — äratus on seni pausil.</string>
+    <string name="notif_audio_failure_title">Äratus käivitus hääletult</string>
+    <string name="notif_audio_failure_body_format">Helisüsteemi viga kell %s — ainult vibreerimine.</string>
+    <string name="notif_boot_restart_title">Vajalik on taaskäivitus</string>
+    <string name="notif_boot_restart_body">Ava StationAlarm, et äratused uuesti aktiveerida.</string>
+    <string name="notif_nearest_format">Lähim jaam: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Jaamade jälgimine (%d)...</string>
+    <string name="notif_monitoring_default">Jaamade jälgimine...</string>
+    <string name="notif_alarm_ringing_count_format">Äratus heliseb — saavutatud jaamu: %d</string>
+
+    <string name="force_update_title">Vajalik on värskendus</string>
+    <string name="force_update_body">Äratuste töökindluse tagamiseks on vaja rakenduse StationAlarm uuemat versiooni. Jätkamiseks värskenda.</string>
+    <string name="force_update_button">Värskenda kohe</string>
+    <string name="maintenance_default_body">Teenus on ajutiselt kättesaamatu. Tegeleme sellega.</string>
+</resources>

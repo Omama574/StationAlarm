@@ -1,0 +1,202 @@
+<resources>
+    <!-- Catalan (ca) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Cancel·lar</string>
+    <string name="common_remove">Eliminar</string>
+    <string name="common_back">Enrere</string>
+    <string name="common_open_settings">Obrir la configuració</string>
+    <string name="common_not_now">Ara no</string>
+
+    <string name="tab_alarms">Alarmes</string>
+    <string name="tab_map">Mapa</string>
+    <string name="nav_menu">Menú</string>
+    <string name="nav_settings">Configuració</string>
+    <string name="nav_about">Quant a</string>
+    <string name="nav_rate_us">Valorar l’aplicació</string>
+    <string name="nav_share_app">Compartir l’aplicació</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Cal accés a la ubicació</string>
+    <string name="permission_location_body">StationAlarm necessita l’accés a la ubicació «Permet sempre» perquè l’alarma soni i el desperti quan s’acosti a la destinació, encara que l’aplicació estigui tancada o el telèfon bloquejat.</string>
+    <string name="permission_location_steps">• Toqui «Configuració» a continuació\n• Toqui «Permisos»\n• Seleccioni «Ubicació»\n• Triï «Permet sempre»</string>
+    <string name="permission_notifications_title">Activar les notificacions</string>
+    <string name="permission_notifications_body">StationAlarm necessita el permís de notificacions per mostrar les alarmes amb el telèfon bloquejat. Sense aquest permís, l’alarma pot sonar en silenci en segon pla i és possible que perdi la seva parada.</string>
+
+    <string name="gps_disabled_title">GPS desactivat</string>
+    <string name="gps_disabled_body">Permeti que StationAlarm activi els serveis d’ubicació per fer un seguiment precís.</string>
+    <string name="gps_disabled_turn_on">Activar el GPS</string>
+
+    <string name="volume_low_title">El volum de l’alarma és baix</string>
+    <string name="volume_low_body">El volum de l’alarma és inferior al 50 %. Augmenti’l ara perquè l’alarma el desperti amb fiabilitat.</string>
+    <string name="volume_low_increase">Pujar al màxim</string>
+    <string name="volume_low_keep">Mantenir l’actual</string>
+
+    <string name="battery_sheet_title">Mantenir les alarmes fiables</string>
+    <string name="battery_sheet_body">Acaba de configurar una alarma; assegurem-nos que realment el desperti. Sense una excepció a l’optimització de la bateria, Android pot adormir StationAlarm i l’alarma podria sonar tard o no sonar gens.</string>
+    <string name="battery_sheet_open">Obrir la configuració</string>
+    <string name="battery_sheet_skip">Ometre per ara</string>
+    <string name="battery_sheet_dont_ask_again">No tornar-ho a preguntar</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Descobreixi StationAlarm, una aplicació d’alarma de tren i de llocs basada en la ubicació.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Compartir StationAlarm</string>
+
+    <string name="home_search_placeholder">Cerqui una estació per afegir una alarma…</string>
+    <string name="home_clear">Esborrar</string>
+    <string name="home_hint_type_more">Escrigui almenys 2 caràcters</string>
+    <string name="home_hint_no_stations">No s’ha trobat cap estació</string>
+    <string name="home_empty_title">Encara no hi ha alarmes</string>
+    <string name="home_empty_body">Cerqui una estació més amunt o marqui un punt al mapa.</string>
+    <string name="home_empty_open_map">Obrir el mapa</string>
+    <string name="home_remove_title">Eliminar l’alarma?</string>
+    <string name="home_remove_body_format">Es deixarà de supervisar: %s.</string>
+
+    <string name="card_badge_alarm">Alarma</string>
+    <string name="card_badge_notify">Notificació</string>
+    <string name="card_badge_ringing">Sonant</string>
+    <string name="card_badge_paused">En pausa</string>
+    <string name="card_alerts_within_format">Avisa a menys de %s</string>
+    <string name="card_last_triggered_format">Última activació: %s</string>
+    <string name="card_paused_body">En pausa — activi l’interruptor per reprendre</string>
+    <string name="card_locating">Cercant la ubicació…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">Editar</string>
+    <string name="card_action_map">Mapa</string>
+    <string name="card_action_remove">Eliminar l’alarma</string>
+    <string name="card_action_rename">Canviar el nom de l’alarma</string>
+    <string name="card_action_save_name">Desar el nom</string>
+    <string name="card_action_cancel_rename">Cancel·lar el canvi de nom</string>
+
+    <string name="time_today_format">Avui %s</string>
+    <string name="time_yesterday_format">Ahir %s</string>
+
+    <string name="alarm_config_name_label">Nom de l’alarma</string>
+    <string name="alarm_config_default_name">Alarma</string>
+    <string name="alarm_config_section_distance">Distància d’avís</string>
+    <string name="alarm_config_ring_when_within">Sonar a menys de</string>
+    <string name="alarm_config_reminder_label">Nota de recordatori (opcional)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Mostrar el recordatori quan soni l’alarma</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Es mostra a la pantalla de l’alarma i a la notificació.</string>
+    <string name="alarm_config_section_alert_by">Avisar mitjançant</string>
+    <string name="alarm_config_channel_notify">Notificació</string>
+    <string name="alarm_config_channel_vibrate">Vibració</string>
+    <string name="alarm_config_channel_sound">So</string>
+    <string name="alarm_config_set">Configurar l’alarma</string>
+    <string name="alarm_config_update">Actualitzar l’alarma</string>
+
+    <string name="map_search_placeholder">Cerqui un lloc, un punt d’interès, una adreça…</string>
+    <string name="map_search_clear">Esborrar</string>
+    <string name="map_search_attribution">Cerca proporcionada per LocationIQ.com</string>
+    <string name="map_my_location">La meva ubicació</string>
+    <string name="map_pin_dropped_default">Punt marcat</string>
+    <string name="map_pin_loading_address">Carregant l’adreça...</string>
+    <string name="map_perimeter">Perímetre</string>
+    <string name="map_set_alarm">Configurar l’alarma</string>
+    <string name="map_view_focus_radius_format">Radi d’avís: %s km</string>
+    <string name="map_hint_railway_station">Índia · Estació de tren</string>
+
+    <string name="alarm_screen_wake_up">Desperti’s!</string>
+    <string name="alarm_screen_arrived_at">Ha arribat a</string>
+    <string name="alarm_screen_dismiss">Aturar</string>
+    <string name="alarm_screen_press_button_hint">Premi qualsevol botó físic per aturar l’alarma</string>
+    <string name="alarm_screen_default_destination">Destinació</string>
+
+    <string name="settings_title">Configuració</string>
+    <string name="settings_distance_unit">Unitat de distància</string>
+    <string name="settings_distance_km">Quilòmetres</string>
+    <string name="settings_distance_miles">Milles</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Predeterminat del sistema</string>
+    <string name="settings_theme_light">Clar</string>
+    <string name="settings_theme_dark">Fosc</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_system">Predeterminat del sistema</string>
+    <string name="settings_language_more_coming">Aviat hi haurà més idiomes.</string>
+    <string name="settings_alarm_sound">So de l’alarma</string>
+    <string name="settings_alarm_sound_current_format">Actual: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ So no disponible — torni a seleccionar-lo per solucionar-ho.</string>
+    <string name="settings_alarm_sound_change">Canviar</string>
+    <string name="settings_alarm_sound_reselect">Tornar a seleccionar</string>
+    <string name="settings_alarm_sound_reset">Restablir</string>
+    <string name="settings_alarm_sound_test">Provar l’alarma (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Alarma predeterminada</string>
+    <string name="settings_alarm_sound_custom_name">So personalitzat</string>
+    <string name="settings_sound_picker_title">Triar el so de l’alarma</string>
+    <string name="settings_sound_picker_body">Triï l’origen del so de l’alarma.</string>
+    <string name="settings_sound_picker_system">Tons de trucada del sistema</string>
+    <string name="settings_sound_picker_file">Fitxer local</string>
+    <string name="settings_sound_picker_select_title">Seleccionar el so de l’alarma</string>
+    <string name="settings_audio_routing">Sortida d’àudio</string>
+    <string name="settings_ring_speaker_title">Sonar per l’altaveu amb auriculars</string>
+    <string name="settings_ring_speaker_subtitle">Manté el volum de l’altaveu del telèfon alt quan hi ha àudio per cable o Bluetooth connectat.</string>
+    <string name="settings_escalating_title">Començar baix i pujar fins al volum màxim</string>
+    <string name="settings_escalating_subtitle_format">El volum augmenta gradualment durant %d s perquè es desperti de manera natural</string>
+    <string name="settings_ramp_duration_format">Durada de l’increment: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Durada de l’alarma</string>
+    <string name="settings_alarm_duration_subtitle">Durant quant de temps sona l’alarma abans d’aturar-se automàticament.</string>
+    <string name="settings_alarm_duration_format">Sona durant: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Execució en segon pla</string>
+    <string name="settings_battery_exemption">Excepció de bateria</string>
+    <string name="settings_battery_exempt_yes">Sense restriccions — les alarmes sonaran amb fiabilitat</string>
+    <string name="settings_battery_exempt_no">Restringit — és possible que les alarmes no sonin</string>
+    <string name="settings_battery_open">Obrir</string>
+    <string name="settings_debug_logs">Registres de depuració</string>
+    <string name="settings_debug_logs_subtitle">Comparteixi els registres per diagnosticar problemes amb l’alarma.</string>
+    <string name="settings_debug_logs_app">Registres de l’aplicació</string>
+    <string name="settings_debug_logs_gps">Registres del GPS</string>
+
+    <string name="about_title">Quant a</string>
+    <string name="about_version_format">Versió %s</string>
+    <string name="about_privacy">Política de privadesa</string>
+    <string name="about_terms">Condicions d’ús</string>
+    <string name="about_licenses">Llicències de codi obert</string>
+    <string name="about_made_with_love">Fet amb ♥ per a viatgers.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Alarma configurada per a %s</string>
+    <string name="snackbar_alarm_updated_format">Alarma actualitzada per a %s</string>
+    <string name="snackbar_no_recent_fix">No hi ha cap ubicació recent — provi d’anar a una zona oberta.</string>
+    <string name="snackbar_couldnt_read_location">No s’ha pogut obtenir la seva ubicació.</string>
+
+    <string name="error_search_timed_out">S’ha esgotat el temps de cerca — comprovi la connexió.</string>
+    <string name="error_no_internet">No hi ha connexió a Internet.</string>
+    <string name="error_too_many_requests">Massa sol·licituds — torni-ho a provar d’aquí a un moment.</string>
+    <string name="error_search_down">El servei de cerca no funciona — torni-ho a provar d’aquí a poc.</string>
+    <string name="error_search_unavailable_format">Cerca no disponible (%d).</string>
+    <string name="error_search_unavailable">Cerca no disponible.</string>
+
+    <string name="notif_channel_service">Servei d’alarma d’estació</string>
+    <string name="notif_channel_service_desc">Mostra l’estat del seguiment</string>
+    <string name="notif_channel_alerts">Avisos de l’alarma d’estació</string>
+    <string name="notif_channel_alerts_desc">Avisos d’alarma d’alta prioritat</string>
+    <string name="notif_foreground_title">Alarma d’estació</string>
+    <string name="notif_foreground_stop_all">Aturar-ho tot</string>
+    <string name="notif_alert_title_format">Estació assolida: %s</string>
+    <string name="notif_alert_body_default">Ha arribat a la destinació.</string>
+    <string name="notif_alert_body_reminder_format">Recordatori: %s</string>
+    <string name="notif_alert_dismiss">Aturar</string>
+    <string name="notif_watchdog_title">Cercant el GPS…</string>
+    <string name="notif_watchdog_body_format">Seguiment actiu — última ubicació fa %d min.</string>
+    <string name="notif_watchdog_default_body">Seguiment actiu — es reprendrà quan torni a haver-hi ubicació.</string>
+    <string name="notif_watchdog_location_off_title">La ubicació està desactivada</string>
+    <string name="notif_watchdog_location_off_body">Toqui per activar la ubicació — l’alarma està en pausa fins llavors.</string>
+    <string name="notif_audio_failure_title">L’alarma ha sonat en silenci</string>
+    <string name="notif_audio_failure_body_format">Error del sistema d’àudio (%s) — només vibració.</string>
+    <string name="notif_boot_restart_title">Cal reiniciar</string>
+    <string name="notif_boot_restart_body">Obri StationAlarm per tornar a activar les alarmes.</string>
+    <string name="notif_nearest_format">Estació més propera: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Estacions supervisades: %d...</string>
+    <string name="notif_monitoring_default">Supervisant estacions...</string>
+    <string name="notif_alarm_ringing_count_format">Alarma sonant — estacions assolides: %d</string>
+
+    <string name="force_update_title">Actualització obligatòria</string>
+    <string name="force_update_body">Cal una versió més recent de StationAlarm perquè les alarmes funcionin amb fiabilitat. Actualitzi per continuar.</string>
+    <string name="force_update_button">Actualitzar ara</string>
+    <string name="maintenance_default_body">Servei temporalment no disponible. Hi estem treballant.</string>
+</resources>

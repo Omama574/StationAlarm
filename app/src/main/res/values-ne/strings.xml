@@ -1,0 +1,221 @@
+<resources>
+    <!-- Nepali (ne) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">रद्द गर्नुहोस्</string>
+    <string name="common_remove">हटाउनुहोस्</string>
+    <string name="common_back">पछाडि</string>
+    <string name="common_open_settings">सेटिङ खोल्नुहोस्</string>
+    <string name="common_not_now">अहिले होइन</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">अलार्महरू</string>
+    <string name="tab_map">नक्सा</string>
+    <string name="nav_menu">मेनु</string>
+    <string name="nav_settings">सेटिङ</string>
+    <string name="nav_about">बारेमा</string>
+    <string name="nav_rate_us">हामीलाई रेट गर्नुहोस्</string>
+    <string name="nav_share_app">एप सेयर गर्नुहोस्</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">स्थान पहुँच आवश्यक छ</string>
+    <string name="permission_location_body">एप बन्द भए पनि वा फोन लक भए पनि, तपाईं गन्तव्यको नजिक पुग्दा तपाईंलाई ब्युँझाउन र अलार्म बजाउन StationAlarm लाई ‘सधैँ अनुमति दिनुहोस्’ स्थान पहुँच चाहिन्छ।</string>
+    <string name="permission_location_steps">• तल रहेको ‘सेटिङ’ ट्याप गर्नुहोस्\n• ‘अनुमतिहरू’ ट्याप गर्नुहोस्\n• ‘स्थान’ चयन गर्नुहोस्\n• ‘सधैँ अनुमति दिनुहोस्’ चयन गर्नुहोस्</string>
+    <string name="permission_notifications_title">सूचनाहरू अन गर्नुहोस्</string>
+    <string name="permission_notifications_body">फोन लक भएको बेला अलार्म देखाउन StationAlarm लाई सूचना अनुमति चाहिन्छ। यो नभएमा अलार्म ब्याकग्राउन्डमा चुपचाप बज्न सक्छ र तपाईंले ओर्लनुपर्ने स्टेसन छुट्न सक्छ।</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS बन्द छ</string>
+    <string name="gps_disabled_body">सही ट्र्याकिङका लागि StationAlarm लाई स्थान सेवाहरू अन गर्न अनुमति दिनुहोस्।</string>
+    <string name="gps_disabled_turn_on">GPS अन गर्नुहोस्</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">अलार्मको भोल्युम कम छ</string>
+    <string name="volume_low_body">तपाईंको अलार्मको भोल्युम 50% भन्दा कम छ। अलार्मले तपाईंलाई पक्का ब्युँझाउन सकोस् भनेर अहिले नै बढाउनुहोस्।</string>
+    <string name="volume_low_increase">अधिकतम बनाउनुहोस्</string>
+    <string name="volume_low_keep">हालकै रहन दिनुहोस्</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">अलार्म भरपर्दो राख्नुहोस्</string>
+    <string name="battery_sheet_body">तपाईंले भर्खरै अलार्म सेट गर्नुभयो — यसले साँच्चै तपाईंलाई ब्युँझाउँछ भन्ने सुनिश्चित गरौं। ब्याट्री छुट नभएमा Android ले StationAlarm लाई सुत्न लगाउन सक्छ र तपाईंको अलार्म ढिलो बज्न सक्छ वा बज्दै नबज्न सक्छ।</string>
+    <string name="battery_sheet_open">सेटिङ खोल्नुहोस्</string>
+    <string name="battery_sheet_skip">अहिले छोड्नुहोस्</string>
+    <string name="battery_sheet_dont_ask_again">फेरि नसोध्नुहोस्</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm हेर्नुहोस् — स्थानमा आधारित रेल/ठाउँको अलार्म एप।\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm सेयर गर्नुहोस्</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">अलार्मका लागि स्टेसन खोज्नुहोस्…</string>
+    <string name="home_clear">खाली गर्नुहोस्</string>
+    <string name="home_hint_type_more">कम्तीमा 2 अक्षर टाइप गर्नुहोस्</string>
+    <string name="home_hint_no_stations">कुनै स्टेसन भेटिएन</string>
+    <string name="home_empty_title">अहिलेसम्म कुनै अलार्म छैन</string>
+    <string name="home_empty_body">माथि स्टेसन खोज्नुहोस्, वा नक्सामा पिन राख्नुहोस्।</string>
+    <string name="home_empty_open_map">नक्सा खोल्नुहोस्</string>
+    <string name="home_remove_title">अलार्म हटाउने?</string>
+    <string name="home_remove_body_format">यसले %s को निगरानी रोक्नेछ।</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">अलार्म</string>
+    <string name="card_badge_notify">सूचना</string>
+    <string name="card_badge_ringing">बजिरहेको</string>
+    <string name="card_badge_paused">रोकिएको</string>
+    <string name="card_alerts_within_format">%s भित्र सचेत गराउँछ</string>
+    <string name="card_last_triggered_format">पछिल्लो पटक बजेको: %s</string>
+    <string name="card_paused_body">रोकिएको — फेरि सुरु गर्न स्विच अन गर्नुहोस्</string>
+    <string name="card_locating">स्थान खोजिँदैछ…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">सम्पादन गर्नुहोस्</string>
+    <string name="card_action_map">नक्सा</string>
+    <string name="card_action_remove">अलार्म हटाउनुहोस्</string>
+    <string name="card_action_rename">अलार्मको नाम बदल्नुहोस्</string>
+    <string name="card_action_save_name">नाम सेभ गर्नुहोस्</string>
+    <string name="card_action_cancel_rename">नाम बदल्न रद्द गर्नुहोस्</string>
+
+    <!-- Today / Yesterday labels -->
+    <string name="time_today_format">आज %s</string>
+    <string name="time_yesterday_format">हिजो %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">अलार्मको नाम</string>
+    <string name="alarm_config_default_name">अलार्म</string>
+    <string name="alarm_config_section_distance">सचेत गर्ने दूरी</string>
+    <string name="alarm_config_ring_when_within">यो दूरीभित्र बजाउनुहोस्</string>
+    <string name="alarm_config_reminder_label">रिमाइन्डर नोट (ऐच्छिक)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">अलार्म बज्दा रिमाइन्डर देखाउनुहोस्</string>
+    <string name="alarm_config_reminder_toggle_subtitle">अलार्म स्क्रिन र सूचनामा देखाइन्छ।</string>
+    <string name="alarm_config_section_alert_by">यसरी सचेत गराउनुहोस्</string>
+    <string name="alarm_config_channel_notify">सूचना</string>
+    <string name="alarm_config_channel_vibrate">कम्पन</string>
+    <string name="alarm_config_channel_sound">आवाज</string>
+    <string name="alarm_config_set">अलार्म सेट गर्नुहोस्</string>
+    <string name="alarm_config_update">अलार्म अपडेट गर्नुहोस्</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">ठाउँ, चिनारी स्थल, ठेगाना खोज्नुहोस्…</string>
+    <string name="map_search_clear">खाली गर्नुहोस्</string>
+    <string name="map_search_attribution">LocationIQ.com द्वारा खोज</string>
+    <string name="map_my_location">मेरो स्थान</string>
+    <string name="map_pin_dropped_default">राखिएको पिन</string>
+    <string name="map_pin_loading_address">ठेगाना लोड हुँदैछ…</string>
+    <string name="map_perimeter">परिधि</string>
+    <string name="map_set_alarm">अलार्म सेट गर्नुहोस्</string>
+    <string name="map_view_focus_radius_format">सचेत गर्ने त्रिज्या: %s कि.मि.</string>
+    <string name="map_hint_railway_station">भारत · रेलवे स्टेसन</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">उठ्नुहोस्!</string>
+    <string name="alarm_screen_arrived_at">तपाईं पुग्नुभयो</string>
+    <string name="alarm_screen_dismiss">बन्द गर्नुहोस्</string>
+    <string name="alarm_screen_press_button_hint">बन्द गर्न फोनको कुनै पनि बटन थिच्नुहोस्</string>
+    <string name="alarm_screen_default_destination">गन्तव्य</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिङ</string>
+    <string name="settings_distance_unit">दूरीको एकाइ</string>
+    <string name="settings_distance_km">किलोमिटर</string>
+    <string name="settings_distance_miles">माइल</string>
+    <string name="settings_theme">थिम</string>
+    <string name="settings_theme_system">सिस्टम डिफल्ट</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_language_system">सिस्टम डिफल्ट</string>
+    <string name="settings_language_more_coming">थप भाषाहरू चाँडै आउँदैछन्।</string>
+    <string name="settings_alarm_sound">अलार्मको आवाज</string>
+    <string name="settings_alarm_sound_current_format">हालको: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ आवाज उपलब्ध छैन — ठीक गर्न फेरि चयन गर्नुहोस्।</string>
+    <string name="settings_alarm_sound_change">परिवर्तन गर्नुहोस्</string>
+    <string name="settings_alarm_sound_reselect">फेरि चयन गर्नुहोस्</string>
+    <string name="settings_alarm_sound_reset">रिसेट गर्नुहोस्</string>
+    <string name="settings_alarm_sound_test">अलार्म जाँच्नुहोस् (3 सेकेन्ड)</string>
+    <string name="settings_alarm_sound_default_name">डिफल्ट अलार्म</string>
+    <string name="settings_alarm_sound_custom_name">कस्टम आवाज</string>
+    <string name="settings_sound_picker_title">अलार्मको आवाज रोज्नुहोस्</string>
+    <string name="settings_sound_picker_body">आफ्नो अलार्मको आवाजको स्रोत रोज्नुहोस्।</string>
+    <string name="settings_sound_picker_system">सिस्टम रिङटोनहरू</string>
+    <string name="settings_sound_picker_file">फोनमा रहेको फाइल</string>
+    <string name="settings_sound_picker_select_title">अलार्मको आवाज रोज्नुहोस्</string>
+    <string name="settings_audio_routing">अडियो आउटपुट</string>
+    <string name="settings_ring_speaker_title">हेडफोन जोडिएको बेला पनि स्पिकरमा बजाउनुहोस्</string>
+    <string name="settings_ring_speaker_subtitle">तारयुक्त वा ब्लुटुथ अडियो जोडिएको बेला पनि फोनको स्पिकर चर्को राख्नुहोस्।</string>
+    <string name="settings_escalating_title">बिस्तारै सुरु गरेर पूरा भोल्युमसम्म बढाउनुहोस्</string>
+    <string name="settings_escalating_subtitle_format">%d सेकेन्डमा बिस्तारै बढ्छ, ताकि तपाईं सहज रूपमा ब्युँझनुहोस्</string>
+    <string name="settings_ramp_duration_format">बढ्ने अवधि: %d सेकेन्ड</string>
+    <string name="settings_ramp_15s">15 सेकेन्ड</string>
+    <string name="settings_ramp_60s">60 सेकेन्ड</string>
+    <string name="settings_alarm_duration">अलार्मको अवधि</string>
+    <string name="settings_alarm_duration_subtitle">आफैँ बन्द हुनुअघि अलार्म कति बेर बज्छ।</string>
+    <string name="settings_alarm_duration_format">बज्ने अवधि: %d मिनेट</string>
+    <string name="settings_alarm_duration_min">1 मिनेट</string>
+    <string name="settings_alarm_duration_max">15 मिनेट</string>
+    <string name="settings_background_running">ब्याकग्राउन्डमा चल्ने</string>
+    <string name="settings_battery_exemption">ब्याट्री छुट</string>
+    <string name="settings_battery_exempt_yes">प्रतिबन्धरहित — अलार्म भरपर्दो रूपमा बज्नेछ</string>
+    <string name="settings_battery_exempt_no">प्रतिबन्धित — अलार्म नबज्न सक्छ</string>
+    <string name="settings_battery_open">खोल्नुहोस्</string>
+    <string name="settings_debug_logs">डिबग लगहरू</string>
+    <string name="settings_debug_logs_subtitle">अलार्मका समस्या पत्ता लगाउन लगहरू सेयर गर्नुहोस्।</string>
+    <string name="settings_debug_logs_app">एप लगहरू</string>
+    <string name="settings_debug_logs_gps">GPS लगहरू</string>
+
+    <!-- About screen -->
+    <string name="about_title">बारेमा</string>
+    <string name="about_version_format">संस्करण %s</string>
+    <string name="about_privacy">गोपनीयता नीति</string>
+    <string name="about_terms">प्रयोगका सर्तहरू</string>
+    <string name="about_licenses">ओपन सोर्स इजाजतपत्रहरू</string>
+    <string name="about_made_with_love">यात्रुहरूका लागि माया ♥ सहित बनाइएको।</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">%s का लागि अलार्म सेट गरियो</string>
+    <string name="snackbar_alarm_updated_format">%s का लागि अलार्म अपडेट गरियो</string>
+    <string name="snackbar_no_recent_fix">हालको स्थान सङ्केत भेटिएन — खुला ठाउँमा गएर हेर्नुहोस्।</string>
+    <string name="snackbar_couldnt_read_location">तपाईंको स्थान पत्ता लगाउन सकिएन।</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">खोजको समय सकियो — आफ्नो कनेक्सन जाँच्नुहोस्।</string>
+    <string name="error_no_internet">इन्टरनेट कनेक्सन छैन।</string>
+    <string name="error_too_many_requests">धेरै अनुरोधहरू — केही बेरपछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="error_search_down">खोज सेवा बन्द छ — केही बेरपछि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="error_search_unavailable_format">खोज उपलब्ध छैन (%d)।</string>
+    <string name="error_search_unavailable">खोज उपलब्ध छैन।</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Station Alarm सेवा</string>
+    <string name="notif_channel_service_desc">ट्र्याकिङको अवस्था देखाउँछ</string>
+    <string name="notif_channel_alerts">Station Alarm अलर्टहरू</string>
+    <string name="notif_channel_alerts_desc">उच्च प्राथमिकताका अलार्म अलर्टहरू</string>
+    <string name="notif_foreground_title">Station Alarm</string>
+    <string name="notif_foreground_stop_all">सबै रोक्नुहोस्</string>
+    <string name="notif_alert_title_format">स्टेसन आइपुग्यो: %s</string>
+    <string name="notif_alert_body_default">तपाईं आफ्नो गन्तव्यमा आइपुग्नुभएको छ।</string>
+    <string name="notif_alert_body_reminder_format">रिमाइन्डर: %s</string>
+    <string name="notif_alert_dismiss">बन्द गर्नुहोस्</string>
+    <string name="notif_watchdog_title">GPS खोजिँदैछ…</string>
+    <string name="notif_watchdog_body_format">ट्र्याकिङ जारी छ — पछिल्लो स्थान %d मिनेट अघि प्राप्त भएको थियो।</string>
+    <string name="notif_watchdog_default_body">ट्र्याकिङ जारी छ — स्थान सङ्केत फर्किनासाथ फेरि सुरु हुनेछ।</string>
+    <string name="notif_watchdog_location_off_title">स्थान बन्द छ</string>
+    <string name="notif_watchdog_location_off_body">स्थान अन गर्न ट्याप गर्नुहोस् — तबसम्म अलार्म रोकिएको रहनेछ।</string>
+    <string name="notif_audio_failure_title">अलार्म चुपचाप बज्यो</string>
+    <string name="notif_audio_failure_body_format">%s बजे अडियो प्रणालीमा त्रुटि — कम्पन मात्र।</string>
+    <string name="notif_boot_restart_title">रिस्टार्ट आवश्यक छ</string>
+    <string name="notif_boot_restart_body">आफ्ना अलार्महरू फेरि सक्रिय गर्न StationAlarm खोल्नुहोस्।</string>
+    <string name="notif_nearest_format">नजिकको स्टेसन: %1$s — %2$s कि.मि.</string>
+    <string name="notif_monitoring_count_format">%d वटा स्टेसनको निगरानी गरिँदैछ…</string>
+    <string name="notif_monitoring_default">स्टेसनहरूको निगरानी गरिँदैछ…</string>
+    <string name="notif_alarm_ringing_count_format">अलार्म बजिरहेको छ — आइपुगेका स्टेसन: %d</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">अपडेट आवश्यक छ</string>
+    <string name="force_update_body">अलार्महरू भरपर्दो रूपमा काम गरिरहन StationAlarm को नयाँ संस्करण आवश्यक छ। जारी राख्न कृपया अपडेट गर्नुहोस्।</string>
+    <string name="force_update_button">अहिले अपडेट गर्नुहोस्</string>
+    <string name="maintenance_default_body">सेवा अस्थायी रूपमा उपलब्ध छैन। हामी यसलाई ठीक गर्दैछौं।</string>
+</resources>

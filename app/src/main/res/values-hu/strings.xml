@@ -1,0 +1,202 @@
+<resources>
+    <!-- Hungarian (hu) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Mégse</string>
+    <string name="common_remove">Eltávolítás</string>
+    <string name="common_back">Vissza</string>
+    <string name="common_open_settings">Beállítások megnyitása</string>
+    <string name="common_not_now">Most nem</string>
+
+    <string name="tab_alarms">Ébresztők</string>
+    <string name="tab_map">Térkép</string>
+    <string name="nav_menu">Menü</string>
+    <string name="nav_settings">Beállítások</string>
+    <string name="nav_about">Névjegy</string>
+    <string name="nav_rate_us">Értékeljen minket</string>
+    <string name="nav_share_app">Alkalmazás megosztása</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Helyhozzáférés szükséges</string>
+    <string name="permission_location_body">A StationAlarm működéséhez a helyhozzáférés „Mindig engedélyezés” beállítására van szükség, hogy felébressze Önt és megszólaltassa az ébresztőt, amikor az úti célja közelébe ér, akkor is, ha az alkalmazás be van zárva, vagy a telefon zárolva van.</string>
+    <string name="permission_location_steps">• Koppintson lent a „Beállítások” elemre\n• Koppintson az „Engedélyek” elemre\n• Válassza a „Hely” lehetőséget\n• Válassza a „Mindig engedélyezés” lehetőséget</string>
+    <string name="permission_notifications_title">Értesítések engedélyezése</string>
+    <string name="permission_notifications_body">A StationAlarm alkalmazásnak értesítési engedélyre van szüksége, hogy zárolt telefonon is megjeleníthesse az ébresztőket. Enélkül az ébresztő csak némán, a háttérben szólalhat meg, és Ön lekésheti a megállóját.</string>
+
+    <string name="gps_disabled_title">A GPS ki van kapcsolva</string>
+    <string name="gps_disabled_body">Engedélyezze, hogy a StationAlarm bekapcsolja a helymeghatározási szolgáltatásokat a pontos követéshez.</string>
+    <string name="gps_disabled_turn_on">GPS bekapcsolása</string>
+
+    <string name="volume_low_title">Alacsony az ébresztő hangereje</string>
+    <string name="volume_low_body">Az ébresztő hangereje 50 százalék alatt van. Növelje meg, hogy az ébresztő megbízhatóan felébressze.</string>
+    <string name="volume_low_increase">Maximumra növelés</string>
+    <string name="volume_low_keep">Jelenlegi megtartása</string>
+
+    <string name="battery_sheet_title">Megbízható ébresztők</string>
+    <string name="battery_sheet_body">Épp most állított be ébresztőt — gondoskodjunk róla, hogy tényleg fel is ébressze. Akkumulátoroptimalizálás alóli kivétel nélkül az Android altatásba küldheti a StationAlarm alkalmazást, és az ébresztő késve vagy egyáltalán nem szólal meg.</string>
+    <string name="battery_sheet_open">Beállítások megnyitása</string>
+    <string name="battery_sheet_skip">Kihagyás egyelőre</string>
+    <string name="battery_sheet_dont_ask_again">Ne kérdezzen többé</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Próbálja ki a StationAlarm alkalmazást — helyalapú ébresztő vonatos utazásokhoz és más helyekhez.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">A StationAlarm megosztása</string>
+
+    <string name="home_search_placeholder">Állomás keresése ébresztő hozzáadásához…</string>
+    <string name="home_clear">Törlés</string>
+    <string name="home_hint_type_more">Írjon be legalább 2 karaktert</string>
+    <string name="home_hint_no_stations">Nem található állomás</string>
+    <string name="home_empty_title">Még nincs ébresztő</string>
+    <string name="home_empty_body">Keressen egy állomást fent, vagy tűzzön ki egy jelölőt a térképen.</string>
+    <string name="home_empty_open_map">Térkép megnyitása</string>
+    <string name="home_remove_title">Eltávolítja az ébresztőt?</string>
+    <string name="home_remove_body_format">Ezzel leáll a figyelés: %s.</string>
+
+    <string name="card_badge_alarm">Ébresztő</string>
+    <string name="card_badge_notify">Értesítés</string>
+    <string name="card_badge_ringing">Szól</string>
+    <string name="card_badge_paused">Szüneteltetve</string>
+    <string name="card_alerts_within_format">Ébresztés %s távolságon belül</string>
+    <string name="card_last_triggered_format">Utoljára aktiválva: %s</string>
+    <string name="card_paused_body">Szüneteltetve — a folytatáshoz kapcsolja be a kapcsolót</string>
+    <string name="card_locating">Helymeghatározás…</string>
+    <string name="card_reminder_format">„%s”</string>
+    <string name="card_action_edit">Szerkesztés</string>
+    <string name="card_action_map">Térkép</string>
+    <string name="card_action_remove">Ébresztő eltávolítása</string>
+    <string name="card_action_rename">Ébresztő átnevezése</string>
+    <string name="card_action_save_name">Név mentése</string>
+    <string name="card_action_cancel_rename">Átnevezés megszakítása</string>
+
+    <string name="time_today_format">Ma %s</string>
+    <string name="time_yesterday_format">Tegnap %s</string>
+
+    <string name="alarm_config_name_label">Az ébresztő neve</string>
+    <string name="alarm_config_default_name">Ébresztő</string>
+    <string name="alarm_config_section_distance">Ébresztési távolság</string>
+    <string name="alarm_config_ring_when_within">Megszólal ennyi távolságon belül</string>
+    <string name="alarm_config_reminder_label">Emlékeztető megjegyzés (nem kötelező)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Emlékeztető megjelenítése az ébresztéskor</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Megjelenik az ébresztő képernyőjén és az értesítésben.</string>
+    <string name="alarm_config_section_alert_by">Jelzés módja</string>
+    <string name="alarm_config_channel_notify">Értesítés</string>
+    <string name="alarm_config_channel_vibrate">Rezgés</string>
+    <string name="alarm_config_channel_sound">Hang</string>
+    <string name="alarm_config_set">Ébresztő beállítása</string>
+    <string name="alarm_config_update">Ébresztő frissítése</string>
+
+    <string name="map_search_placeholder">Hely, nevezetesség, cím keresése…</string>
+    <string name="map_search_clear">Törlés</string>
+    <string name="map_search_attribution">A keresést a LocationIQ.com biztosítja</string>
+    <string name="map_my_location">Saját helyzet</string>
+    <string name="map_pin_dropped_default">Kitűzött jelölő</string>
+    <string name="map_pin_loading_address">Cím betöltése…</string>
+    <string name="map_perimeter">Körzet</string>
+    <string name="map_set_alarm">Ébresztő beállítása</string>
+    <string name="map_view_focus_radius_format">Ébresztési sugár: %s km</string>
+    <string name="map_hint_railway_station">India · Vasútállomás</string>
+
+    <string name="alarm_screen_wake_up">Ébredjen!</string>
+    <string name="alarm_screen_arrived_at">Megérkezett ide</string>
+    <string name="alarm_screen_dismiss">Leállítás</string>
+    <string name="alarm_screen_press_button_hint">A leállításhoz nyomja meg bármelyik fizikai gombot</string>
+    <string name="alarm_screen_default_destination">Úti cél</string>
+
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_distance_unit">Távolság mértékegysége</string>
+    <string name="settings_distance_km">Kilométer</string>
+    <string name="settings_distance_miles">Mérföld</string>
+    <string name="settings_theme">Téma</string>
+    <string name="settings_theme_system">Rendszer alapértelmezése</string>
+    <string name="settings_theme_light">Világos</string>
+    <string name="settings_theme_dark">Sötét</string>
+    <string name="settings_language">Nyelv</string>
+    <string name="settings_language_system">Rendszer alapértelmezése</string>
+    <string name="settings_language_more_coming">Hamarosan további nyelvek érkeznek.</string>
+    <string name="settings_alarm_sound">Ébresztő hangja</string>
+    <string name="settings_alarm_sound_current_format">Jelenlegi: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ A hang nem érhető el — a javításhoz válassza ki újra.</string>
+    <string name="settings_alarm_sound_change">Módosítás</string>
+    <string name="settings_alarm_sound_reselect">Újraválasztás</string>
+    <string name="settings_alarm_sound_reset">Visszaállítás</string>
+    <string name="settings_alarm_sound_test">Ébresztő tesztelése (3 mp)</string>
+    <string name="settings_alarm_sound_default_name">Alapértelmezett ébresztő</string>
+    <string name="settings_alarm_sound_custom_name">Egyéni hang</string>
+    <string name="settings_sound_picker_title">Ébresztőhang kiválasztása</string>
+    <string name="settings_sound_picker_body">Válassza ki az ébresztőhang forrását.</string>
+    <string name="settings_sound_picker_system">Rendszer csengőhangjai</string>
+    <string name="settings_sound_picker_file">Helyi fájl</string>
+    <string name="settings_sound_picker_select_title">Ébresztőhang kiválasztása</string>
+    <string name="settings_audio_routing">Hangkimenet</string>
+    <string name="settings_ring_speaker_title">Szóljon a hangszóró fejhallgatóval is</string>
+    <string name="settings_ring_speaker_subtitle">A telefon hangszórója akkor is hangos marad, ha vezetékes vagy Bluetooth-os hangeszköz csatlakozik.</string>
+    <string name="settings_escalating_title">Induljon halkan, majd erősödjön teljes hangerőre</string>
+    <string name="settings_escalating_subtitle_format">A hangerő fokozatosan nő %d mp alatt, hogy természetesen ébredjen</string>
+    <string name="settings_ramp_duration_format">Erősödés időtartama: %d mp</string>
+    <string name="settings_ramp_15s">15 mp</string>
+    <string name="settings_ramp_60s">60 mp</string>
+    <string name="settings_alarm_duration">Ébresztés időtartama</string>
+    <string name="settings_alarm_duration_subtitle">Mennyi ideig szól az ébresztő az automatikus leállás előtt.</string>
+    <string name="settings_alarm_duration_format">Szól: %d percig</string>
+    <string name="settings_alarm_duration_min">1 perc</string>
+    <string name="settings_alarm_duration_max">15 perc</string>
+    <string name="settings_background_running">Futás a háttérben</string>
+    <string name="settings_battery_exemption">Akkumulátoroptimalizálás alóli kivétel</string>
+    <string name="settings_battery_exempt_yes">Korlátlan — az ébresztők megbízhatóan megszólalnak</string>
+    <string name="settings_battery_exempt_no">Korlátozott — az ébresztő elmaradhat</string>
+    <string name="settings_battery_open">Megnyitás</string>
+    <string name="settings_debug_logs">Hibakeresési naplók</string>
+    <string name="settings_debug_logs_subtitle">Naplók megosztása az ébresztési problémák diagnosztizálásához.</string>
+    <string name="settings_debug_logs_app">Alkalmazásnaplók</string>
+    <string name="settings_debug_logs_gps">GPS-naplók</string>
+
+    <string name="about_title">Névjegy</string>
+    <string name="about_version_format">Verzió: %s</string>
+    <string name="about_privacy">Adatvédelmi irányelvek</string>
+    <string name="about_terms">Felhasználási feltételek</string>
+    <string name="about_licenses">Nyílt forráskódú licencek</string>
+    <string name="about_made_with_love">Szeretettel készült az utazóknak ♥</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Ébresztő beállítva ide: %s</string>
+    <string name="snackbar_alarm_updated_format">Ébresztő frissítve ide: %s</string>
+    <string name="snackbar_no_recent_fix">Nincs friss helymeghatározás — próbáljon nyílt területre menni.</string>
+    <string name="snackbar_couldnt_read_location">Nem sikerült lekérni a tartózkodási helyét.</string>
+
+    <string name="error_search_timed_out">A keresés időtúllépés miatt megszakadt — ellenőrizze a kapcsolatot.</string>
+    <string name="error_no_internet">Nincs internetkapcsolat.</string>
+    <string name="error_too_many_requests">Túl sok kérés — próbálja újra egy pillanat múlva.</string>
+    <string name="error_search_down">A keresési szolgáltatás nem működik — próbálja újra hamarosan.</string>
+    <string name="error_search_unavailable_format">A keresés nem érhető el (%d).</string>
+    <string name="error_search_unavailable">A keresés nem érhető el.</string>
+
+    <string name="notif_channel_service">StationAlarm szolgáltatás</string>
+    <string name="notif_channel_service_desc">A követés állapotát mutatja</string>
+    <string name="notif_channel_alerts">StationAlarm ébresztések</string>
+    <string name="notif_channel_alerts_desc">Magas prioritású ébresztési jelzések</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Összes leállítása</string>
+    <string name="notif_alert_title_format">Állomás elérve: %s</string>
+    <string name="notif_alert_body_default">Megérkezett az úti céljához.</string>
+    <string name="notif_alert_body_reminder_format">Emlékeztető: %s</string>
+    <string name="notif_alert_dismiss">Leállítás</string>
+    <string name="notif_watchdog_title">GPS keresése…</string>
+    <string name="notif_watchdog_body_format">A követés folytatódik — az utolsó helymeghatározás %d perccel ezelőtt volt.</string>
+    <string name="notif_watchdog_default_body">A követés folytatódik — újraindul, amint ismét van helymeghatározás.</string>
+    <string name="notif_watchdog_location_off_title">A helymeghatározás ki van kapcsolva</string>
+    <string name="notif_watchdog_location_off_body">Koppintson a helymeghatározás bekapcsolásához — addig az ébresztő szünetel.</string>
+    <string name="notif_audio_failure_title">Az ébresztő némán szólalt meg</string>
+    <string name="notif_audio_failure_body_format">Hangrendszerhiba ekkor: %s — csak rezgés.</string>
+    <string name="notif_boot_restart_title">Újraindítás szükséges</string>
+    <string name="notif_boot_restart_body">Nyissa meg a StationAlarm alkalmazást az ébresztők újbóli bekapcsolásához.</string>
+    <string name="notif_nearest_format">Legközelebbi állomás: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Figyelt állomások: %d…</string>
+    <string name="notif_monitoring_default">Állomások figyelése…</string>
+    <string name="notif_alarm_ringing_count_format">Szól az ébresztő — elért állomások: %d</string>
+
+    <string name="force_update_title">Frissítés szükséges</string>
+    <string name="force_update_body">Az ébresztők megbízható működéséhez a StationAlarm újabb verziójára van szükség. A folytatáshoz frissítsen.</string>
+    <string name="force_update_button">Frissítés most</string>
+    <string name="maintenance_default_body">A szolgáltatás átmenetileg nem érhető el. Dolgozunk rajta.</string>
+</resources>

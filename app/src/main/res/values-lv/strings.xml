@@ -1,0 +1,202 @@
+<resources>
+    <!-- Latvian (lv) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Atcelt</string>
+    <string name="common_remove">Noņemt</string>
+    <string name="common_back">Atpakaļ</string>
+    <string name="common_open_settings">Atvērt iestatījumus</string>
+    <string name="common_not_now">Ne tagad</string>
+
+    <string name="tab_alarms">Modinātāji</string>
+    <string name="tab_map">Karte</string>
+    <string name="nav_menu">Izvēlne</string>
+    <string name="nav_settings">Iestatījumi</string>
+    <string name="nav_about">Par lietotni</string>
+    <string name="nav_rate_us">Novērtējiet mūs</string>
+    <string name="nav_share_app">Kopīgot lietotni</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Nepieciešama piekļuve atrašanās vietai</string>
+    <string name="permission_location_body">StationAlarm nepieciešama atrašanās vietas piekļuve „Atļaut visu laiku“, lai varētu jūs pamodināt un atskaņot modinātāju, kad tuvojaties galamērķim, arī tad, ja lietotne ir aizvērta vai tālrunis ir bloķēts.</string>
+    <string name="permission_location_steps">• Zemāk pieskarieties vienumam „Iestatījumi“\n• Pieskarieties vienumam „Atļaujas“\n• Atlasiet „Atrašanās vieta“\n• Izvēlieties „Atļaut visu laiku“</string>
+    <string name="permission_notifications_title">Ieslēdziet paziņojumus</string>
+    <string name="permission_notifications_body">StationAlarm nepieciešama paziņojumu atļauja, lai rādītu modinātājus, kamēr tālrunis ir bloķēts. Bez tās modinātājs var zvanīt nemanāmi fonā, un jūs nokavēsiet savu pieturu.</string>
+
+    <string name="gps_disabled_title">GPS ir izslēgts</string>
+    <string name="gps_disabled_body">Lūdzu, ļaujiet StationAlarm ieslēgt atrašanās vietas pakalpojumus, lai izsekošana būtu precīza.</string>
+    <string name="gps_disabled_turn_on">Ieslēgt GPS</string>
+
+    <string name="volume_low_title">Modinātāja skaļums ir zems</string>
+    <string name="volume_low_body">Jūsu modinātāja skaļums ir mazāks par 50%. Palieliniet to tagad, lai modinātājs jūs droši pamodinātu.</string>
+    <string name="volume_low_increase">Palielināt līdz maksimumam</string>
+    <string name="volume_low_keep">Atstāt pašreizējo</string>
+
+    <string name="battery_sheet_title">Nodrošiniet uzticamus modinātājus</string>
+    <string name="battery_sheet_body">Jūs tikko iestatījāt modinātāju — pārliecināsimies, ka tas jūs tiešām pamodinās. Bez akumulatora izņēmuma Android var iemidzināt StationAlarm, un modinātājs var nozvanīt novēloti vai vispār nenozvanīt.</string>
+    <string name="battery_sheet_open">Atvērt iestatījumus</string>
+    <string name="battery_sheet_skip">Izlaist pagaidām</string>
+    <string name="battery_sheet_dont_ask_again">Vairs nejautāt</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Iepazīstiet StationAlarm — uz atrašanās vietu balstītu vilciena un vietu modinātāja lietotni.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Kopīgot StationAlarm</string>
+
+    <string name="home_search_placeholder">Meklējiet staciju, lai pievienotu modinātāju…</string>
+    <string name="home_clear">Notīrīt</string>
+    <string name="home_hint_type_more">Ievadiet vismaz 2 rakstzīmes</string>
+    <string name="home_hint_no_stations">Stacijas nav atrastas</string>
+    <string name="home_empty_title">Vēl nav modinātāju</string>
+    <string name="home_empty_body">Meklējiet staciju augstāk vai atzīmējiet vietu kartē.</string>
+    <string name="home_empty_open_map">Atvērt karti</string>
+    <string name="home_remove_title">Noņemt modinātāju?</string>
+    <string name="home_remove_body_format">Tiks pārtraukta uzraudzība: %s.</string>
+
+    <string name="card_badge_alarm">Modinātājs</string>
+    <string name="card_badge_notify">Paziņojums</string>
+    <string name="card_badge_ringing">Zvana</string>
+    <string name="card_badge_paused">Pauzēts</string>
+    <string name="card_alerts_within_format">Brīdina %s attālumā</string>
+    <string name="card_last_triggered_format">Pēdējoreiz iedarbināts: %s</string>
+    <string name="card_paused_body">Pauzēts — pārslēdziet slēdzi, lai atsāktu</string>
+    <string name="card_locating">Nosaka atrašanās vietu…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Rediģēt</string>
+    <string name="card_action_map">Karte</string>
+    <string name="card_action_remove">Noņemt modinātāju</string>
+    <string name="card_action_rename">Pārdēvēt modinātāju</string>
+    <string name="card_action_save_name">Saglabāt nosaukumu</string>
+    <string name="card_action_cancel_rename">Atcelt pārdēvēšanu</string>
+
+    <string name="time_today_format">Šodien %s</string>
+    <string name="time_yesterday_format">Vakar %s</string>
+
+    <string name="alarm_config_name_label">Modinātāja nosaukums</string>
+    <string name="alarm_config_default_name">Modinātājs</string>
+    <string name="alarm_config_section_distance">Brīdinājuma attālums</string>
+    <string name="alarm_config_ring_when_within">Zvanīt, kad atlicis</string>
+    <string name="alarm_config_reminder_label">Atgādinājuma piezīme (pēc izvēles)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Rādīt atgādinājumu, kad modinātājs zvana</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Tiek rādīts modinātāja ekrānā un paziņojumā.</string>
+    <string name="alarm_config_section_alert_by">Brīdināt ar</string>
+    <string name="alarm_config_channel_notify">Paziņojums</string>
+    <string name="alarm_config_channel_vibrate">Vibrācija</string>
+    <string name="alarm_config_channel_sound">Skaņa</string>
+    <string name="alarm_config_set">Iestatīt modinātāju</string>
+    <string name="alarm_config_update">Atjaunināt modinātāju</string>
+
+    <string name="map_search_placeholder">Meklējiet vietu, orientieri, adresi…</string>
+    <string name="map_search_clear">Notīrīt</string>
+    <string name="map_search_attribution">Meklēšanu nodrošina LocationIQ.com</string>
+    <string name="map_my_location">Mana atrašanās vieta</string>
+    <string name="map_pin_dropped_default">Atzīmēta vieta</string>
+    <string name="map_pin_loading_address">Ielādē adresi...</string>
+    <string name="map_perimeter">Zona</string>
+    <string name="map_set_alarm">Iestatīt modinātāju</string>
+    <string name="map_view_focus_radius_format">Brīdinājuma rādiuss: %s km</string>
+    <string name="map_hint_railway_station">Indija · Dzelzceļa stacija</string>
+
+    <string name="alarm_screen_wake_up">Mostieties!</string>
+    <string name="alarm_screen_arrived_at">Ierašanās vieta</string>
+    <string name="alarm_screen_dismiss">Izslēgt</string>
+    <string name="alarm_screen_press_button_hint">Nospiediet jebkuru fizisko pogu, lai izslēgtu</string>
+    <string name="alarm_screen_default_destination">Galamērķis</string>
+
+    <string name="settings_title">Iestatījumi</string>
+    <string name="settings_distance_unit">Attāluma vienība</string>
+    <string name="settings_distance_km">Kilometri</string>
+    <string name="settings_distance_miles">Jūdzes</string>
+    <string name="settings_theme">Motīvs</string>
+    <string name="settings_theme_system">Sistēmas noklusējums</string>
+    <string name="settings_theme_light">Gaišs</string>
+    <string name="settings_theme_dark">Tumšs</string>
+    <string name="settings_language">Valoda</string>
+    <string name="settings_language_system">Sistēmas noklusējums</string>
+    <string name="settings_language_more_coming">Drīzumā būs pieejamas vēl citas valodas.</string>
+    <string name="settings_alarm_sound">Modinātāja skaņa</string>
+    <string name="settings_alarm_sound_current_format">Pašreizējā: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Skaņa nav pieejama — atlasiet vēlreiz, lai to labotu.</string>
+    <string name="settings_alarm_sound_change">Mainīt</string>
+    <string name="settings_alarm_sound_reselect">Atlasīt vēlreiz</string>
+    <string name="settings_alarm_sound_reset">Atiestatīt</string>
+    <string name="settings_alarm_sound_test">Pārbaudīt modinātāju (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Noklusējuma modinātājs</string>
+    <string name="settings_alarm_sound_custom_name">Pielāgota skaņa</string>
+    <string name="settings_sound_picker_title">Izvēlieties modinātāja skaņu</string>
+    <string name="settings_sound_picker_body">Izvēlieties modinātāja skaņas avotu.</string>
+    <string name="settings_sound_picker_system">Sistēmas zvana signāli</string>
+    <string name="settings_sound_picker_file">Lokāls fails</string>
+    <string name="settings_sound_picker_select_title">Atlasiet modinātāja skaņu</string>
+    <string name="settings_audio_routing">Skaņas izvade</string>
+    <string name="settings_ring_speaker_title">Zvanīt skaļrunī arī ar austiņām</string>
+    <string name="settings_ring_speaker_subtitle">Tālruņa skaļrunis paliek skaļš, kad ir pievienotas vadu vai Bluetooth austiņas.</string>
+    <string name="settings_escalating_title">Sākt klusi, palielināt līdz pilnam skaļumam</string>
+    <string name="settings_escalating_subtitle_format">Skaļums pakāpeniski palielinās %d s laikā, lai jūs pamostos dabiski</string>
+    <string name="settings_ramp_duration_format">Palielināšanas ilgums: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Modinātāja ilgums</string>
+    <string name="settings_alarm_duration_subtitle">Cik ilgi modinātājs zvana pirms automātiskas apturēšanas.</string>
+    <string name="settings_alarm_duration_format">Zvana: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Darbība fonā</string>
+    <string name="settings_battery_exemption">Akumulatora izņēmums</string>
+    <string name="settings_battery_exempt_yes">Bez ierobežojumiem — modinātāji zvanīs droši</string>
+    <string name="settings_battery_exempt_no">Ierobežots — modinātāji var nenozvanīt</string>
+    <string name="settings_battery_open">Atvērt</string>
+    <string name="settings_debug_logs">Atkļūdošanas žurnāli</string>
+    <string name="settings_debug_logs_subtitle">Kopīgojiet žurnālus, lai palīdzētu diagnosticēt modinātāja problēmas.</string>
+    <string name="settings_debug_logs_app">Lietotnes žurnāli</string>
+    <string name="settings_debug_logs_gps">GPS žurnāli</string>
+
+    <string name="about_title">Par lietotni</string>
+    <string name="about_version_format">Versija %s</string>
+    <string name="about_privacy">Privātuma politika</string>
+    <string name="about_terms">Lietošanas noteikumi</string>
+    <string name="about_licenses">Atvērtā pirmkoda licences</string>
+    <string name="about_made_with_love">Radīts ar ♥ ceļotājiem.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Modinātājs iestatīts: %s</string>
+    <string name="snackbar_alarm_updated_format">Modinātājs atjaunināts: %s</string>
+    <string name="snackbar_no_recent_fix">Nav nesenas atrašanās vietas — mēģiniet doties uz atklātu vietu.</string>
+    <string name="snackbar_couldnt_read_location">Nevarēja noteikt jūsu atrašanās vietu.</string>
+
+    <string name="error_search_timed_out">Meklēšanas laiks beidzās — pārbaudiet savienojumu.</string>
+    <string name="error_no_internet">Nav interneta savienojuma.</string>
+    <string name="error_too_many_requests">Pārāk daudz pieprasījumu — pēc brīža mēģiniet vēlreiz.</string>
+    <string name="error_search_down">Meklēšanas pakalpojums nedarbojas — drīz mēģiniet vēlreiz.</string>
+    <string name="error_search_unavailable_format">Meklēšana nav pieejama (%d).</string>
+    <string name="error_search_unavailable">Meklēšana nav pieejama.</string>
+
+    <string name="notif_channel_service">Stacijas modinātāja pakalpojums</string>
+    <string name="notif_channel_service_desc">Rāda izsekošanas statusu</string>
+    <string name="notif_channel_alerts">Stacijas modinātāja brīdinājumi</string>
+    <string name="notif_channel_alerts_desc">Augstas prioritātes modinātāja brīdinājumi</string>
+    <string name="notif_foreground_title">Stacijas modinātājs</string>
+    <string name="notif_foreground_stop_all">Apturēt visu</string>
+    <string name="notif_alert_title_format">Sasniegta stacija: %s</string>
+    <string name="notif_alert_body_default">Galamērķis ir sasniegts.</string>
+    <string name="notif_alert_body_reminder_format">Atgādinājums: %s</string>
+    <string name="notif_alert_dismiss">Izslēgt</string>
+    <string name="notif_watchdog_title">Meklē GPS…</string>
+    <string name="notif_watchdog_body_format">Izsekošana turpinās — pēdējā atrašanās vieta noteikta pirms %d min.</string>
+    <string name="notif_watchdog_default_body">Izsekošana turpinās — atsāksies, kad atrašanās vieta atkal būs pieejama.</string>
+    <string name="notif_watchdog_location_off_title">Atrašanās vieta ir izslēgta</string>
+    <string name="notif_watchdog_location_off_body">Pieskarieties, lai ieslēgtu atrašanās vietu — līdz tam modinātājs ir apturēts.</string>
+    <string name="notif_audio_failure_title">Modinātājs iedarbojās bez skaņas</string>
+    <string name="notif_audio_failure_body_format">Audio sistēmas kļūda (%s) — tikai vibrācija.</string>
+    <string name="notif_boot_restart_title">Nepieciešama restartēšana</string>
+    <string name="notif_boot_restart_body">Atveriet StationAlarm, lai atkal aktivizētu savus modinātājus.</string>
+    <string name="notif_nearest_format">Tuvākā stacija: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Uzraudzīto staciju skaits: %d...</string>
+    <string name="notif_monitoring_default">Uzrauga stacijas...</string>
+    <string name="notif_alarm_ringing_count_format">Modinātājs zvana — sasniegto staciju skaits: %d</string>
+
+    <string name="force_update_title">Nepieciešams atjauninājums</string>
+    <string name="force_update_body">Lai modinātāji darbotos droši, nepieciešama jaunāka StationAlarm versija. Lūdzu, atjauniniet, lai turpinātu.</string>
+    <string name="force_update_button">Atjaunināt tagad</string>
+    <string name="maintenance_default_body">Pakalpojums īslaicīgi nav pieejams. Mēs jau strādājam pie tā.</string>
+</resources>

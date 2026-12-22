@@ -1,0 +1,221 @@
+<resources>
+    <!-- Armenian (hy) — machine translation, pending native-speaker review -->
+
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Չեղարկել</string>
+    <string name="common_remove">Հեռացնել</string>
+    <string name="common_back">Հետ</string>
+    <string name="common_open_settings">Բացել կարգավորումները</string>
+    <string name="common_not_now">Ոչ հիմա</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">Զարթուցիչներ</string>
+    <string name="tab_map">Քարտեզ</string>
+    <string name="nav_menu">Ընտրացանկ</string>
+    <string name="nav_settings">Կարգավորումներ</string>
+    <string name="nav_about">Հավելվածի մասին</string>
+    <string name="nav_rate_us">Գնահատեք մեզ</string>
+    <string name="nav_share_app">Կիսվել հավելվածով</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">Պահանջվում է մուտք դեպի տեղադրություն</string>
+    <string name="permission_location_body">StationAlarm-ին անհրաժեշտ է «Միշտ թույլատրել» տեղադրության հասանելիություն, որպեսզի նպատակակետին մոտենալիս զարթուցիչը միանա և արթնացնի ձեզ՝ նույնիսկ երբ հավելվածը փակ է կամ հեռախոսը կողպված է։</string>
+    <string name="permission_location_steps">• Ներքևում սեղմեք «Կարգավորումներ»\n• Սեղմեք «Թույլտվություններ»\n• Ընտրեք «Տեղադրություն»\n• Ընտրեք «Միշտ թույլատրել»</string>
+    <string name="permission_notifications_title">Միացրեք ծանուցումները</string>
+    <string name="permission_notifications_body">StationAlarm-ին անհրաժեշտ է ծանուցումների թույլտվություն՝ հեռախոսի կողպված վիճակում զարթուցիչը ցուցադրելու համար։ Առանց դրա զարթուցիչը կարող է հետին պլանում աշխատել անձայն, և դուք կարող եք բաց թողնել ձեր կանգառը։</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS-ն անջատված է</string>
+    <string name="gps_disabled_body">Խնդրում ենք թույլ տալ StationAlarm-ին միացնել տեղադրության ծառայությունները՝ ճշգրիտ հետևման համար։</string>
+    <string name="gps_disabled_turn_on">Միացնել GPS-ը</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">Զարթուցիչի ձայնը ցածր է</string>
+    <string name="volume_low_body">Ձեր զարթուցիչի ձայնը 50%-ից ցածր է։ Բարձրացրեք այն հիմա, որպեսզի զարթուցիչը հուսալիորեն արթնացնի ձեզ։</string>
+    <string name="volume_low_increase">Բարձրացնել առավելագույնի</string>
+    <string name="volume_low_keep">Թողնել ընթացիկը</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">Պահպանեք զարթուցիչների հուսալիությունը</string>
+    <string name="battery_sheet_body">Դուք նոր զարթուցիչ եք դրել — համոզվենք, որ այն իսկապես կարթնացնի ձեզ։ Եթե մարտկոցի սահմանափակումը հանված չէ, Android-ը կարող է StationAlarm-ը «քնեցնել», և զարթուցիչը կարող է ուշանալ կամ ընդհանրապես չաշխատել։</string>
+    <string name="battery_sheet_open">Բացել կարգավորումները</string>
+    <string name="battery_sheet_skip">Բաց թողնել առայժմ</string>
+    <string name="battery_sheet_dont_ask_again">Այլևս չհարցնել</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Փորձեք StationAlarm-ը՝ տեղադրության վրա հիմնված զարթուցիչ գնացքի կամ վայրի համար։\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Կիսվել StationAlarm-ով</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">Որոնեք կայարան՝ զարթուցիչ ավելացնելու համար…</string>
+    <string name="home_clear">Մաքրել</string>
+    <string name="home_hint_type_more">Մուտքագրեք առնվազն 2 նիշ</string>
+    <string name="home_hint_no_stations">Կայարաններ չեն գտնվել</string>
+    <string name="home_empty_title">Զարթուցիչներ դեռ չկան</string>
+    <string name="home_empty_body">Որոնեք կայարան վերևում կամ քարտեզի վրա նշեք կետ։</string>
+    <string name="home_empty_open_map">Բացել քարտեզը</string>
+    <string name="home_remove_title">Հեռացնե՞լ զարթուցիչը</string>
+    <string name="home_remove_body_format">Հետևումը կդադարեցվի՝ %s։</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">Զարթուցիչ</string>
+    <string name="card_badge_notify">Ծանուցում</string>
+    <string name="card_badge_ringing">Զանգում է</string>
+    <string name="card_badge_paused">Դադարեցված</string>
+    <string name="card_alerts_within_format">Զգուշացում՝ %s հեռավորության վրա</string>
+    <string name="card_last_triggered_format">Վերջին անգամ գործարկվել է՝ %s</string>
+    <string name="card_paused_body">Դադարեցված է — շարունակելու համար միացրեք փոխարկիչը</string>
+    <string name="card_locating">Տեղորոշվում է…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">Խմբագրել</string>
+    <string name="card_action_map">Քարտեզ</string>
+    <string name="card_action_remove">Հեռացնել զարթուցիչը</string>
+    <string name="card_action_rename">Վերանվանել զարթուցիչը</string>
+    <string name="card_action_save_name">Պահպանել անունը</string>
+    <string name="card_action_cancel_rename">Չեղարկել վերանվանումը</string>
+
+    <string name="time_today_format">Այսօր %s</string>
+    <string name="time_yesterday_format">Երեկ %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">Զարթուցիչի անունը</string>
+    <string name="alarm_config_default_name">Զարթուցիչ</string>
+    <string name="alarm_config_section_distance">Զգուշացման հեռավորություն</string>
+    <string name="alarm_config_ring_when_within">Զանգել, երբ մնում է</string>
+    <string name="alarm_config_reminder_label">Հիշեցում (ըստ ցանկության)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Ցուցադրել հիշեցումը զարթուցիչի միանալիս</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Կցուցադրվի զարթուցիչի էկրանին և ծանուցման մեջ։</string>
+    <string name="alarm_config_section_alert_by">Զգուշացման եղանակ</string>
+    <string name="alarm_config_channel_notify">Ծանուցում</string>
+    <string name="alarm_config_channel_vibrate">Թրթռոց</string>
+    <string name="alarm_config_channel_sound">Ձայն</string>
+    <string name="alarm_config_set">Սահմանել զարթուցիչ</string>
+    <string name="alarm_config_update">Թարմացնել զարթուցիչը</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">Որոնեք վայր, տեսարժան վայր, հասցե…</string>
+    <string name="map_search_clear">Մաքրել</string>
+    <string name="map_search_attribution">Որոնում՝ LocationIQ.com</string>
+    <string name="map_my_location">Իմ տեղադրությունը</string>
+    <string name="map_pin_dropped_default">Նշված կետ</string>
+    <string name="map_pin_loading_address">Հասցեն բեռնվում է...</string>
+    <string name="map_perimeter">Պարագիծ</string>
+    <string name="map_set_alarm">Սահմանել զարթուցիչ</string>
+    <string name="map_view_focus_radius_format">Զգուշացման շառավիղ՝ %s կմ</string>
+    <string name="map_hint_railway_station">Հնդկաստան · Երկաթուղային կայարան</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">Արթնացեք!</string>
+    <string name="alarm_screen_arrived_at">Հասել եք</string>
+    <string name="alarm_screen_dismiss">Անջատել</string>
+    <string name="alarm_screen_press_button_hint">Անջատելու համար սեղմեք ցանկացած ֆիզիկական կոճակ</string>
+    <string name="alarm_screen_default_destination">Նպատակակետ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Կարգավորումներ</string>
+    <string name="settings_distance_unit">Հեռավորության միավոր</string>
+    <string name="settings_distance_km">Կիլոմետր</string>
+    <string name="settings_distance_miles">Մղոն</string>
+    <string name="settings_theme">Թեմա</string>
+    <string name="settings_theme_system">Համակարգի լռելյայն</string>
+    <string name="settings_theme_light">Լուսավոր</string>
+    <string name="settings_theme_dark">Մուգ</string>
+    <string name="settings_language">Լեզու</string>
+    <string name="settings_language_system">Համակարգի լռելյայն</string>
+    <string name="settings_language_more_coming">Շուտով նոր լեզուներ կավելանան։</string>
+    <string name="settings_alarm_sound">Զարթուցիչի ձայն</string>
+    <string name="settings_alarm_sound_current_format">Ընթացիկ՝ %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Ձայնը հասանելի չէ — շտկելու համար նորից ընտրեք։</string>
+    <string name="settings_alarm_sound_change">Փոխել</string>
+    <string name="settings_alarm_sound_reselect">Նորից ընտրել</string>
+    <string name="settings_alarm_sound_reset">Վերակայել</string>
+    <string name="settings_alarm_sound_test">Փորձարկել զարթուցիչը (3 վրկ)</string>
+    <string name="settings_alarm_sound_default_name">Լռելյայն զարթուցիչ</string>
+    <string name="settings_alarm_sound_custom_name">Սեփական ձայն</string>
+    <string name="settings_sound_picker_title">Ընտրեք զարթուցիչի ձայնը</string>
+    <string name="settings_sound_picker_body">Ընտրեք զարթուցիչի ձայնի աղբյուրը։</string>
+    <string name="settings_sound_picker_system">Համակարգի զանգերանգներ</string>
+    <string name="settings_sound_picker_file">Ֆայլ սարքից</string>
+    <string name="settings_sound_picker_select_title">Ընտրեք զարթուցիչի ձայնը</string>
+    <string name="settings_audio_routing">Ձայնի ելք</string>
+    <string name="settings_ring_speaker_title">Զանգել բարձրախոսով նաև ականջակալների հետ</string>
+    <string name="settings_ring_speaker_subtitle">Հեռախոսի բարձրախոսը կմնա բարձր, երբ միացված է լարային կամ Bluetooth աուդիո։</string>
+    <string name="settings_escalating_title">Սկսել հանգիստ, աստիճանաբար հասնել լրիվ ձայնի</string>
+    <string name="settings_escalating_subtitle_format">Ձայնը աստիճանաբար բարձրանում է %d վրկ-ի ընթացքում, որպեսզի բնականորեն արթնանաք</string>
+    <string name="settings_ramp_duration_format">Բարձրացման տևողություն՝ %d վրկ</string>
+    <string name="settings_ramp_15s">15 վրկ</string>
+    <string name="settings_ramp_60s">60 վրկ</string>
+    <string name="settings_alarm_duration">Զարթուցիչի տևողություն</string>
+    <string name="settings_alarm_duration_subtitle">Որքան ժամանակ է զարթուցիչը զանգում մինչև ավտոմատ կանգնելը։</string>
+    <string name="settings_alarm_duration_format">Զանգում է՝ %d րոպե</string>
+    <string name="settings_alarm_duration_min">1 րոպե</string>
+    <string name="settings_alarm_duration_max">15 րոպե</string>
+    <string name="settings_background_running">Աշխատանք հետին պլանում</string>
+    <string name="settings_battery_exemption">Մարտկոցի սահմանափակման բացառություն</string>
+    <string name="settings_battery_exempt_yes">Անսահմանափակ — զարթուցիչները հուսալիորեն կաշխատեն</string>
+    <string name="settings_battery_exempt_no">Սահմանափակված — զարթուցիչները կարող են չաշխատել</string>
+    <string name="settings_battery_open">Բացել</string>
+    <string name="settings_debug_logs">Վրիպազերծման մատյաններ</string>
+    <string name="settings_debug_logs_subtitle">Կիսվեք մատյաններով՝ զարթուցիչի խնդիրները ախտորոշելու համար։</string>
+    <string name="settings_debug_logs_app">Հավելվածի մատյաններ</string>
+    <string name="settings_debug_logs_gps">GPS մատյաններ</string>
+
+    <!-- About screen -->
+    <string name="about_title">Մասին</string>
+    <string name="about_version_format">Տարբերակ %s</string>
+    <string name="about_privacy">Գաղտնիության քաղաքականություն</string>
+    <string name="about_terms">Օգտագործման պայմաններ</string>
+    <string name="about_licenses">Բաց կոդով լիցենզիաներ</string>
+    <string name="about_made_with_love">Ստեղծված է ♥-ով ճանապարհորդների համար։</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">Զարթուցիչը դրվել է՝ %s</string>
+    <string name="snackbar_alarm_updated_format">Զարթուցիչը թարմացվել է՝ %s</string>
+    <string name="snackbar_no_recent_fix">Վերջին տեղադրությունը հայտնի չէ — փորձեք տեղափոխվել բաց տարածք։</string>
+    <string name="snackbar_couldnt_read_location">Չհաջողվեց որոշել ձեր տեղադրությունը։</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">Որոնումը ժամանակից դուրս եկավ — ստուգեք կապը։</string>
+    <string name="error_no_internet">Ինտերնետ կապ չկա։</string>
+    <string name="error_too_many_requests">Չափազանց շատ հարցումներ — փորձեք մի փոքր ուշ։</string>
+    <string name="error_search_down">Որոնման ծառայությունը չի աշխատում — փորձեք շուտով նորից։</string>
+    <string name="error_search_unavailable_format">Որոնումը հասանելի չէ (%d)։</string>
+    <string name="error_search_unavailable">Որոնումը հասանելի չէ։</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Կայարանային զարթուցիչի ծառայություն</string>
+    <string name="notif_channel_service_desc">Ցուցադրում է հետևման կարգավիճակը</string>
+    <string name="notif_channel_alerts">Կայարանային զարթուցիչի զգուշացումներ</string>
+    <string name="notif_channel_alerts_desc">Բարձր առաջնահերթության զարթուցիչի զգուշացումներ</string>
+    <string name="notif_foreground_title">Կայարանային զարթուցիչ</string>
+    <string name="notif_foreground_stop_all">Կանգնեցնել բոլորը</string>
+    <string name="notif_alert_title_format">Հասել եք կայարան՝ %s</string>
+    <string name="notif_alert_body_default">Դուք հասել եք ձեր նպատակակետին։</string>
+    <string name="notif_alert_body_reminder_format">Հիշեցում՝ %s</string>
+    <string name="notif_alert_dismiss">Անջատել</string>
+    <string name="notif_watchdog_title">GPS-ի որոնում…</string>
+    <string name="notif_watchdog_body_format">Հետևումը շարունակվում է — վերջին տեղադրությունը %d րոպե առաջ։</string>
+    <string name="notif_watchdog_default_body">Հետևումը շարունակվում է — կվերսկսվի, երբ տեղադրությունը վերադառնա։</string>
+    <string name="notif_watchdog_location_off_title">Տեղադրությունն անջատված է</string>
+    <string name="notif_watchdog_location_off_body">Սեղմեք՝ տեղադրությունը միացնելու համար — մինչ այդ զարթուցիչը դադարեցված է։</string>
+    <string name="notif_audio_failure_title">Զարթուցիչը միացավ անձայն</string>
+    <string name="notif_audio_failure_body_format">Աուդիոհամակարգի սխալ (%s) — միայն թրթռոց։</string>
+    <string name="notif_boot_restart_title">Պահանջվում է վերագործարկում</string>
+    <string name="notif_boot_restart_body">Բացեք StationAlarm-ը՝ զարթուցիչները նորից ակտիվացնելու համար։</string>
+    <string name="notif_nearest_format">Մոտակա կայարանը՝ %1$s — %2$s կմ</string>
+    <string name="notif_monitoring_count_format">Հետևում է %d կայարանի...</string>
+    <string name="notif_monitoring_default">Հետևում է կայարաններին...</string>
+    <string name="notif_alarm_ringing_count_format">Զարթուցիչը զանգում է — հասած կայարաններ՝ %d</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">Պահանջվում է թարմացում</string>
+    <string name="force_update_body">Զարթուցիչների հուսալի աշխատանքի համար անհրաժեշտ է StationAlarm-ի ավելի նոր տարբերակ։ Շարունակելու համար թարմացրեք։</string>
+    <string name="force_update_button">Թարմացնել հիմա</string>
+    <string name="maintenance_default_body">Ծառայությունը ժամանակավորապես անհասանելի է։ Մենք աշխատում ենք այս հարցի վրա։</string>
+</resources>

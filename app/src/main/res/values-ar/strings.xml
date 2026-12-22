@@ -1,0 +1,202 @@
+<resources>
+    <!-- Arabic (ar) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_remove">إزالة</string>
+    <string name="common_back">رجوع</string>
+    <string name="common_open_settings">فتح الإعدادات</string>
+    <string name="common_not_now">ليس الآن</string>
+
+    <string name="tab_alarms">المنبّهات</string>
+    <string name="tab_map">الخريطة</string>
+    <string name="nav_menu">القائمة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_about">حول التطبيق</string>
+    <string name="nav_rate_us">قيّمنا</string>
+    <string name="nav_share_app">مشاركة التطبيق</string>
+    <string name="nav_drawer_app_version_format">الإصدار %s</string>
+
+    <string name="permission_location_title">الوصول إلى الموقع مطلوب</string>
+    <string name="permission_location_body">يحتاج StationAlarm إلى إذن الموقع «السماح طوال الوقت» ليوقظك ويشغّل المنبّه عند اقترابك من وجهتك، حتى لو كان التطبيق مغلقًا أو هاتفك مقفلًا.</string>
+    <string name="permission_location_steps">• انقر على «الإعدادات» أدناه\n• انقر على «الأذونات»\n• اختر «الموقع»\n• اختر «السماح طوال الوقت»</string>
+    <string name="permission_notifications_title">تفعيل الإشعارات</string>
+    <string name="permission_notifications_body">يحتاج StationAlarm إلى إذن الإشعارات لعرض المنبّهات أثناء قفل هاتفك. وبدونه قد يعمل المنبّه بصمت في الخلفية وتفوتك محطتك.</string>
+
+    <string name="gps_disabled_title">خدمة GPS معطّلة</string>
+    <string name="gps_disabled_body">يُرجى السماح لتطبيق StationAlarm بتشغيل خدمات الموقع للحصول على تتبّع دقيق.</string>
+    <string name="gps_disabled_turn_on">تشغيل GPS</string>
+
+    <string name="volume_low_title">صوت المنبّه منخفض</string>
+    <string name="volume_low_body">صوت المنبّه أقل من 50%. ارفعه الآن لكي يوقظك المنبّه بشكل موثوق.</string>
+    <string name="volume_low_increase">رفع إلى الحد الأقصى</string>
+    <string name="volume_low_keep">إبقاء الحالي</string>
+
+    <string name="battery_sheet_title">حافظ على موثوقية المنبّهات</string>
+    <string name="battery_sheet_body">لقد ضبطت منبّهًا للتو — دعنا نتأكد من أنه سيوقظك فعلًا. فبدون استثناء من تحسين البطارية، قد يضع Android تطبيق StationAlarm في وضع السكون، وقد يرنّ المنبّه متأخرًا أو لا يرنّ على الإطلاق.</string>
+    <string name="battery_sheet_open">فتح الإعدادات</string>
+    <string name="battery_sheet_skip">تخطي الآن</string>
+    <string name="battery_sheet_dont_ask_again">عدم السؤال مرة أخرى</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">جرّب StationAlarm — تطبيق منبّه للقطارات والأماكن يعتمد على الموقع.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">مشاركة StationAlarm</string>
+
+    <string name="home_search_placeholder">ابحث عن محطة لإضافة منبّه…</string>
+    <string name="home_clear">مسح</string>
+    <string name="home_hint_type_more">اكتب حرفين على الأقل</string>
+    <string name="home_hint_no_stations">لم يتم العثور على محطات</string>
+    <string name="home_empty_title">لا توجد منبّهات بعد</string>
+    <string name="home_empty_body">ابحث عن محطة أعلاه، أو ضع دبوسًا على الخريطة.</string>
+    <string name="home_empty_open_map">فتح الخريطة</string>
+    <string name="home_remove_title">إزالة المنبّه؟</string>
+    <string name="home_remove_body_format">سيؤدي هذا إلى إيقاف مراقبة %s.</string>
+
+    <string name="card_badge_alarm">منبّه</string>
+    <string name="card_badge_notify">إشعار</string>
+    <string name="card_badge_ringing">يرنّ</string>
+    <string name="card_badge_paused">متوقف مؤقتًا</string>
+    <string name="card_alerts_within_format">تنبيه ضمن %s</string>
+    <string name="card_last_triggered_format">آخر تفعيل: %s</string>
+    <string name="card_paused_body">متوقف مؤقتًا — شغّل المفتاح للاستئناف</string>
+    <string name="card_locating">جارٍ تحديد الموقع…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">تعديل</string>
+    <string name="card_action_map">الخريطة</string>
+    <string name="card_action_remove">إزالة المنبّه</string>
+    <string name="card_action_rename">إعادة تسمية المنبّه</string>
+    <string name="card_action_save_name">حفظ الاسم</string>
+    <string name="card_action_cancel_rename">إلغاء إعادة التسمية</string>
+
+    <string name="time_today_format">اليوم %s</string>
+    <string name="time_yesterday_format">أمس %s</string>
+
+    <string name="alarm_config_name_label">اسم المنبّه</string>
+    <string name="alarm_config_default_name">منبّه</string>
+    <string name="alarm_config_section_distance">مسافة التنبيه</string>
+    <string name="alarm_config_ring_when_within">يرنّ عند الاقتراب ضمن</string>
+    <string name="alarm_config_reminder_label">ملاحظة تذكير (اختيارية)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">إظهار التذكير عند رنين المنبّه</string>
+    <string name="alarm_config_reminder_toggle_subtitle">يظهر على شاشة المنبّه وفي الإشعار.</string>
+    <string name="alarm_config_section_alert_by">التنبيه عبر</string>
+    <string name="alarm_config_channel_notify">إشعار</string>
+    <string name="alarm_config_channel_vibrate">اهتزاز</string>
+    <string name="alarm_config_channel_sound">صوت</string>
+    <string name="alarm_config_set">ضبط المنبّه</string>
+    <string name="alarm_config_update">تحديث المنبّه</string>
+
+    <string name="map_search_placeholder">ابحث عن مكان أو معلم أو عنوان…</string>
+    <string name="map_search_clear">مسح</string>
+    <string name="map_search_attribution">البحث بواسطة LocationIQ.com</string>
+    <string name="map_my_location">موقعي</string>
+    <string name="map_pin_dropped_default">دبوس على الخريطة</string>
+    <string name="map_pin_loading_address">جارٍ تحميل العنوان…</string>
+    <string name="map_perimeter">النطاق</string>
+    <string name="map_set_alarm">ضبط المنبّه</string>
+    <string name="map_view_focus_radius_format">نطاق التنبيه: %s كم</string>
+    <string name="map_hint_railway_station">الهند · محطة قطار</string>
+
+    <string name="alarm_screen_wake_up">استيقظ!</string>
+    <string name="alarm_screen_arrived_at">وصلت إلى</string>
+    <string name="alarm_screen_dismiss">إيقاف</string>
+    <string name="alarm_screen_press_button_hint">اضغط أي زر فعلي في الهاتف لإيقاف المنبّه</string>
+    <string name="alarm_screen_default_destination">الوجهة</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_distance_unit">وحدة المسافة</string>
+    <string name="settings_distance_km">كيلومتر</string>
+    <string name="settings_distance_miles">ميل</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_system">افتراضي النظام</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_system">افتراضي النظام</string>
+    <string name="settings_language_more_coming">المزيد من اللغات قريبًا.</string>
+    <string name="settings_alarm_sound">صوت المنبّه</string>
+    <string name="settings_alarm_sound_current_format">الحالي: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ الصوت غير متاح — أعد التحديد للإصلاح.</string>
+    <string name="settings_alarm_sound_change">تغيير</string>
+    <string name="settings_alarm_sound_reselect">إعادة التحديد</string>
+    <string name="settings_alarm_sound_reset">إعادة ضبط</string>
+    <string name="settings_alarm_sound_test">اختبار المنبّه (3 ث)</string>
+    <string name="settings_alarm_sound_default_name">المنبّه الافتراضي</string>
+    <string name="settings_alarm_sound_custom_name">صوت مخصّص</string>
+    <string name="settings_sound_picker_title">اختيار صوت المنبّه</string>
+    <string name="settings_sound_picker_body">اختر مصدر صوت المنبّه.</string>
+    <string name="settings_sound_picker_system">نغمات النظام</string>
+    <string name="settings_sound_picker_file">ملف محلي</string>
+    <string name="settings_sound_picker_select_title">اختيار صوت المنبّه</string>
+    <string name="settings_audio_routing">توجيه الصوت</string>
+    <string name="settings_ring_speaker_title">تشغيل مكبّر الصوت مع سماعات الرأس</string>
+    <string name="settings_ring_speaker_subtitle">إبقاء مكبّر صوت الهاتف عاليًا عند توصيل سماعات سلكية أو بلوتوث.</string>
+    <string name="settings_escalating_title">ابدأ بصوت هادئ ثم ارفعه تدريجيًا إلى أقصى مستوى</string>
+    <string name="settings_escalating_subtitle_format">يرتفع الصوت تدريجيًا خلال %d ث لتستيقظ بشكل طبيعي</string>
+    <string name="settings_ramp_duration_format">مدة الارتفاع التدريجي: %d ث</string>
+    <string name="settings_ramp_15s">15 ث</string>
+    <string name="settings_ramp_60s">60 ث</string>
+    <string name="settings_alarm_duration">مدة المنبّه</string>
+    <string name="settings_alarm_duration_subtitle">المدة التي يرنّ فيها المنبّه قبل أن يتوقف تلقائيًا.</string>
+    <string name="settings_alarm_duration_format">يرنّ لمدة: %d د</string>
+    <string name="settings_alarm_duration_min">1 د</string>
+    <string name="settings_alarm_duration_max">15 د</string>
+    <string name="settings_background_running">التشغيل في الخلفية</string>
+    <string name="settings_battery_exemption">استثناء من تحسين البطارية</string>
+    <string name="settings_battery_exempt_yes">غير مقيّد — سترنّ المنبّهات بشكل موثوق</string>
+    <string name="settings_battery_exempt_no">مقيّد — قد لا تعمل المنبّهات</string>
+    <string name="settings_battery_open">فتح</string>
+    <string name="settings_debug_logs">سجلات التصحيح</string>
+    <string name="settings_debug_logs_subtitle">شارك السجلات لتشخيص مشكلات المنبّه.</string>
+    <string name="settings_debug_logs_app">سجلات التطبيق</string>
+    <string name="settings_debug_logs_gps">سجلات GPS</string>
+
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_version_format">الإصدار %s</string>
+    <string name="about_privacy">سياسة الخصوصية</string>
+    <string name="about_terms">شروط الاستخدام</string>
+    <string name="about_licenses">تراخيص المصدر المفتوح</string>
+    <string name="about_made_with_love">صُنع بـ ♥ للمسافرين.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">تم ضبط المنبّه لـ %s</string>
+    <string name="snackbar_alarm_updated_format">تم تحديث المنبّه لـ %s</string>
+    <string name="snackbar_no_recent_fix">لا يوجد تحديد حديث للموقع — حاول الانتقال إلى منطقة مفتوحة.</string>
+    <string name="snackbar_couldnt_read_location">تعذّرت قراءة موقعك.</string>
+
+    <string name="error_search_timed_out">انتهت مهلة البحث — تحقق من اتصالك.</string>
+    <string name="error_no_internet">لا يوجد اتصال بالإنترنت.</string>
+    <string name="error_too_many_requests">عدد الطلبات كبير جدًا — حاول مجددًا بعد قليل.</string>
+    <string name="error_search_down">خدمة البحث متوقفة — حاول مجددًا قريبًا.</string>
+    <string name="error_search_unavailable_format">البحث غير متاح (%d).</string>
+    <string name="error_search_unavailable">البحث غير متاح.</string>
+
+    <string name="notif_channel_service">خدمة StationAlarm</string>
+    <string name="notif_channel_service_desc">يعرض حالة التتبّع</string>
+    <string name="notif_channel_alerts">تنبيهات StationAlarm</string>
+    <string name="notif_channel_alerts_desc">تنبيهات المنبّه ذات الأولوية العالية</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">إيقاف الكل</string>
+    <string name="notif_alert_title_format">تم الوصول إلى المحطة: %s</string>
+    <string name="notif_alert_body_default">لقد وصلت إلى وجهتك.</string>
+    <string name="notif_alert_body_reminder_format">تذكير: %s</string>
+    <string name="notif_alert_dismiss">إيقاف</string>
+    <string name="notif_watchdog_title">جارٍ البحث عن إشارة GPS…</string>
+    <string name="notif_watchdog_body_format">التتبّع مستمر — آخر تحديد للموقع منذ %d د.</string>
+    <string name="notif_watchdog_default_body">التتبّع مستمر — سيُستأنف عند عودة تحديد الموقع.</string>
+    <string name="notif_watchdog_location_off_title">الموقع متوقف</string>
+    <string name="notif_watchdog_location_off_body">انقر لتفعيل الموقع — المنبّه متوقف مؤقتًا حتى ذلك الحين.</string>
+    <string name="notif_audio_failure_title">رنّ المنبّه دون صوت</string>
+    <string name="notif_audio_failure_body_format">خطأ في نظام الصوت عند %s — اهتزاز فقط.</string>
+    <string name="notif_boot_restart_title">يلزم إعادة التشغيل</string>
+    <string name="notif_boot_restart_body">افتح StationAlarm لإعادة تفعيل منبّهاتك.</string>
+    <string name="notif_nearest_format">أقرب محطة: %1$s — %2$s كم</string>
+    <string name="notif_monitoring_count_format">جارٍ مراقبة المحطات: %d</string>
+    <string name="notif_monitoring_default">جارٍ مراقبة المحطات…</string>
+    <string name="notif_alarm_ringing_count_format">المنبّه يرنّ — المحطات التي وصلت إليها: %d</string>
+
+    <string name="force_update_title">التحديث مطلوب</string>
+    <string name="force_update_body">يلزم إصدار أحدث من StationAlarm لضمان عمل المنبّهات بشكل موثوق. يُرجى التحديث للمتابعة.</string>
+    <string name="force_update_button">حدّث الآن</string>
+    <string name="maintenance_default_body">الخدمة غير متاحة مؤقتًا. نعمل على إصلاح ذلك.</string>
+</resources>

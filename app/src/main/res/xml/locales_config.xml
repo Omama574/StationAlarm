@@ -2,8 +2,9 @@
 <!--
   Declares which locales this app supports. Used by Android 13+ for the
   system-level per-app language picker (Settings > Apps > StationAlarm > Language).
-  Add more <locale android:name="xx"/> entries here as you ship translated
-  values-xx/ resource folders.
+  GENERATED LIST — keep it in step with the values-xx/ folders and with
+  util/SupportedLanguages.kt (LocalizationIntegrityTest fails if they drift).
+  See docs/LOCALIZATION.md for how to add a language.
 -->
 <locale-config xmlns:android="http://schemas.android.com/apk/res/android">
     <locale android:name="en"/>
@@ -27,4 +28,52 @@
     <locale android:name="te"/>
     <locale android:name="mr"/>
     <locale android:name="gu"/>
+    <locale android:name="kn"/>
+    <locale android:name="ml"/>
+    <locale android:name="pa"/>
+    <locale android:name="or"/>
+    <locale android:name="as"/>
+    <locale android:name="ne"/>
+    <locale android:name="ur"/>
+    <locale android:name="ar"/>
+    <locale android:name="fa"/>
+    <locale android:name="he"/>
+    <locale android:name="si"/>
+    <locale android:name="zh-CN"/>
+    <locale android:name="zh-TW"/>
+    <locale android:name="th"/>
+    <locale android:name="ms"/>
+    <locale android:name="fil"/>
+    <locale android:name="km"/>
+    <locale android:name="lo"/>
+    <locale android:name="am"/>
+    <locale android:name="ka"/>
+    <locale android:name="hy"/>
+    <locale android:name="kk"/>
+    <locale android:name="uk"/>
+    <locale android:name="el"/>
+    <locale android:name="bg"/>
+    <locale android:name="sr"/>
+    <locale android:name="mk"/>
+    <locale android:name="sq"/>
+    <locale android:name="sv"/>
+    <locale android:name="da"/>
+    <locale android:name="nb"/>
+    <locale android:name="fi"/>
+    <locale android:name="is"/>
+    <locale android:name="et"/>
+    <locale android:name="cs"/>
+    <locale android:name="sk"/>
+    <locale android:name="hu"/>
+    <locale android:name="ro"/>
+    <locale android:name="sl"/>
+    <locale android:name="hr"/>
+    <locale android:name="lt"/>
+    <locale android:name="lv"/>
+    <locale android:name="ca"/>
+    <locale android:name="az"/>
+    <locale android:name="uz"/>
+    <locale android:name="sw"/>
+    <locale android:name="af"/>
+    <locale android:name="zu"/>
 </locale-config>

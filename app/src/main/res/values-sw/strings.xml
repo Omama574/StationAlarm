@@ -1,0 +1,202 @@
+<resources>
+    <!-- Swahili (sw) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Ghairi</string>
+    <string name="common_remove">Ondoa</string>
+    <string name="common_back">Nyuma</string>
+    <string name="common_open_settings">Fungua Mipangilio</string>
+    <string name="common_not_now">Si Sasa</string>
+
+    <string name="tab_alarms">Kengele</string>
+    <string name="tab_map">Ramani</string>
+    <string name="nav_menu">Menyu</string>
+    <string name="nav_settings">Mipangilio</string>
+    <string name="nav_about">Kuhusu</string>
+    <string name="nav_rate_us">Tukadirie</string>
+    <string name="nav_share_app">Shiriki Programu</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Ruhusa ya Mahali Inahitajika</string>
+    <string name="permission_location_body">StationAlarm inahitaji ruhusa ya mahali ya “Ruhusu wakati wote” ili kukuamsha na kupiga kengele unapokaribia unakoenda, hata programu ikiwa imefungwa au simu ikiwa imefungwa.</string>
+    <string name="permission_location_steps">• Gusa “Mipangilio” hapa chini\n• Gusa “Ruhusa”\n• Chagua “Mahali”\n• Chagua “Ruhusu wakati wote”</string>
+    <string name="permission_notifications_title">Washa Arifa</string>
+    <string name="permission_notifications_body">StationAlarm inahitaji ruhusa ya arifa ili kuonyesha kengele wakati simu yako imefungwa. Bila ruhusa hiyo, kengele inaweza kulia kimya chinichini na ukakosa kituo chako.</string>
+
+    <string name="gps_disabled_title">GPS Imezimwa</string>
+    <string name="gps_disabled_body">Tafadhali ruhusu StationAlarm iwashe huduma za mahali kwa ufuatiliaji sahihi.</string>
+    <string name="gps_disabled_turn_on">Washa GPS</string>
+
+    <string name="volume_low_title">Sauti ya kengele ni ndogo</string>
+    <string name="volume_low_body">Sauti ya kengele yako iko chini ya 50%. Iongeze sasa ili kengele ikuamshe kwa uhakika.</string>
+    <string name="volume_low_increase">Ongeza hadi juu kabisa</string>
+    <string name="volume_low_keep">Acha kama ilivyo</string>
+
+    <string name="battery_sheet_title">Fanya kengele zitegemewe</string>
+    <string name="battery_sheet_body">Umeweka kengele sasa hivi — hebu tuhakikishe kweli itakuamsha. Bila kuondoa vikwazo vya betri kwa StationAlarm, Android inaweza kuiweka katika hali ya usingizi na kengele yako ikalia kwa kuchelewa au isilie kabisa.</string>
+    <string name="battery_sheet_open">Fungua mipangilio</string>
+    <string name="battery_sheet_skip">Ruka kwa sasa</string>
+    <string name="battery_sheet_dont_ask_again">Usiulize tena</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Angalia StationAlarm — programu ya kengele ya treni/mahali inayotegemea mahali ulipo.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Shiriki StationAlarm</string>
+
+    <string name="home_search_placeholder">Tafuta kituo ili kuongeza kengele…</string>
+    <string name="home_clear">Futa</string>
+    <string name="home_hint_type_more">Andika angalau herufi 2</string>
+    <string name="home_hint_no_stations">Hakuna vituo vilivyopatikana</string>
+    <string name="home_empty_title">Bado hakuna kengele</string>
+    <string name="home_empty_body">Tafuta kituo hapo juu, au weka pini kwenye ramani.</string>
+    <string name="home_empty_open_map">Fungua ramani</string>
+    <string name="home_remove_title">Ondoa kengele?</string>
+    <string name="home_remove_body_format">Hii itaacha kufuatilia %s.</string>
+
+    <string name="card_badge_alarm">Kengele</string>
+    <string name="card_badge_notify">Arifa</string>
+    <string name="card_badge_ringing">Inalia</string>
+    <string name="card_badge_paused">Imesitishwa</string>
+    <string name="card_alerts_within_format">Tahadhari ndani ya %s</string>
+    <string name="card_last_triggered_format">Ilipolia mara ya mwisho: %s</string>
+    <string name="card_paused_body">Imesitishwa — gusa swichi ili kuendelea</string>
+    <string name="card_locating">Inatafuta mahali…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">Hariri</string>
+    <string name="card_action_map">Ramani</string>
+    <string name="card_action_remove">Ondoa kengele</string>
+    <string name="card_action_rename">Badilisha jina la kengele</string>
+    <string name="card_action_save_name">Hifadhi jina</string>
+    <string name="card_action_cancel_rename">Ghairi kubadilisha jina</string>
+
+    <string name="time_today_format">Leo %s</string>
+    <string name="time_yesterday_format">Jana %s</string>
+
+    <string name="alarm_config_name_label">Jina la kengele</string>
+    <string name="alarm_config_default_name">Kengele</string>
+    <string name="alarm_config_section_distance">Umbali wa tahadhari</string>
+    <string name="alarm_config_ring_when_within">Lia ukiwa ndani ya</string>
+    <string name="alarm_config_reminder_label">Ujumbe wa kikumbusho (hiari)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Onyesha kikumbusho kengele inapolia</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Huonyeshwa kwenye skrini ya kengele na kwenye arifa.</string>
+    <string name="alarm_config_section_alert_by">Tahadharisha kwa</string>
+    <string name="alarm_config_channel_notify">Arifa</string>
+    <string name="alarm_config_channel_vibrate">Tetema</string>
+    <string name="alarm_config_channel_sound">Sauti</string>
+    <string name="alarm_config_set">Weka kengele</string>
+    <string name="alarm_config_update">Sasisha kengele</string>
+
+    <string name="map_search_placeholder">Tafuta mahali, alama maarufu, anwani…</string>
+    <string name="map_search_clear">Futa</string>
+    <string name="map_search_attribution">Utafutaji na LocationIQ.com</string>
+    <string name="map_my_location">Mahali nilipo</string>
+    <string name="map_pin_dropped_default">Pini Iliyowekwa</string>
+    <string name="map_pin_loading_address">Inapakia anwani...</string>
+    <string name="map_perimeter">Mzingo</string>
+    <string name="map_set_alarm">Weka Kengele</string>
+    <string name="map_view_focus_radius_format">Umbali wa tahadhari: %s km</string>
+    <string name="map_hint_railway_station">India · Kituo cha Reli</string>
+
+    <string name="alarm_screen_wake_up">Amka!</string>
+    <string name="alarm_screen_arrived_at">Umefika</string>
+    <string name="alarm_screen_dismiss">Zima</string>
+    <string name="alarm_screen_press_button_hint">Bonyeza kitufe chochote cha simu ili kuzima</string>
+    <string name="alarm_screen_default_destination">Unakoenda</string>
+
+    <string name="settings_title">Mipangilio</string>
+    <string name="settings_distance_unit">Kipimo cha Umbali</string>
+    <string name="settings_distance_km">Kilomita</string>
+    <string name="settings_distance_miles">Maili</string>
+    <string name="settings_theme">Mandhari</string>
+    <string name="settings_theme_system">Chaguomsingi la mfumo</string>
+    <string name="settings_theme_light">Mwanga</string>
+    <string name="settings_theme_dark">Giza</string>
+    <string name="settings_language">Lugha</string>
+    <string name="settings_language_system">Chaguomsingi la mfumo</string>
+    <string name="settings_language_more_coming">Lugha zaidi zinakuja hivi karibuni.</string>
+    <string name="settings_alarm_sound">Sauti ya Kengele</string>
+    <string name="settings_alarm_sound_current_format">Ya sasa: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Sauti haipatikani — chagua tena ili kurekebisha.</string>
+    <string name="settings_alarm_sound_change">Badilisha</string>
+    <string name="settings_alarm_sound_reselect">Chagua tena</string>
+    <string name="settings_alarm_sound_reset">Weka upya</string>
+    <string name="settings_alarm_sound_test">Jaribu kengele (sek 3)</string>
+    <string name="settings_alarm_sound_default_name">Kengele chaguomsingi</string>
+    <string name="settings_alarm_sound_custom_name">Sauti maalum</string>
+    <string name="settings_sound_picker_title">Chagua Sauti ya Kengele</string>
+    <string name="settings_sound_picker_body">Chagua chanzo cha sauti ya kengele yako.</string>
+    <string name="settings_sound_picker_system">Milio ya simu ya mfumo</string>
+    <string name="settings_sound_picker_file">Faili kwenye simu</string>
+    <string name="settings_sound_picker_select_title">Chagua sauti ya kengele</string>
+    <string name="settings_audio_routing">Njia ya Sauti</string>
+    <string name="settings_ring_speaker_title">Lia kwenye spika pamoja na vipokea sauti</string>
+    <string name="settings_ring_speaker_subtitle">Dumisha sauti kubwa kwenye spika ya simu wakati vipokea sauti vya waya au Bluetooth vimeunganishwa.</string>
+    <string name="settings_escalating_title">Anza taratibu, ongeza hadi sauti kamili</string>
+    <string name="settings_escalating_subtitle_format">Huongezeka polepole kwa sekunde %d ili uamke taratibu</string>
+    <string name="settings_ramp_duration_format">Muda wa kuongezeka: sekunde %d</string>
+    <string name="settings_ramp_15s">sek 15</string>
+    <string name="settings_ramp_60s">sek 60</string>
+    <string name="settings_alarm_duration">Muda wa Kengele</string>
+    <string name="settings_alarm_duration_subtitle">Kengele inalia kwa muda gani kabla ya kuzima yenyewe.</string>
+    <string name="settings_alarm_duration_format">Inalia kwa: dakika %d</string>
+    <string name="settings_alarm_duration_min">dak 1</string>
+    <string name="settings_alarm_duration_max">dak 15</string>
+    <string name="settings_background_running">Kuendesha Chinichini</string>
+    <string name="settings_battery_exemption">Kuondoa vikwazo vya betri</string>
+    <string name="settings_battery_exempt_yes">Bila vikwazo — kengele zitalia kwa uhakika</string>
+    <string name="settings_battery_exempt_no">Ina vikwazo — kengele zinaweza kutolia</string>
+    <string name="settings_battery_open">Fungua</string>
+    <string name="settings_debug_logs">Kumbukumbu za Utatuzi</string>
+    <string name="settings_debug_logs_subtitle">Shiriki kumbukumbu ili kuchunguza matatizo ya kengele.</string>
+    <string name="settings_debug_logs_app">Kumbukumbu za Programu</string>
+    <string name="settings_debug_logs_gps">Kumbukumbu za GPS</string>
+
+    <string name="about_title">Kuhusu</string>
+    <string name="about_version_format">Toleo %s</string>
+    <string name="about_privacy">Sera ya Faragha</string>
+    <string name="about_terms">Masharti ya Matumizi</string>
+    <string name="about_licenses">Leseni za Chanzo Huria</string>
+    <string name="about_made_with_love">Imetengenezwa kwa ♥ kwa ajili ya wasafiri.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Kengele imewekwa kwa %s</string>
+    <string name="snackbar_alarm_updated_format">Kengele imesasishwa kwa %s</string>
+    <string name="snackbar_no_recent_fix">Hakuna taarifa mpya ya mahali — jaribu kuhamia eneo wazi.</string>
+    <string name="snackbar_couldnt_read_location">Imeshindwa kusoma mahali ulipo.</string>
+
+    <string name="error_search_timed_out">Utafutaji umechukua muda mrefu — angalia muunganisho wako.</string>
+    <string name="error_no_internet">Hakuna muunganisho wa intaneti.</string>
+    <string name="error_too_many_requests">Maombi mengi mno — jaribu tena baada ya muda mfupi.</string>
+    <string name="error_search_down">Huduma ya utafutaji haifanyi kazi — jaribu tena hivi punde.</string>
+    <string name="error_search_unavailable_format">Utafutaji haupatikani (%d).</string>
+    <string name="error_search_unavailable">Utafutaji haupatikani.</string>
+
+    <string name="notif_channel_service">Huduma ya Station Alarm</string>
+    <string name="notif_channel_service_desc">Huonyesha hali ya ufuatiliaji</string>
+    <string name="notif_channel_alerts">Tahadhari za Station Alarm</string>
+    <string name="notif_channel_alerts_desc">Tahadhari za kengele zenye kipaumbele cha juu</string>
+    <string name="notif_foreground_title">Station Alarm</string>
+    <string name="notif_foreground_stop_all">Simamisha zote</string>
+    <string name="notif_alert_title_format">Kituo Kimefikiwa: %s</string>
+    <string name="notif_alert_body_default">Umefika unakoenda.</string>
+    <string name="notif_alert_body_reminder_format">Kikumbusho: %s</string>
+    <string name="notif_alert_dismiss">Zima</string>
+    <string name="notif_watchdog_title">Inatafuta GPS…</string>
+    <string name="notif_watchdog_body_format">Bado inafuatilia — taarifa ya mwisho ya mahali ilikuwa dakika %d zilizopita.</string>
+    <string name="notif_watchdog_default_body">Bado inafuatilia — itaendelea mara tu mahali patakapopatikana tena.</string>
+    <string name="notif_watchdog_location_off_title">Mahali pamezimwa</string>
+    <string name="notif_watchdog_location_off_body">Gusa ili kuwasha mahali — kengele imesitishwa hadi hapo.</string>
+    <string name="notif_audio_failure_title">Kengele imelia kimya</string>
+    <string name="notif_audio_failure_body_format">Hitilafu ya mfumo wa sauti saa %s — mtetemo pekee.</string>
+    <string name="notif_boot_restart_title">Inahitaji kuanzishwa upya</string>
+    <string name="notif_boot_restart_body">Fungua StationAlarm ili kuwasha tena kengele zako.</string>
+    <string name="notif_nearest_format">Kituo cha karibu zaidi: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Inafuatilia vituo %d...</string>
+    <string name="notif_monitoring_default">Inafuatilia vituo...</string>
+    <string name="notif_alarm_ringing_count_format">Kengele inalia — vituo %d vimefikiwa</string>
+
+    <string name="force_update_title">Sasisho linahitajika</string>
+    <string name="force_update_body">Toleo jipya la StationAlarm linahitajika ili kengele ziendelee kufanya kazi kwa uhakika. Tafadhali sasisha ili kuendelea.</string>
+    <string name="force_update_button">Sasisha sasa</string>
+    <string name="maintenance_default_body">Huduma haipatikani kwa muda. Tunaifanyia kazi.</string>
+</resources>

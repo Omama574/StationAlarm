@@ -1,0 +1,202 @@
+<resources>
+    <!-- Sinhala (si) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">අවලංගු කරන්න</string>
+    <string name="common_remove">ඉවත් කරන්න</string>
+    <string name="common_back">ආපසු</string>
+    <string name="common_open_settings">සැකසීම් විවෘත කරන්න</string>
+    <string name="common_not_now">දැන් නොවේ</string>
+
+    <string name="tab_alarms">එලාම්</string>
+    <string name="tab_map">සිතියම</string>
+    <string name="nav_menu">මෙනුව</string>
+    <string name="nav_settings">සැකසීම්</string>
+    <string name="nav_about">පිළිබඳව</string>
+    <string name="nav_rate_us">අපට ශ්‍රේණිගත කරන්න</string>
+    <string name="nav_share_app">යෙදුම බෙදාගන්න</string>
+    <string name="nav_drawer_app_version_format">අනුවාදය %s</string>
+
+    <string name="permission_location_title">ස්ථාන ප්‍රවේශය අවශ්‍යයි</string>
+    <string name="permission_location_body">යෙදුම වසා ඇති විට හෝ දුරකථනය අගුළු දමා ඇති විට වුවද, ඔබ ගමනාන්තය අසලට පැමිණි විට ඔබව අවදි කර එලාම් නාද කිරීමට StationAlarm හට “සැම විටම ඉඩ දෙන්න” ලෙස ස්ථාන ප්‍රවේශය අවශ්‍යයි.</string>
+    <string name="permission_location_steps">• පහතින් “සැකසීම්” මත තට්ටු කරන්න\n• “අවසර” මත තට්ටු කරන්න\n• “ස්ථානය” තෝරන්න\n• “සැම විටම ඉඩ දෙන්න” තෝරන්න</string>
+    <string name="permission_notifications_title">දැනුම්දීම් සක්‍රීය කරන්න</string>
+    <string name="permission_notifications_body">දුරකථනය අගුළු දමා ඇති විට එලාම් පෙන්වීමට StationAlarm හට දැනුම්දීම් අවසරය අවශ්‍යයි. එය නොමැතිව, එලාම් පසුබිමේ නිහඬව නාද විය හැකි අතර ඔබට ඔබේ නැවතුම්පළ මග හැරිය හැකිය.</string>
+
+    <string name="gps_disabled_title">GPS අක්‍රියයි</string>
+    <string name="gps_disabled_body">නිවැරදි ලුහුබැඳීම සඳහා ස්ථාන සේවා ක්‍රියාත්මක කිරීමට StationAlarm හට ඉඩ දෙන්න.</string>
+    <string name="gps_disabled_turn_on">GPS සක්‍රීය කරන්න</string>
+
+    <string name="volume_low_title">එලාම් හඬ අඩුයි</string>
+    <string name="volume_low_body">ඔබේ එලාම් හඬ 50%ට වඩා අඩුයි. එලාම් එක ඔබව විශ්වාසයෙන් අවදි කිරීමට දැන්ම එය වැඩි කරන්න.</string>
+    <string name="volume_low_increase">උපරිමයට වැඩි කරන්න</string>
+    <string name="volume_low_keep">වත්මන් අගය තබන්න</string>
+
+    <string name="battery_sheet_title">එලාම් විශ්වාසදායක ලෙස තබාගන්න</string>
+    <string name="battery_sheet_body">ඔබ දැන් එලාම් එකක් සකසා ඇත — එය සැබවින්ම ඔබව අවදි කරන බව තහවුරු කරගන්න. බැටරි ප්‍රශස්තිකරණයෙන් නිදහස් කිරීමක් නොමැතිව, Android මගින් StationAlarm නිද්‍රාවට පත් කළ හැකි අතර ඔබේ එලාම් ප්‍රමාද වී නාද විය හැකිය, නැතහොත් කිසිසේත් නාද නොවිය හැකිය.</string>
+    <string name="battery_sheet_open">සැකසීම් විවෘත කරන්න</string>
+    <string name="battery_sheet_skip">දැනට මඟ හරින්න</string>
+    <string name="battery_sheet_dont_ask_again">නැවත අසන්න එපා</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm බලන්න — ස්ථානය මත පදනම් වූ දුම්රිය/ස්ථාන එලාම් යෙදුමකි.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm බෙදාගන්න</string>
+
+    <string name="home_search_placeholder">එලාම් එකතු කිරීමට දුම්රියපළක් සොයන්න…</string>
+    <string name="home_clear">හිස් කරන්න</string>
+    <string name="home_hint_type_more">අවම වශයෙන් අක්ෂර 2ක් ටයිප් කරන්න</string>
+    <string name="home_hint_no_stations">දුම්රියපළවල් හමු නොවීය</string>
+    <string name="home_empty_title">තවම එලාම් නැත</string>
+    <string name="home_empty_body">ඉහතින් දුම්රියපළක් සොයන්න, නැතහොත් සිතියමේ පින් එකක් තබන්න.</string>
+    <string name="home_empty_open_map">සිතියම විවෘත කරන්න</string>
+    <string name="home_remove_title">එලාම් එක ඉවත් කරන්නද?</string>
+    <string name="home_remove_body_format">මෙය %s අධීක්ෂණය නවත්වනු ඇත.</string>
+
+    <string name="card_badge_alarm">එලාම්</string>
+    <string name="card_badge_notify">දැනුම්දීම</string>
+    <string name="card_badge_ringing">නාද වේ</string>
+    <string name="card_badge_paused">විරාමයි</string>
+    <string name="card_alerts_within_format">%s ඇතුළත දැනුම් දෙයි</string>
+    <string name="card_last_triggered_format">අවසන් වරට ක්‍රියාත්මක වූයේ: %s</string>
+    <string name="card_paused_body">විරාමයි — නැවත ආරම්භ කිරීමට ස්විචය සක්‍රීය කරන්න</string>
+    <string name="card_locating">ස්ථානය සොයමින්…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">සංස්කරණය</string>
+    <string name="card_action_map">සිතියම</string>
+    <string name="card_action_remove">එලාම් ඉවත් කරන්න</string>
+    <string name="card_action_rename">එලාම් නම වෙනස් කරන්න</string>
+    <string name="card_action_save_name">නම සුරකින්න</string>
+    <string name="card_action_cancel_rename">නම වෙනස් කිරීම අවලංගු කරන්න</string>
+
+    <string name="time_today_format">අද %s</string>
+    <string name="time_yesterday_format">ඊයේ %s</string>
+
+    <string name="alarm_config_name_label">එලාම් නම</string>
+    <string name="alarm_config_default_name">එලාම්</string>
+    <string name="alarm_config_section_distance">දැනුම් දීමේ දුර</string>
+    <string name="alarm_config_ring_when_within">දුර ඇතුළත නාද කරන්න</string>
+    <string name="alarm_config_reminder_label">මතක් කිරීමේ සටහන (විකල්ප)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">එලාම් එක නාද වන විට මතක් කිරීම පෙන්වන්න</string>
+    <string name="alarm_config_reminder_toggle_subtitle">එලාම් තිරයේ සහ දැනුම්දීමේ පෙන්වයි.</string>
+    <string name="alarm_config_section_alert_by">දැනුම් දෙන ක්‍රමය</string>
+    <string name="alarm_config_channel_notify">දැනුම්දීම</string>
+    <string name="alarm_config_channel_vibrate">කම්පනය</string>
+    <string name="alarm_config_channel_sound">ශබ්දය</string>
+    <string name="alarm_config_set">එලාම් සකසන්න</string>
+    <string name="alarm_config_update">එලාම් යාවත්කාලීන කරන්න</string>
+
+    <string name="map_search_placeholder">ස්ථානයක්, සලකුණක්, ලිපිනයක් සොයන්න…</string>
+    <string name="map_search_clear">හිස් කරන්න</string>
+    <string name="map_search_attribution">සෙවුම LocationIQ.com මගින්</string>
+    <string name="map_my_location">මගේ ස්ථානය</string>
+    <string name="map_pin_dropped_default">තැබූ පින් එක</string>
+    <string name="map_pin_loading_address">ලිපිනය පූරණය වෙමින්…</string>
+    <string name="map_perimeter">පරිමිතිය</string>
+    <string name="map_set_alarm">එලාම් සකසන්න</string>
+    <string name="map_view_focus_radius_format">දැනුම් දීමේ අරය: %s කි.මී.</string>
+    <string name="map_hint_railway_station">ඉන්දියාව · දුම්රියපළ</string>
+
+    <string name="alarm_screen_wake_up">අවදි වන්න!</string>
+    <string name="alarm_screen_arrived_at">ළඟා විය</string>
+    <string name="alarm_screen_dismiss">නවත්වන්න</string>
+    <string name="alarm_screen_press_button_hint">නවත්වීමට ඕනෑම භෞතික බොත්තමක් ඔබන්න</string>
+    <string name="alarm_screen_default_destination">ගමනාන්තය</string>
+
+    <string name="settings_title">සැකසීම්</string>
+    <string name="settings_distance_unit">දුර ඒකකය</string>
+    <string name="settings_distance_km">කිලෝමීටර්</string>
+    <string name="settings_distance_miles">සැතපුම්</string>
+    <string name="settings_theme">තේමාව</string>
+    <string name="settings_theme_system">පද්ධති පෙරනිමිය</string>
+    <string name="settings_theme_light">ආලෝක</string>
+    <string name="settings_theme_dark">අඳුරු</string>
+    <string name="settings_language">භාෂාව</string>
+    <string name="settings_language_system">පද්ධති පෙරනිමිය</string>
+    <string name="settings_language_more_coming">තවත් භාෂා ඉක්මනින්.</string>
+    <string name="settings_alarm_sound">එලාම් ශබ්දය</string>
+    <string name="settings_alarm_sound_current_format">වත්මන්: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ ශබ්දය නොමැත — නිවැරදි කිරීමට නැවත තෝරන්න.</string>
+    <string name="settings_alarm_sound_change">වෙනස් කරන්න</string>
+    <string name="settings_alarm_sound_reselect">නැවත තෝරන්න</string>
+    <string name="settings_alarm_sound_reset">යළි සකසන්න</string>
+    <string name="settings_alarm_sound_test">එලාම් පරීක්ෂා කරන්න (තත්පර 3)</string>
+    <string name="settings_alarm_sound_default_name">පෙරනිමි එලාම්</string>
+    <string name="settings_alarm_sound_custom_name">අභිරුචි ශබ්දය</string>
+    <string name="settings_sound_picker_title">එලාම් ශබ්දය තෝරන්න</string>
+    <string name="settings_sound_picker_body">ඔබේ එලාම් ශබ්දය සඳහා මූලාශ්‍රයක් තෝරන්න.</string>
+    <string name="settings_sound_picker_system">පද්ධති රින්ටෝන්</string>
+    <string name="settings_sound_picker_file">දේශීය ගොනුව</string>
+    <string name="settings_sound_picker_select_title">එලාම් ශබ්දය තෝරන්න</string>
+    <string name="settings_audio_routing">ශබ්ද ප්‍රතිදානය</string>
+    <string name="settings_ring_speaker_title">හෙඩ්ෆෝන් සමඟ ස්පීකරයෙන් නාද කරන්න</string>
+    <string name="settings_ring_speaker_subtitle">වයර් හෝ බ්ලූටූත් ශ්‍රව්‍ය සම්බන්ධ කර ඇති විට දුරකථන ස්පීකරය ඉහළ හඬින් තබන්න.</string>
+    <string name="settings_escalating_title">නිහඬව ආරම්භ වී, පූර්ණ හඬට වැඩි වේ</string>
+    <string name="settings_escalating_subtitle_format">ඔබ ස්වභාවිකව අවදි වීමට තත්පර %d ක් තුළ ක්‍රමයෙන් වැඩි වේ</string>
+    <string name="settings_ramp_duration_format">ක්‍රමයෙන් වැඩි වීමේ කාලය: තත්පර %d</string>
+    <string name="settings_ramp_15s">තත්පර 15</string>
+    <string name="settings_ramp_60s">තත්පර 60</string>
+    <string name="settings_alarm_duration">එලාම් කාලය</string>
+    <string name="settings_alarm_duration_subtitle">ස්වයංක්‍රීයව නවතින තෙක් එලාම් නාද වන කාලය.</string>
+    <string name="settings_alarm_duration_format">නාද වන කාලය: මිනිත්තු %d</string>
+    <string name="settings_alarm_duration_min">මිනිත්තු 1</string>
+    <string name="settings_alarm_duration_max">මිනිත්තු 15</string>
+    <string name="settings_background_running">පසුබිමෙහි ධාවනය</string>
+    <string name="settings_battery_exemption">බැටරි නිදහස් කිරීම</string>
+    <string name="settings_battery_exempt_yes">සීමා රහිතයි — එලාම් විශ්වාසයෙන් නාද වේ</string>
+    <string name="settings_battery_exempt_no">සීමිතයි — එලාම් මග හැරිය හැක</string>
+    <string name="settings_battery_open">විවෘත කරන්න</string>
+    <string name="settings_debug_logs">දෝෂ නිරාකරණ ලොග</string>
+    <string name="settings_debug_logs_subtitle">එලාම් ගැටළු හඳුනාගැනීමට ලොග බෙදාගන්න.</string>
+    <string name="settings_debug_logs_app">යෙදුම් ලොග</string>
+    <string name="settings_debug_logs_gps">GPS ලොග</string>
+
+    <string name="about_title">පිළිබඳව</string>
+    <string name="about_version_format">අනුවාදය %s</string>
+    <string name="about_privacy">රහස්‍යතා ප්‍රතිපත්තිය</string>
+    <string name="about_terms">භාවිත කොන්දේසි</string>
+    <string name="about_licenses">විවෘත මූලාශ්‍ර බලපත්‍ර</string>
+    <string name="about_made_with_love">ගමන්කරුවන් වෙනුවෙන් ♥ ඇතිව සාදන ලදී.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">%s සඳහා එලාම් සකසන ලදී</string>
+    <string name="snackbar_alarm_updated_format">%s සඳහා එලාම් යාවත්කාලීන කරන ලදී</string>
+    <string name="snackbar_no_recent_fix">මෑත ස්ථාන දත්ත නැත — විවෘත ප්‍රදේශයකට යාමට උත්සාහ කරන්න.</string>
+    <string name="snackbar_couldnt_read_location">ඔබේ ස්ථානය කියවීමට නොහැකි විය.</string>
+
+    <string name="error_search_timed_out">සෙවුම කල් ඉකුත් විය — ඔබේ සම්බන්ධතාව පරීක්ෂා කරන්න.</string>
+    <string name="error_no_internet">අන්තර්ජාල සම්බන්ධතාවයක් නැත.</string>
+    <string name="error_too_many_requests">ඉල්ලීම් අධිකයි — මද වේලාවකින් නැවත උත්සාහ කරන්න.</string>
+    <string name="error_search_down">සෙවුම් සේවාව ක්‍රියා විරහිතයි — ටික වේලාවකින් නැවත උත්සාහ කරන්න.</string>
+    <string name="error_search_unavailable_format">සෙවුම නොමැත (%d).</string>
+    <string name="error_search_unavailable">සෙවුම නොමැත.</string>
+
+    <string name="notif_channel_service">StationAlarm සේවාව</string>
+    <string name="notif_channel_service_desc">ලුහුබැඳීමේ තත්ත්වය පෙන්වයි</string>
+    <string name="notif_channel_alerts">StationAlarm දැනුම් දීම්</string>
+    <string name="notif_channel_alerts_desc">ඉහළ ප්‍රමුඛතා එලාම් දැනුම් දීම්</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">සියල්ල නවත්වන්න</string>
+    <string name="notif_alert_title_format">දුම්රියපළට ළඟා විය: %s</string>
+    <string name="notif_alert_body_default">ඔබ ඔබේ ගමනාන්තයට ළඟා වී ඇත.</string>
+    <string name="notif_alert_body_reminder_format">මතක් කිරීම: %s</string>
+    <string name="notif_alert_dismiss">නවත්වන්න</string>
+    <string name="notif_watchdog_title">GPS සොයමින්…</string>
+    <string name="notif_watchdog_body_format">ලුහුබැඳීම දිගටම — අවසන් ස්ථානය මිනිත්තු %d කට පෙර.</string>
+    <string name="notif_watchdog_default_body">ලුහුබැඳීම දිගටම — ස්ථානය නැවත ලැබුණු විට ඉදිරියට යයි.</string>
+    <string name="notif_watchdog_location_off_title">ස්ථානය අක්‍රියයි</string>
+    <string name="notif_watchdog_location_off_body">ස්ථානය සක්‍රීය කිරීමට තට්ටු කරන්න — ඒ දක්වා එලාම් විරාමයි.</string>
+    <string name="notif_audio_failure_title">එලාම් නිහඬව ක්‍රියාත්මක විය</string>
+    <string name="notif_audio_failure_body_format">%s වේලාවේ ශ්‍රව්‍ය පද්ධති දෝෂයක් — කම්පනය පමණි.</string>
+    <string name="notif_boot_restart_title">නැවත ආරම්භ කිරීම අවශ්‍යයි</string>
+    <string name="notif_boot_restart_body">ඔබේ එලාම් නැවත සක්‍රීය කිරීමට StationAlarm විවෘත කරන්න.</string>
+    <string name="notif_nearest_format">ළඟම දුම්රියපළ: %1$s — %2$s කි.මී.</string>
+    <string name="notif_monitoring_count_format">දුම්රියපළවල් අධීක්ෂණය කරමින්: %d</string>
+    <string name="notif_monitoring_default">දුම්රියපළවල් අධීක්ෂණය කරමින්…</string>
+    <string name="notif_alarm_ringing_count_format">එලාම් නාද වේ — ළඟා වූ දුම්රියපළවල්: %d</string>
+
+    <string name="force_update_title">යාවත්කාලීන කිරීම අවශ්‍යයි</string>
+    <string name="force_update_body">එලාම් විශ්වාසදායක ලෙස ක්‍රියා කිරීමට StationAlarm හි නව අනුවාදයක් අවශ්‍යයි. ඉදිරියට යාමට කරුණාකර යාවත්කාලීන කරන්න.</string>
+    <string name="force_update_button">දැන් යාවත්කාලීන කරන්න</string>
+    <string name="maintenance_default_body">සේවාව තාවකාලිකව නොමැත. අපි එය නිරාකරණය කරමින් සිටිමු.</string>
+</resources>

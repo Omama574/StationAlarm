@@ -1,0 +1,202 @@
+<resources>
+    <!-- Malay (ms) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Batal</string>
+    <string name="common_remove">Alih keluar</string>
+    <string name="common_back">Kembali</string>
+    <string name="common_open_settings">Buka Tetapan</string>
+    <string name="common_not_now">Bukan Sekarang</string>
+
+    <string name="tab_alarms">Penggera</string>
+    <string name="tab_map">Peta</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_settings">Tetapan</string>
+    <string name="nav_about">Perihal</string>
+    <string name="nav_rate_us">Nilaikan Kami</string>
+    <string name="nav_share_app">Kongsi Apl</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Akses Lokasi Diperlukan</string>
+    <string name="permission_location_body">StationAlarm memerlukan akses lokasi “Benarkan sepanjang masa” untuk membangunkan anda dan membunyikan penggera apabila anda menghampiri destinasi, walaupun apl ditutup atau telefon anda dikunci.</string>
+    <string name="permission_location_steps">• Ketik “Tetapan” di bawah\n• Ketik “Kebenaran”\n• Pilih “Lokasi”\n• Pilih “Benarkan sepanjang masa”</string>
+    <string name="permission_notifications_title">Dayakan Pemberitahuan</string>
+    <string name="permission_notifications_body">StationAlarm memerlukan kebenaran pemberitahuan untuk memaparkan penggera semasa telefon anda dikunci. Tanpanya, penggera mungkin berbunyi secara senyap di latar belakang dan anda akan terlepas perhentian anda.</string>
+
+    <string name="gps_disabled_title">GPS Dimatikan</string>
+    <string name="gps_disabled_body">Sila benarkan StationAlarm menghidupkan perkhidmatan lokasi untuk penjejakan yang tepat.</string>
+    <string name="gps_disabled_turn_on">Hidupkan GPS</string>
+
+    <string name="volume_low_title">Kelantangan penggera rendah</string>
+    <string name="volume_low_body">Kelantangan penggera anda di bawah 50%. Naikkan sekarang supaya penggera dapat membangunkan anda dengan pasti.</string>
+    <string name="volume_low_increase">Naikkan ke maksimum</string>
+    <string name="volume_low_keep">Kekalkan semasa</string>
+
+    <string name="battery_sheet_title">Pastikan penggera boleh dipercayai</string>
+    <string name="battery_sheet_body">Anda baru sahaja menetapkan penggera — mari pastikan ia benar-benar membangunkan anda. Tanpa pengecualian pengoptimuman bateri, Android boleh menidurkan StationAlarm dan penggera anda mungkin berbunyi lewat atau langsung tidak berbunyi.</string>
+    <string name="battery_sheet_open">Buka tetapan</string>
+    <string name="battery_sheet_skip">Langkau buat masa ini</string>
+    <string name="battery_sheet_dont_ask_again">Jangan tanya lagi</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Cuba StationAlarm — apl penggera kereta api/tempat berasaskan lokasi.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Kongsi StationAlarm</string>
+
+    <string name="home_search_placeholder">Cari stesen untuk menambah penggera…</string>
+    <string name="home_clear">Kosongkan</string>
+    <string name="home_hint_type_more">Taip sekurang-kurangnya 2 aksara</string>
+    <string name="home_hint_no_stations">Tiada stesen ditemui</string>
+    <string name="home_empty_title">Belum ada penggera</string>
+    <string name="home_empty_body">Cari stesen di atas, atau letakkan pin pada peta.</string>
+    <string name="home_empty_open_map">Buka peta</string>
+    <string name="home_remove_title">Alih keluar penggera?</string>
+    <string name="home_remove_body_format">Ini akan menghentikan pemantauan %s.</string>
+
+    <string name="card_badge_alarm">Penggera</string>
+    <string name="card_badge_notify">Beritahu</string>
+    <string name="card_badge_ringing">Berbunyi</string>
+    <string name="card_badge_paused">Dijeda</string>
+    <string name="card_alerts_within_format">Beri amaran dalam %s</string>
+    <string name="card_last_triggered_format">Terakhir dicetuskan: %s</string>
+    <string name="card_paused_body">Dijeda — togol suis untuk menyambung semula</string>
+    <string name="card_locating">Mencari lokasi…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">Edit</string>
+    <string name="card_action_map">Peta</string>
+    <string name="card_action_remove">Alih keluar penggera</string>
+    <string name="card_action_rename">Namakan semula penggera</string>
+    <string name="card_action_save_name">Simpan nama</string>
+    <string name="card_action_cancel_rename">Batal namakan semula</string>
+
+    <string name="time_today_format">Hari ini %s</string>
+    <string name="time_yesterday_format">Semalam %s</string>
+
+    <string name="alarm_config_name_label">Nama penggera</string>
+    <string name="alarm_config_default_name">Penggera</string>
+    <string name="alarm_config_section_distance">Jarak amaran</string>
+    <string name="alarm_config_ring_when_within">Berbunyi apabila dalam lingkungan</string>
+    <string name="alarm_config_reminder_label">Nota peringatan (pilihan)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Tunjukkan peringatan apabila penggera berbunyi</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Dipaparkan pada skrin penggera dan pemberitahuan.</string>
+    <string name="alarm_config_section_alert_by">Beri amaran melalui</string>
+    <string name="alarm_config_channel_notify">Beritahu</string>
+    <string name="alarm_config_channel_vibrate">Getar</string>
+    <string name="alarm_config_channel_sound">Bunyi</string>
+    <string name="alarm_config_set">Tetapkan penggera</string>
+    <string name="alarm_config_update">Kemas kini penggera</string>
+
+    <string name="map_search_placeholder">Cari tempat, mercu tanda, alamat…</string>
+    <string name="map_search_clear">Kosongkan</string>
+    <string name="map_search_attribution">Carian oleh LocationIQ.com</string>
+    <string name="map_my_location">Lokasi saya</string>
+    <string name="map_pin_dropped_default">Pin Diletakkan</string>
+    <string name="map_pin_loading_address">Memuatkan alamat…</string>
+    <string name="map_perimeter">Perimeter</string>
+    <string name="map_set_alarm">Tetapkan Penggera</string>
+    <string name="map_view_focus_radius_format">Jejari amaran: %s km</string>
+    <string name="map_hint_railway_station">India · Stesen Kereta Api</string>
+
+    <string name="alarm_screen_wake_up">Bangun!</string>
+    <string name="alarm_screen_arrived_at">Tiba di</string>
+    <string name="alarm_screen_dismiss">Matikan</string>
+    <string name="alarm_screen_press_button_hint">Tekan mana-mana butang fizikal untuk mematikan</string>
+    <string name="alarm_screen_default_destination">Destinasi</string>
+
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_distance_unit">Unit Jarak</string>
+    <string name="settings_distance_km">Kilometer</string>
+    <string name="settings_distance_miles">Batu (mil)</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Lalai sistem</string>
+    <string name="settings_theme_light">Cerah</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_system">Lalai sistem</string>
+    <string name="settings_language_more_coming">Lebih banyak bahasa akan datang tidak lama lagi.</string>
+    <string name="settings_alarm_sound">Bunyi Penggera</string>
+    <string name="settings_alarm_sound_current_format">Semasa: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Bunyi tidak tersedia — pilih semula untuk membetulkan.</string>
+    <string name="settings_alarm_sound_change">Tukar</string>
+    <string name="settings_alarm_sound_reselect">Pilih semula</string>
+    <string name="settings_alarm_sound_reset">Set semula</string>
+    <string name="settings_alarm_sound_test">Uji penggera (3 saat)</string>
+    <string name="settings_alarm_sound_default_name">Penggera lalai</string>
+    <string name="settings_alarm_sound_custom_name">Bunyi tersuai</string>
+    <string name="settings_sound_picker_title">Pilih Bunyi Penggera</string>
+    <string name="settings_sound_picker_body">Pilih sumber untuk bunyi penggera anda.</string>
+    <string name="settings_sound_picker_system">Nada dering sistem</string>
+    <string name="settings_sound_picker_file">Fail setempat</string>
+    <string name="settings_sound_picker_select_title">Pilih bunyi penggera</string>
+    <string name="settings_audio_routing">Penghalaan Audio</string>
+    <string name="settings_ring_speaker_title">Bunyikan pembesar suara walaupun fon kepala disambungkan</string>
+    <string name="settings_ring_speaker_subtitle">Kekalkan pembesar suara telefon kuat apabila audio berwayar atau Bluetooth disambungkan.</string>
+    <string name="settings_escalating_title">Mula perlahan, naik hingga kelantangan penuh</string>
+    <string name="settings_escalating_subtitle_format">Meningkat secara beransur-ansur dalam %d saat supaya anda bangun secara semula jadi</string>
+    <string name="settings_ramp_duration_format">Tempoh peningkatan: %d saat</string>
+    <string name="settings_ramp_15s">15 saat</string>
+    <string name="settings_ramp_60s">60 saat</string>
+    <string name="settings_alarm_duration">Tempoh Penggera</string>
+    <string name="settings_alarm_duration_subtitle">Berapa lama penggera berbunyi sebelum berhenti secara automatik.</string>
+    <string name="settings_alarm_duration_format">Berbunyi selama: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Larian Latar Belakang</string>
+    <string name="settings_battery_exemption">Pengecualian bateri</string>
+    <string name="settings_battery_exempt_yes">Tidak terhad — penggera akan berbunyi dengan pasti</string>
+    <string name="settings_battery_exempt_no">Terhad — penggera mungkin terlepas</string>
+    <string name="settings_battery_open">Buka</string>
+    <string name="settings_debug_logs">Log Nyahpepijat</string>
+    <string name="settings_debug_logs_subtitle">Kongsi log untuk mendiagnosis masalah penggera.</string>
+    <string name="settings_debug_logs_app">Log Apl</string>
+    <string name="settings_debug_logs_gps">Log GPS</string>
+
+    <string name="about_title">Perihal</string>
+    <string name="about_version_format">Versi %s</string>
+    <string name="about_privacy">Dasar Privasi</string>
+    <string name="about_terms">Terma Penggunaan</string>
+    <string name="about_licenses">Lesen Sumber Terbuka</string>
+    <string name="about_made_with_love">Dibuat dengan ♥ untuk pengembara.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Penggera ditetapkan untuk %s</string>
+    <string name="snackbar_alarm_updated_format">Penggera dikemas kini untuk %s</string>
+    <string name="snackbar_no_recent_fix">Tiada lokasi terkini — cuba bergerak ke kawasan lapang.</string>
+    <string name="snackbar_couldnt_read_location">Tidak dapat membaca lokasi anda.</string>
+
+    <string name="error_search_timed_out">Carian tamat masa — semak sambungan anda.</string>
+    <string name="error_no_internet">Tiada sambungan internet.</string>
+    <string name="error_too_many_requests">Terlalu banyak permintaan — cuba lagi sebentar nanti.</string>
+    <string name="error_search_down">Perkhidmatan carian terganggu — cuba lagi sebentar nanti.</string>
+    <string name="error_search_unavailable_format">Carian tidak tersedia (%d).</string>
+    <string name="error_search_unavailable">Carian tidak tersedia.</string>
+
+    <string name="notif_channel_service">Perkhidmatan StationAlarm</string>
+    <string name="notif_channel_service_desc">Memaparkan status penjejakan</string>
+    <string name="notif_channel_alerts">Amaran StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Amaran penggera keutamaan tinggi</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Henti semua</string>
+    <string name="notif_alert_title_format">Stesen Dicapai: %s</string>
+    <string name="notif_alert_body_default">Anda telah tiba di destinasi anda.</string>
+    <string name="notif_alert_body_reminder_format">Peringatan: %s</string>
+    <string name="notif_alert_dismiss">Matikan</string>
+    <string name="notif_watchdog_title">Mencari GPS…</string>
+    <string name="notif_watchdog_body_format">Masih menjejak — lokasi terakhir %d min lalu.</string>
+    <string name="notif_watchdog_default_body">Masih menjejak — akan disambung semula apabila lokasi diperoleh semula.</string>
+    <string name="notif_watchdog_location_off_title">Lokasi dimatikan</string>
+    <string name="notif_watchdog_location_off_body">Ketik untuk menghidupkan lokasi — penggera dijeda sehingga itu.</string>
+    <string name="notif_audio_failure_title">Penggera berbunyi secara senyap</string>
+    <string name="notif_audio_failure_body_format">Ralat sistem audio pada %s — getaran sahaja.</string>
+    <string name="notif_boot_restart_title">Mula semula diperlukan</string>
+    <string name="notif_boot_restart_body">Buka StationAlarm untuk menyediakan semula penggera anda.</string>
+    <string name="notif_nearest_format">Stesen terdekat: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Memantau %d stesen…</string>
+    <string name="notif_monitoring_default">Memantau stesen…</string>
+    <string name="notif_alarm_ringing_count_format">Penggera berbunyi — %d stesen dicapai</string>
+
+    <string name="force_update_title">Kemas kini diperlukan</string>
+    <string name="force_update_body">Versi StationAlarm yang lebih baharu diperlukan untuk memastikan penggera berfungsi dengan pasti. Sila kemas kini untuk meneruskan.</string>
+    <string name="force_update_button">Kemas kini sekarang</string>
+    <string name="maintenance_default_body">Perkhidmatan tidak tersedia buat sementara waktu. Kami sedang membaikinya.</string>
+</resources>

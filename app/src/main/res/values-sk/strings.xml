@@ -1,0 +1,202 @@
+<resources>
+    <!-- Slovak (sk) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Zrušiť</string>
+    <string name="common_remove">Odstrániť</string>
+    <string name="common_back">Späť</string>
+    <string name="common_open_settings">Otvoriť nastavenia</string>
+    <string name="common_not_now">Teraz nie</string>
+
+    <string name="tab_alarms">Budíky</string>
+    <string name="tab_map">Mapa</string>
+    <string name="nav_menu">Ponuka</string>
+    <string name="nav_settings">Nastavenia</string>
+    <string name="nav_about">O aplikácii</string>
+    <string name="nav_rate_us">Ohodnoťte nás</string>
+    <string name="nav_share_app">Zdieľať aplikáciu</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Vyžaduje sa prístup k polohe</string>
+    <string name="permission_location_body">Aplikácia StationAlarm vyžaduje prístup k polohe „Povoliť po celý čas“, aby vás mohla zobudiť a spustiť budík, keď sa priblížite k cieľu, aj keď je aplikácia zatvorená alebo je telefón zamknutý.</string>
+    <string name="permission_location_steps">• Ťuknite nižšie na „Nastavenia“\n• Ťuknite na „Povolenia“\n• Vyberte „Poloha“\n• Zvoľte „Povoliť po celý čas“</string>
+    <string name="permission_notifications_title">Povoľte upozornenia</string>
+    <string name="permission_notifications_body">Aplikácia StationAlarm potrebuje povolenie na upozornenia, aby mohla zobraziť budík na zamknutom telefóne. Bez neho môže budík zvoniť len potichu na pozadí a zmeškáte svoju zastávku.</string>
+
+    <string name="gps_disabled_title">GPS je vypnuté</string>
+    <string name="gps_disabled_body">Povoľte aplikácii StationAlarm zapnúť služby určovania polohy pre presné sledovanie.</string>
+    <string name="gps_disabled_turn_on">Zapnúť GPS</string>
+
+    <string name="volume_low_title">Hlasitosť budíka je nízka</string>
+    <string name="volume_low_body">Hlasitosť vášho budíka je pod 50 %. Zvýšte ju, aby vás budík spoľahlivo zobudil.</string>
+    <string name="volume_low_increase">Zvýšiť na maximum</string>
+    <string name="volume_low_keep">Ponechať aktuálnu</string>
+
+    <string name="battery_sheet_title">Spoľahlivé budíky</string>
+    <string name="battery_sheet_body">Práve ste nastavili budík — zabezpečme, aby vás naozaj zobudil. Bez výnimky z optimalizácie batérie môže Android aplikáciu StationAlarm uspať a budík potom môže zazvoniť neskoro alebo vôbec.</string>
+    <string name="battery_sheet_open">Otvoriť nastavenia</string>
+    <string name="battery_sheet_skip">Zatiaľ preskočiť</string>
+    <string name="battery_sheet_dont_ask_again">Už sa nepýtať</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Vyskúšajte StationAlarm — budík podľa polohy pre cesty vlakom aj na iné miesta.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Zdieľať StationAlarm</string>
+
+    <string name="home_search_placeholder">Vyhľadajte stanicu a pridajte budík…</string>
+    <string name="home_clear">Vymazať</string>
+    <string name="home_hint_type_more">Zadajte aspoň 2 znaky</string>
+    <string name="home_hint_no_stations">Nenašli sa žiadne stanice</string>
+    <string name="home_empty_title">Zatiaľ žiadne budíky</string>
+    <string name="home_empty_body">Vyhľadajte stanicu vyššie alebo umiestnite na mapu špendlík.</string>
+    <string name="home_empty_open_map">Otvoriť mapu</string>
+    <string name="home_remove_title">Odstrániť budík?</string>
+    <string name="home_remove_body_format">Tým sa ukončí sledovanie: %s.</string>
+
+    <string name="card_badge_alarm">Budík</string>
+    <string name="card_badge_notify">Upozornenie</string>
+    <string name="card_badge_ringing">Zvoní</string>
+    <string name="card_badge_paused">Pozastavené</string>
+    <string name="card_alerts_within_format">Upozornenie do vzdialenosti %s</string>
+    <string name="card_last_triggered_format">Naposledy spustené: %s</string>
+    <string name="card_paused_body">Pozastavené — na obnovenie zapnite prepínač</string>
+    <string name="card_locating">Zisťovanie polohy…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Upraviť</string>
+    <string name="card_action_map">Mapa</string>
+    <string name="card_action_remove">Odstrániť budík</string>
+    <string name="card_action_rename">Premenovať budík</string>
+    <string name="card_action_save_name">Uložiť názov</string>
+    <string name="card_action_cancel_rename">Zrušiť premenovanie</string>
+
+    <string name="time_today_format">Dnes %s</string>
+    <string name="time_yesterday_format">Včera %s</string>
+
+    <string name="alarm_config_name_label">Názov budíka</string>
+    <string name="alarm_config_default_name">Budík</string>
+    <string name="alarm_config_section_distance">Vzdialenosť upozornenia</string>
+    <string name="alarm_config_ring_when_within">Zazvoniť do vzdialenosti</string>
+    <string name="alarm_config_reminder_label">Poznámka k pripomenutiu (voliteľné)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Zobraziť pripomenutie pri spustení budíka</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Zobrazí sa na obrazovke budíka a v upozornení.</string>
+    <string name="alarm_config_section_alert_by">Spôsob upozornenia</string>
+    <string name="alarm_config_channel_notify">Upozornenie</string>
+    <string name="alarm_config_channel_vibrate">Vibrácie</string>
+    <string name="alarm_config_channel_sound">Zvuk</string>
+    <string name="alarm_config_set">Nastaviť budík</string>
+    <string name="alarm_config_update">Aktualizovať budík</string>
+
+    <string name="map_search_placeholder">Hľadať miesto, orientačný bod, adresu…</string>
+    <string name="map_search_clear">Vymazať</string>
+    <string name="map_search_attribution">Vyhľadávanie poskytuje LocationIQ.com</string>
+    <string name="map_my_location">Moja poloha</string>
+    <string name="map_pin_dropped_default">Umiestnený špendlík</string>
+    <string name="map_pin_loading_address">Načítava sa adresa…</string>
+    <string name="map_perimeter">Okruh</string>
+    <string name="map_set_alarm">Nastaviť budík</string>
+    <string name="map_view_focus_radius_format">Polomer upozornenia: %s km</string>
+    <string name="map_hint_railway_station">India · Železničná stanica</string>
+
+    <string name="alarm_screen_wake_up">Vstávajte!</string>
+    <string name="alarm_screen_arrived_at">Ste na mieste</string>
+    <string name="alarm_screen_dismiss">Vypnúť</string>
+    <string name="alarm_screen_press_button_hint">Budík vypnete stlačením ľubovoľného fyzického tlačidla</string>
+    <string name="alarm_screen_default_destination">Cieľ</string>
+
+    <string name="settings_title">Nastavenia</string>
+    <string name="settings_distance_unit">Jednotka vzdialenosti</string>
+    <string name="settings_distance_km">Kilometre</string>
+    <string name="settings_distance_miles">Míle</string>
+    <string name="settings_theme">Motív</string>
+    <string name="settings_theme_system">Podľa systému</string>
+    <string name="settings_theme_light">Svetlý</string>
+    <string name="settings_theme_dark">Tmavý</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="settings_language_system">Podľa systému</string>
+    <string name="settings_language_more_coming">Ďalšie jazyky pribudnú čoskoro.</string>
+    <string name="settings_alarm_sound">Zvuk budíka</string>
+    <string name="settings_alarm_sound_current_format">Aktuálny: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Zvuk nie je dostupný — vyberte ho znova.</string>
+    <string name="settings_alarm_sound_change">Zmeniť</string>
+    <string name="settings_alarm_sound_reselect">Vybrať znova</string>
+    <string name="settings_alarm_sound_reset">Resetovať</string>
+    <string name="settings_alarm_sound_test">Vyskúšať budík (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Predvolený budík</string>
+    <string name="settings_alarm_sound_custom_name">Vlastný zvuk</string>
+    <string name="settings_sound_picker_title">Výber zvuku budíka</string>
+    <string name="settings_sound_picker_body">Vyberte zdroj zvuku budíka.</string>
+    <string name="settings_sound_picker_system">Systémové vyzváňacie tóny</string>
+    <string name="settings_sound_picker_file">Súbor v zariadení</string>
+    <string name="settings_sound_picker_select_title">Vyberte zvuk budíka</string>
+    <string name="settings_audio_routing">Výstup zvuku</string>
+    <string name="settings_ring_speaker_title">Zvoniť z reproduktora aj so slúchadlami</string>
+    <string name="settings_ring_speaker_subtitle">Reproduktor telefónu zostane hlasný, aj keď je pripojené káblové alebo Bluetooth audiozariadenie.</string>
+    <string name="settings_escalating_title">Začať potichu, zosilňovať na plnú hlasitosť</string>
+    <string name="settings_escalating_subtitle_format">Hlasitosť sa postupne zvyšuje počas %d s, aby ste sa zobudili prirodzene</string>
+    <string name="settings_ramp_duration_format">Doba zosilňovania: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Doba zvonenia</string>
+    <string name="settings_alarm_duration_subtitle">Ako dlho budík zvoní, kým sa automaticky vypne.</string>
+    <string name="settings_alarm_duration_format">Zvoní po dobu: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Beh na pozadí</string>
+    <string name="settings_battery_exemption">Výnimka z optimalizácie batérie</string>
+    <string name="settings_battery_exempt_yes">Bez obmedzení — budíky budú zvoniť spoľahlivo</string>
+    <string name="settings_battery_exempt_no">Obmedzené — budík môžete zmeškať</string>
+    <string name="settings_battery_open">Otvoriť</string>
+    <string name="settings_debug_logs">Ladiace protokoly</string>
+    <string name="settings_debug_logs_subtitle">Zdieľajte protokoly na diagnostiku problémov s budíkom.</string>
+    <string name="settings_debug_logs_app">Protokoly aplikácie</string>
+    <string name="settings_debug_logs_gps">Protokoly GPS</string>
+
+    <string name="about_title">O aplikácii</string>
+    <string name="about_version_format">Verzia %s</string>
+    <string name="about_privacy">Zásady ochrany osobných údajov</string>
+    <string name="about_terms">Podmienky používania</string>
+    <string name="about_licenses">Licencie open source</string>
+    <string name="about_made_with_love">Vytvorené s ♥ pre cestovateľov.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Budík nastavený pre: %s</string>
+    <string name="snackbar_alarm_updated_format">Budík aktualizovaný pre: %s</string>
+    <string name="snackbar_no_recent_fix">Žiadna aktuálna poloha — skúste sa presunúť na otvorené priestranstvo.</string>
+    <string name="snackbar_couldnt_read_location">Polohu sa nepodarilo zistiť.</string>
+
+    <string name="error_search_timed_out">Vyhľadávanie vypršalo — skontrolujte pripojenie.</string>
+    <string name="error_no_internet">Žiadne pripojenie na internet.</string>
+    <string name="error_too_many_requests">Príliš veľa požiadaviek — skúste to o chvíľu znova.</string>
+    <string name="error_search_down">Vyhľadávacia služba nefunguje — skúste to o chvíľu znova.</string>
+    <string name="error_search_unavailable_format">Vyhľadávanie nie je dostupné (%d).</string>
+    <string name="error_search_unavailable">Vyhľadávanie nie je dostupné.</string>
+
+    <string name="notif_channel_service">Služba StationAlarm</string>
+    <string name="notif_channel_service_desc">Zobrazuje stav sledovania</string>
+    <string name="notif_channel_alerts">Upozornenia StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Upozornenia budíka s vysokou prioritou</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Zastaviť všetko</string>
+    <string name="notif_alert_title_format">Stanica dosiahnutá: %s</string>
+    <string name="notif_alert_body_default">Dorazili ste do cieľa.</string>
+    <string name="notif_alert_body_reminder_format">Pripomenutie: %s</string>
+    <string name="notif_alert_dismiss">Vypnúť</string>
+    <string name="notif_watchdog_title">Hľadanie GPS…</string>
+    <string name="notif_watchdog_body_format">Sledovanie pokračuje — posledná poloha pred %d min.</string>
+    <string name="notif_watchdog_default_body">Sledovanie pokračuje — obnoví sa, keď bude poloha opäť k dispozícii.</string>
+    <string name="notif_watchdog_location_off_title">Poloha je vypnutá</string>
+    <string name="notif_watchdog_location_off_body">Ťuknutím zapnite polohu — dovtedy je budík pozastavený.</string>
+    <string name="notif_audio_failure_title">Budík zaznel bez zvuku</string>
+    <string name="notif_audio_failure_body_format">Chyba zvukového systému o %s — iba vibrácie.</string>
+    <string name="notif_boot_restart_title">Potrebné opätovné spustenie</string>
+    <string name="notif_boot_restart_body">Otvorte StationAlarm a znova zapnite svoje budíky.</string>
+    <string name="notif_nearest_format">Najbližšia stanica: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Sledované stanice: %d…</string>
+    <string name="notif_monitoring_default">Sledovanie staníc…</string>
+    <string name="notif_alarm_ringing_count_format">Budík zvoní — dosiahnuté stanice: %d</string>
+
+    <string name="force_update_title">Vyžaduje sa aktualizácia</string>
+    <string name="force_update_body">Na spoľahlivú funkciu budíkov je potrebná novšia verzia aplikácie StationAlarm. Ak chcete pokračovať, aktualizujte ju.</string>
+    <string name="force_update_button">Aktualizovať</string>
+    <string name="maintenance_default_body">Služba je dočasne nedostupná. Pracujeme na tom.</string>
+</resources>

@@ -1,0 +1,202 @@
+<resources>
+    <!-- Azerbaijani (az) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Ləğv et</string>
+    <string name="common_remove">Sil</string>
+    <string name="common_back">Geri</string>
+    <string name="common_open_settings">Ayarları aç</string>
+    <string name="common_not_now">İndi yox</string>
+
+    <string name="tab_alarms">Siqnallar</string>
+    <string name="tab_map">Xəritə</string>
+    <string name="nav_menu">Menyu</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="nav_about">Haqqında</string>
+    <string name="nav_rate_us">Bizi qiymətləndirin</string>
+    <string name="nav_share_app">Tətbiqi paylaş</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Məkan icazəsi tələb olunur</string>
+    <string name="permission_location_body">StationAlarm tətbiqinə, tətbiq bağlı və ya telefon kilidli olsa belə, təyinat yerinə yaxınlaşanda sizi oyatmaq və siqnalı çalmaq üçün «Həmişə icazə ver» məkan girişi lazımdır.</string>
+    <string name="permission_location_steps">• Aşağıda «Ayarlar» üzərinə toxunun\n• «İcazələr» üzərinə toxunun\n• «Məkan» seçin\n• «Həmişə icazə ver» seçin</string>
+    <string name="permission_notifications_title">Bildirişləri aktiv edin</string>
+    <string name="permission_notifications_body">Telefon kilidli olanda siqnalları göstərmək üçün StationAlarm tətbiqinə bildiriş icazəsi lazımdır. Bu icazə olmadan siqnal arxa planda səssiz çala bilər və siz stansiyanızı buraxa bilərsiniz.</string>
+
+    <string name="gps_disabled_title">GPS söndürülüb</string>
+    <string name="gps_disabled_body">Dəqiq izləmə üçün StationAlarm tətbiqinə məkan xidmətlərini aktiv etməyə icazə verin.</string>
+    <string name="gps_disabled_turn_on">GPS-i aktiv et</string>
+
+    <string name="volume_low_title">Siqnalın səsi aşağıdır</string>
+    <string name="volume_low_body">Siqnalın səs səviyyəsi 50 faizdən aşağıdır. Siqnalın sizi etibarlı şəkildə oyatması üçün səsi indi artırın.</string>
+    <string name="volume_low_increase">Maksimuma qaldır</string>
+    <string name="volume_low_keep">Cari səviyyəni saxla</string>
+
+    <string name="battery_sheet_title">Siqnalların etibarlı işləməsini təmin edin</string>
+    <string name="battery_sheet_body">Siz indicə siqnal qurdunuz — gəlin onun sizi həqiqətən oyatdığına əmin olaq. Batareya istisnası olmasa, Android StationAlarm tətbiqini yuxu rejiminə keçirə bilər və siqnal gec çala və ya ümumiyyətlə çalmaya bilər.</string>
+    <string name="battery_sheet_open">Ayarları aç</string>
+    <string name="battery_sheet_skip">İndilik keç</string>
+    <string name="battery_sheet_dont_ask_again">Bir daha soruşma</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm tətbiqinə baxın — məkana əsaslanan qatar/yer siqnalı tətbiqi.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm tətbiqini paylaş</string>
+
+    <string name="home_search_placeholder">Siqnal əlavə etmək üçün stansiya axtarın…</string>
+    <string name="home_clear">Təmizlə</string>
+    <string name="home_hint_type_more">Ən azı 2 simvol daxil edin</string>
+    <string name="home_hint_no_stations">Stansiya tapılmadı</string>
+    <string name="home_empty_title">Hələ siqnal yoxdur</string>
+    <string name="home_empty_body">Yuxarıda stansiya axtarın və ya xəritədə nişan qoyun.</string>
+    <string name="home_empty_open_map">Xəritəni aç</string>
+    <string name="home_remove_title">Siqnal silinsin?</string>
+    <string name="home_remove_body_format">Bu, %s üçün izləməni dayandıracaq.</string>
+
+    <string name="card_badge_alarm">Siqnal</string>
+    <string name="card_badge_notify">Bildiriş</string>
+    <string name="card_badge_ringing">Çalır</string>
+    <string name="card_badge_paused">Dayandırılıb</string>
+    <string name="card_alerts_within_format">%s məsafədə xəbərdar edir</string>
+    <string name="card_last_triggered_format">Son işə düşmə: %s</string>
+    <string name="card_paused_body">Dayandırılıb — davam etmək üçün açarı çevirin</string>
+    <string name="card_locating">Məkan müəyyən edilir…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">Redaktə et</string>
+    <string name="card_action_map">Xəritə</string>
+    <string name="card_action_remove">Siqnalı sil</string>
+    <string name="card_action_rename">Siqnalın adını dəyiş</string>
+    <string name="card_action_save_name">Adı yadda saxla</string>
+    <string name="card_action_cancel_rename">Ad dəyişdirməni ləğv et</string>
+
+    <string name="time_today_format">Bu gün %s</string>
+    <string name="time_yesterday_format">Dünən %s</string>
+
+    <string name="alarm_config_name_label">Siqnalın adı</string>
+    <string name="alarm_config_default_name">Siqnal</string>
+    <string name="alarm_config_section_distance">Xəbərdarlıq məsafəsi</string>
+    <string name="alarm_config_ring_when_within">Bu məsafədə çal</string>
+    <string name="alarm_config_reminder_label">Xatırlatma qeydi (istəyə bağlı)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Siqnal çalanda xatırlatmanı göstər</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Siqnal ekranında və bildirişdə göstərilir.</string>
+    <string name="alarm_config_section_alert_by">Xəbərdarlıq üsulu</string>
+    <string name="alarm_config_channel_notify">Bildiriş</string>
+    <string name="alarm_config_channel_vibrate">Vibrasiya</string>
+    <string name="alarm_config_channel_sound">Səs</string>
+    <string name="alarm_config_set">Siqnal qur</string>
+    <string name="alarm_config_update">Siqnalı yenilə</string>
+
+    <string name="map_search_placeholder">Yer, orientir, ünvan axtarın…</string>
+    <string name="map_search_clear">Təmizlə</string>
+    <string name="map_search_attribution">Axtarışı təmin edən: LocationIQ.com</string>
+    <string name="map_my_location">Mənim məkanım</string>
+    <string name="map_pin_dropped_default">Qoyulmuş nişan</string>
+    <string name="map_pin_loading_address">Ünvan yüklənir...</string>
+    <string name="map_perimeter">Zona</string>
+    <string name="map_set_alarm">Siqnal qur</string>
+    <string name="map_view_focus_radius_format">Xəbərdarlıq radiusu: %s km</string>
+    <string name="map_hint_railway_station">Hindistan · Dəmir yolu stansiyası</string>
+
+    <string name="alarm_screen_wake_up">Oyanın!</string>
+    <string name="alarm_screen_arrived_at">Çatdınız:</string>
+    <string name="alarm_screen_dismiss">Dayandır</string>
+    <string name="alarm_screen_press_button_hint">Dayandırmaq üçün istənilən fiziki düyməni basın</string>
+    <string name="alarm_screen_default_destination">Təyinat yeri</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_distance_unit">Məsafə vahidi</string>
+    <string name="settings_distance_km">Kilometr</string>
+    <string name="settings_distance_miles">Mil</string>
+    <string name="settings_theme">Mövzu</string>
+    <string name="settings_theme_system">Sistem defoltu</string>
+    <string name="settings_theme_light">Açıq</string>
+    <string name="settings_theme_dark">Tünd</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_system">Sistem defoltu</string>
+    <string name="settings_language_more_coming">Tezliklə daha çox dil əlavə olunacaq.</string>
+    <string name="settings_alarm_sound">Siqnal səsi</string>
+    <string name="settings_alarm_sound_current_format">Cari: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Səs əlçatan deyil — düzəltmək üçün yenidən seçin.</string>
+    <string name="settings_alarm_sound_change">Dəyiş</string>
+    <string name="settings_alarm_sound_reselect">Yenidən seç</string>
+    <string name="settings_alarm_sound_reset">Sıfırla</string>
+    <string name="settings_alarm_sound_test">Siqnalı sına (3 san)</string>
+    <string name="settings_alarm_sound_default_name">Defolt siqnal</string>
+    <string name="settings_alarm_sound_custom_name">Fərdi səs</string>
+    <string name="settings_sound_picker_title">Siqnal səsini seçin</string>
+    <string name="settings_sound_picker_body">Siqnal səsi üçün mənbə seçin.</string>
+    <string name="settings_sound_picker_system">Sistem zəng melodiyaları</string>
+    <string name="settings_sound_picker_file">Lokal fayl</string>
+    <string name="settings_sound_picker_select_title">Siqnal səsini seçin</string>
+    <string name="settings_audio_routing">Audio çıxışı</string>
+    <string name="settings_ring_speaker_title">Qulaqlıqla yanaşı dinamikdə çal</string>
+    <string name="settings_ring_speaker_subtitle">Naqilli və ya Bluetooth audio qoşulu olanda telefonun dinamiki ucadan qalsın.</string>
+    <string name="settings_escalating_title">Sakit başla, tam səsə qədər artır</string>
+    <string name="settings_escalating_subtitle_format">Təbii oyanmağınız üçün səs %d san ərzində tədricən artır</string>
+    <string name="settings_ramp_duration_format">Artım müddəti: %d san</string>
+    <string name="settings_ramp_15s">15 san</string>
+    <string name="settings_ramp_60s">60 san</string>
+    <string name="settings_alarm_duration">Siqnalın müddəti</string>
+    <string name="settings_alarm_duration_subtitle">Siqnal avtomatik dayanmazdan əvvəl nə qədər çalır.</string>
+    <string name="settings_alarm_duration_format">Çalma müddəti: %d dəq</string>
+    <string name="settings_alarm_duration_min">1 dəq</string>
+    <string name="settings_alarm_duration_max">15 dəq</string>
+    <string name="settings_background_running">Arxa planda işləmə</string>
+    <string name="settings_battery_exemption">Batareya istisnası</string>
+    <string name="settings_battery_exempt_yes">Məhdudiyyətsiz — siqnallar etibarlı şəkildə çalacaq</string>
+    <string name="settings_battery_exempt_no">Məhdud — siqnallar çalmaya bilər</string>
+    <string name="settings_battery_open">Aç</string>
+    <string name="settings_debug_logs">Sazlama jurnalları</string>
+    <string name="settings_debug_logs_subtitle">Siqnalla bağlı problemləri müəyyən etmək üçün jurnalları paylaşın.</string>
+    <string name="settings_debug_logs_app">Tətbiq jurnalları</string>
+    <string name="settings_debug_logs_gps">GPS jurnalları</string>
+
+    <string name="about_title">Haqqında</string>
+    <string name="about_version_format">Versiya %s</string>
+    <string name="about_privacy">Məxfilik siyasəti</string>
+    <string name="about_terms">İstifadə şərtləri</string>
+    <string name="about_licenses">Açıq mənbə lisenziyaları</string>
+    <string name="about_made_with_love">Səyahətçilər üçün ♥ ilə hazırlanıb.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">%s üçün siqnal quruldu</string>
+    <string name="snackbar_alarm_updated_format">%s üçün siqnal yeniləndi</string>
+    <string name="snackbar_no_recent_fix">Son məkan məlumatı yoxdur — açıq əraziyə keçməyə çalışın.</string>
+    <string name="snackbar_couldnt_read_location">Məkanınızı müəyyən etmək mümkün olmadı.</string>
+
+    <string name="error_search_timed_out">Axtarışın vaxtı bitdi — bağlantınızı yoxlayın.</string>
+    <string name="error_no_internet">İnternet bağlantısı yoxdur.</string>
+    <string name="error_too_many_requests">Çox sayda sorğu — bir azdan yenidən cəhd edin.</string>
+    <string name="error_search_down">Axtarış xidməti işləmir — bir azdan yenidən cəhd edin.</string>
+    <string name="error_search_unavailable_format">Axtarış əlçatan deyil (%d).</string>
+    <string name="error_search_unavailable">Axtarış əlçatan deyil.</string>
+
+    <string name="notif_channel_service">Stansiya siqnalı xidməti</string>
+    <string name="notif_channel_service_desc">İzləmə vəziyyətini göstərir</string>
+    <string name="notif_channel_alerts">Stansiya siqnalı xəbərdarlıqları</string>
+    <string name="notif_channel_alerts_desc">Yüksək prioritetli siqnal xəbərdarlıqları</string>
+    <string name="notif_foreground_title">Stansiya siqnalı</string>
+    <string name="notif_foreground_stop_all">Hamısını dayandır</string>
+    <string name="notif_alert_title_format">Stansiyaya çatdınız: %s</string>
+    <string name="notif_alert_body_default">Təyinat yerinə çatdınız.</string>
+    <string name="notif_alert_body_reminder_format">Xatırlatma: %s</string>
+    <string name="notif_alert_dismiss">Dayandır</string>
+    <string name="notif_watchdog_title">GPS axtarılır…</string>
+    <string name="notif_watchdog_body_format">İzləmə davam edir — son məkan məlumatı %d dəq əvvəl alınıb.</string>
+    <string name="notif_watchdog_default_body">İzləmə davam edir — məkan məlumatı yenidən əldə olunanda bərpa olunacaq.</string>
+    <string name="notif_watchdog_location_off_title">Məkan söndürülüb</string>
+    <string name="notif_watchdog_location_off_body">Məkanı aktiv etmək üçün toxunun — o vaxta qədər siqnal dayandırılıb.</string>
+    <string name="notif_audio_failure_title">Siqnal səssiz çalındı</string>
+    <string name="notif_audio_failure_body_format">Audio sistemi xətası (%s) — yalnız vibrasiya.</string>
+    <string name="notif_boot_restart_title">Yenidən başlatma lazımdır</string>
+    <string name="notif_boot_restart_body">Siqnallarınızı yenidən aktiv etmək üçün StationAlarm tətbiqini açın.</string>
+    <string name="notif_nearest_format">Ən yaxın stansiya: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">İzlənən stansiyaların sayı: %d...</string>
+    <string name="notif_monitoring_default">Stansiyalar izlənir...</string>
+    <string name="notif_alarm_ringing_count_format">Siqnal çalır — çatılan stansiyaların sayı: %d</string>
+
+    <string name="force_update_title">Yeniləmə tələb olunur</string>
+    <string name="force_update_body">Siqnalların etibarlı işləməsi üçün StationAlarm tətbiqinin daha yeni versiyası tələb olunur. Davam etmək üçün yeniləyin.</string>
+    <string name="force_update_button">İndi yenilə</string>
+    <string name="maintenance_default_body">Xidmət müvəqqəti əlçatan deyil. Üzərində işləyirik.</string>
+</resources>

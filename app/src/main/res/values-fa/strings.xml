@@ -1,0 +1,202 @@
+<resources>
+    <!-- Persian (fa) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">لغو</string>
+    <string name="common_remove">حذف</string>
+    <string name="common_back">بازگشت</string>
+    <string name="common_open_settings">باز کردن تنظیمات</string>
+    <string name="common_not_now">حالا نه</string>
+
+    <string name="tab_alarms">آلارم‌ها</string>
+    <string name="tab_map">نقشه</string>
+    <string name="nav_menu">منو</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="nav_about">درباره</string>
+    <string name="nav_rate_us">امتیاز دادن به ما</string>
+    <string name="nav_share_app">اشتراک‌گذاری برنامه</string>
+    <string name="nav_drawer_app_version_format">نسخه %s</string>
+
+    <string name="permission_location_title">دسترسی به مکان لازم است</string>
+    <string name="permission_location_body">برای بیدار کردن شما و به صدا درآوردن آلارم هنگام نزدیک شدن به مقصد، حتی وقتی برنامه بسته یا گوشی قفل است، StationAlarm به دسترسی مکان با گزینهٔ «همیشه مجاز» نیاز دارد.</string>
+    <string name="permission_location_steps">• در پایین روی «تنظیمات» بزنید\n• روی «مجوزها» بزنید\n• «مکان» را انتخاب کنید\n• «همیشه مجاز» را انتخاب کنید</string>
+    <string name="permission_notifications_title">فعال کردن اعلان‌ها</string>
+    <string name="permission_notifications_body">برای نمایش آلارم هنگام قفل بودن گوشی، StationAlarm به مجوز اعلان نیاز دارد. بدون آن ممکن است آلارم بی‌صدا در پس‌زمینه زنگ بخورد و ایستگاه خود را از دست بدهید.</string>
+
+    <string name="gps_disabled_title">سرویس GPS غیرفعال است</string>
+    <string name="gps_disabled_body">لطفاً برای ردیابی دقیق، اجازه دهید StationAlarm سرویس‌های مکان را روشن کند.</string>
+    <string name="gps_disabled_turn_on">روشن کردن GPS</string>
+
+    <string name="volume_low_title">صدای آلارم کم است</string>
+    <string name="volume_low_body">صدای آلارم کمتر از 50% است. همین حالا آن را بیشتر کنید تا آلارم مطمئناً بیدارتان کند.</string>
+    <string name="volume_low_increase">افزایش تا حداکثر</string>
+    <string name="volume_low_keep">حفظ مقدار فعلی</string>
+
+    <string name="battery_sheet_title">آلارم‌ها را مطمئن نگه دارید</string>
+    <string name="battery_sheet_body">همین حالا یک آلارم تنظیم کردید — بیایید مطمئن شویم که واقعاً بیدارتان می‌کند. اگر برنامه از بهینه‌سازی باتری مستثنا نشود، Android می‌تواند StationAlarm را به خواب ببرد و آلارم ممکن است دیر زنگ بخورد یا اصلاً زنگ نخورد.</string>
+    <string name="battery_sheet_open">باز کردن تنظیمات</string>
+    <string name="battery_sheet_skip">فعلاً رد شدن</string>
+    <string name="battery_sheet_dont_ask_again">دوباره نپرس</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">برنامهٔ StationAlarm را ببینید — آلارم مبتنی بر مکان برای قطار و مکان‌ها.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">اشتراک‌گذاری StationAlarm</string>
+
+    <string name="home_search_placeholder">جستجوی ایستگاه برای افزودن آلارم…</string>
+    <string name="home_clear">پاک کردن</string>
+    <string name="home_hint_type_more">حداقل 2 نویسه وارد کنید</string>
+    <string name="home_hint_no_stations">ایستگاهی پیدا نشد</string>
+    <string name="home_empty_title">هنوز آلارمی نیست</string>
+    <string name="home_empty_body">بالا دنبال ایستگاه بگردید یا روی نقشه یک سنجاق بگذارید.</string>
+    <string name="home_empty_open_map">باز کردن نقشه</string>
+    <string name="home_remove_title">آلارم حذف شود؟</string>
+    <string name="home_remove_body_format">نظارت بر %s متوقف می‌شود.</string>
+
+    <string name="card_badge_alarm">آلارم</string>
+    <string name="card_badge_notify">اعلان</string>
+    <string name="card_badge_ringing">در حال زنگ</string>
+    <string name="card_badge_paused">متوقف</string>
+    <string name="card_alerts_within_format">هشدار در فاصلهٔ %s</string>
+    <string name="card_last_triggered_format">آخرین فعال‌سازی: %s</string>
+    <string name="card_paused_body">متوقف شد — برای ادامه، کلید را روشن کنید</string>
+    <string name="card_locating">در حال مکان‌یابی…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">ویرایش</string>
+    <string name="card_action_map">نقشه</string>
+    <string name="card_action_remove">حذف آلارم</string>
+    <string name="card_action_rename">تغییر نام آلارم</string>
+    <string name="card_action_save_name">ذخیرهٔ نام</string>
+    <string name="card_action_cancel_rename">لغو تغییر نام</string>
+
+    <string name="time_today_format">امروز %s</string>
+    <string name="time_yesterday_format">دیروز %s</string>
+
+    <string name="alarm_config_name_label">نام آلارم</string>
+    <string name="alarm_config_default_name">آلارم</string>
+    <string name="alarm_config_section_distance">فاصلهٔ هشدار</string>
+    <string name="alarm_config_ring_when_within">زنگ در فاصلهٔ</string>
+    <string name="alarm_config_reminder_label">یادداشت یادآور (اختیاری)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">نمایش یادآور هنگام زنگ آلارم</string>
+    <string name="alarm_config_reminder_toggle_subtitle">در صفحهٔ آلارم و اعلان نمایش داده می‌شود.</string>
+    <string name="alarm_config_section_alert_by">هشدار از طریق</string>
+    <string name="alarm_config_channel_notify">اعلان</string>
+    <string name="alarm_config_channel_vibrate">لرزش</string>
+    <string name="alarm_config_channel_sound">صدا</string>
+    <string name="alarm_config_set">تنظیم آلارم</string>
+    <string name="alarm_config_update">به‌روزرسانی آلارم</string>
+
+    <string name="map_search_placeholder">جستجوی مکان، نشانه یا نشانی…</string>
+    <string name="map_search_clear">پاک کردن</string>
+    <string name="map_search_attribution">جستجو با LocationIQ.com</string>
+    <string name="map_my_location">مکان من</string>
+    <string name="map_pin_dropped_default">سنجاق روی نقشه</string>
+    <string name="map_pin_loading_address">در حال بارگیری نشانی…</string>
+    <string name="map_perimeter">محدوده</string>
+    <string name="map_set_alarm">تنظیم آلارم</string>
+    <string name="map_view_focus_radius_format">شعاع هشدار: %s کیلومتر</string>
+    <string name="map_hint_railway_station">هند · ایستگاه راه‌آهن</string>
+
+    <string name="alarm_screen_wake_up">بیدار شوید!</string>
+    <string name="alarm_screen_arrived_at">رسیدید به</string>
+    <string name="alarm_screen_dismiss">خاموش کردن</string>
+    <string name="alarm_screen_press_button_hint">برای خاموش کردن، یکی از دکمه‌های فیزیکی را فشار دهید</string>
+    <string name="alarm_screen_default_destination">مقصد</string>
+
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_distance_unit">واحد فاصله</string>
+    <string name="settings_distance_km">کیلومتر</string>
+    <string name="settings_distance_miles">مایل</string>
+    <string name="settings_theme">تم</string>
+    <string name="settings_theme_system">پیش‌فرض سیستم</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تیره</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_system">پیش‌فرض سیستم</string>
+    <string name="settings_language_more_coming">زبان‌های بیشتر به‌زودی.</string>
+    <string name="settings_alarm_sound">صدای آلارم</string>
+    <string name="settings_alarm_sound_current_format">فعلی: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ صدا در دسترس نیست — برای رفع مشکل دوباره انتخاب کنید.</string>
+    <string name="settings_alarm_sound_change">تغییر</string>
+    <string name="settings_alarm_sound_reselect">انتخاب دوباره</string>
+    <string name="settings_alarm_sound_reset">بازنشانی</string>
+    <string name="settings_alarm_sound_test">آزمایش آلارم (3 ثانیه)</string>
+    <string name="settings_alarm_sound_default_name">آلارم پیش‌فرض</string>
+    <string name="settings_alarm_sound_custom_name">صدای سفارشی</string>
+    <string name="settings_sound_picker_title">انتخاب صدای آلارم</string>
+    <string name="settings_sound_picker_body">منبع صدای آلارم را انتخاب کنید.</string>
+    <string name="settings_sound_picker_system">آهنگ‌های زنگ سیستم</string>
+    <string name="settings_sound_picker_file">فایل محلی</string>
+    <string name="settings_sound_picker_select_title">انتخاب صدای آلارم</string>
+    <string name="settings_audio_routing">مسیر خروجی صدا</string>
+    <string name="settings_ring_speaker_title">پخش از بلندگو همراه با هدفون</string>
+    <string name="settings_ring_speaker_subtitle">هنگام اتصال صدای سیمی یا بلوتوثی، بلندگوی گوشی همچنان بلند پخش می‌کند.</string>
+    <string name="settings_escalating_title">با صدای آرام شروع شود و تا صدای کامل بالا برود</string>
+    <string name="settings_escalating_subtitle_format">طی %d ثانیه به‌تدریج بلندتر می‌شود تا طبیعی بیدار شوید</string>
+    <string name="settings_ramp_duration_format">مدت افزایش صدا: %d ثانیه</string>
+    <string name="settings_ramp_15s">15 ثانیه</string>
+    <string name="settings_ramp_60s">60 ثانیه</string>
+    <string name="settings_alarm_duration">مدت آلارم</string>
+    <string name="settings_alarm_duration_subtitle">آلارم قبل از توقف خودکار چه مدت زنگ می‌خورد.</string>
+    <string name="settings_alarm_duration_format">مدت زنگ: %d دقیقه</string>
+    <string name="settings_alarm_duration_min">1 دقیقه</string>
+    <string name="settings_alarm_duration_max">15 دقیقه</string>
+    <string name="settings_background_running">اجرا در پس‌زمینه</string>
+    <string name="settings_battery_exemption">استثنای باتری</string>
+    <string name="settings_battery_exempt_yes">بدون محدودیت — آلارم‌ها مطمئناً زنگ می‌خورند</string>
+    <string name="settings_battery_exempt_no">محدود — ممکن است آلارم زنگ نخورد</string>
+    <string name="settings_battery_open">باز کردن</string>
+    <string name="settings_debug_logs">گزارش‌های اشکال‌زدایی</string>
+    <string name="settings_debug_logs_subtitle">برای بررسی مشکلات آلارم، گزارش‌ها را به اشتراک بگذارید.</string>
+    <string name="settings_debug_logs_app">گزارش‌های برنامه</string>
+    <string name="settings_debug_logs_gps">گزارش‌های GPS</string>
+
+    <string name="about_title">درباره</string>
+    <string name="about_version_format">نسخهٔ %s</string>
+    <string name="about_privacy">سیاست حفظ حریم خصوصی</string>
+    <string name="about_terms">شرایط استفاده</string>
+    <string name="about_licenses">مجوزهای متن‌باز</string>
+    <string name="about_made_with_love">ساخته‌شده با ♥ برای مسافران.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">آلارم برای %s تنظیم شد</string>
+    <string name="snackbar_alarm_updated_format">آلارم برای %s به‌روزرسانی شد</string>
+    <string name="snackbar_no_recent_fix">مکان‌یابی اخیری در دسترس نیست — به فضای باز بروید.</string>
+    <string name="snackbar_couldnt_read_location">مکان شما خوانده نشد.</string>
+
+    <string name="error_search_timed_out">زمان جستجو به پایان رسید — اتصال خود را بررسی کنید.</string>
+    <string name="error_no_internet">اتصال اینترنت وجود ندارد.</string>
+    <string name="error_too_many_requests">تعداد درخواست‌ها زیاد است — کمی بعد دوباره تلاش کنید.</string>
+    <string name="error_search_down">سرویس جستجو از کار افتاده است — کمی بعد دوباره تلاش کنید.</string>
+    <string name="error_search_unavailable_format">جستجو در دسترس نیست (%d).</string>
+    <string name="error_search_unavailable">جستجو در دسترس نیست.</string>
+
+    <string name="notif_channel_service">سرویس StationAlarm</string>
+    <string name="notif_channel_service_desc">وضعیت ردیابی را نشان می‌دهد</string>
+    <string name="notif_channel_alerts">هشدارهای StationAlarm</string>
+    <string name="notif_channel_alerts_desc">هشدارهای آلارم با اولویت بالا</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">توقف همه</string>
+    <string name="notif_alert_title_format">رسیدن به ایستگاه: %s</string>
+    <string name="notif_alert_body_default">به مقصد خود رسیده‌اید.</string>
+    <string name="notif_alert_body_reminder_format">یادآور: %s</string>
+    <string name="notif_alert_dismiss">خاموش کردن</string>
+    <string name="notif_watchdog_title">در حال جستجوی GPS…</string>
+    <string name="notif_watchdog_body_format">ردیابی ادامه دارد — آخرین مکان‌یابی %d دقیقه پیش.</string>
+    <string name="notif_watchdog_default_body">ردیابی ادامه دارد — با بازگشت مکان‌یابی از سر گرفته می‌شود.</string>
+    <string name="notif_watchdog_location_off_title">مکان خاموش است</string>
+    <string name="notif_watchdog_location_off_body">برای روشن کردن مکان ضربه بزنید — تا آن زمان آلارم متوقف است.</string>
+    <string name="notif_audio_failure_title">آلارم بی‌صدا فعال شد</string>
+    <string name="notif_audio_failure_body_format">خطای سیستم صدا در %s — فقط لرزش.</string>
+    <string name="notif_boot_restart_title">نیاز به راه‌اندازی مجدد</string>
+    <string name="notif_boot_restart_body">StationAlarm را باز کنید تا آلارم‌هایتان دوباره فعال شوند.</string>
+    <string name="notif_nearest_format">نزدیک‌ترین ایستگاه: %1$s — %2$s کیلومتر</string>
+    <string name="notif_monitoring_count_format">در حال نظارت بر ایستگاه‌ها: %d</string>
+    <string name="notif_monitoring_default">در حال نظارت بر ایستگاه‌ها…</string>
+    <string name="notif_alarm_ringing_count_format">آلارم در حال زنگ — ایستگاه‌های رسیده: %d</string>
+
+    <string name="force_update_title">به‌روزرسانی لازم است</string>
+    <string name="force_update_body">برای کارکرد مطمئن آلارم‌ها، به نسخهٔ جدیدتر StationAlarm نیاز است. لطفاً برای ادامه به‌روزرسانی کنید.</string>
+    <string name="force_update_button">به‌روزرسانی</string>
+    <string name="maintenance_default_body">سرویس موقتاً در دسترس نیست. در حال رفع مشکل هستیم.</string>
+</resources>

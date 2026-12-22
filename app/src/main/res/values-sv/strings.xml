@@ -1,0 +1,202 @@
+<resources>
+    <!-- Swedish (sv) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Avbryt</string>
+    <string name="common_remove">Ta bort</string>
+    <string name="common_back">Tillbaka</string>
+    <string name="common_open_settings">Öppna inställningar</string>
+    <string name="common_not_now">Inte nu</string>
+
+    <string name="tab_alarms">Alarm</string>
+    <string name="tab_map">Karta</string>
+    <string name="nav_menu">Meny</string>
+    <string name="nav_settings">Inställningar</string>
+    <string name="nav_about">Om appen</string>
+    <string name="nav_rate_us">Betygsätt oss</string>
+    <string name="nav_share_app">Dela appen</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Platsåtkomst krävs</string>
+    <string name="permission_location_body">StationAlarm kräver platsåtkomst med ”Tillåt hela tiden” för att kunna väcka dig och ringa när du närmar dig ditt resmål, även när appen är stängd eller telefonen är låst.</string>
+    <string name="permission_location_steps">• Tryck på ”Inställningar” nedan\n• Tryck på ”Behörigheter”\n• Välj ”Plats”\n• Välj ”Tillåt hela tiden”</string>
+    <string name="permission_notifications_title">Aktivera aviseringar</string>
+    <string name="permission_notifications_body">StationAlarm behöver behörighet för aviseringar för att kunna visa alarm när telefonen är låst. Utan den kan alarmet ringa ljudlöst i bakgrunden och du kan missa ditt stopp.</string>
+
+    <string name="gps_disabled_title">GPS är avstängt</string>
+    <string name="gps_disabled_body">Tillåt att StationAlarm aktiverar platstjänster för exakt spårning.</string>
+    <string name="gps_disabled_turn_on">Aktivera GPS</string>
+
+    <string name="volume_low_title">Alarmvolymen är låg</string>
+    <string name="volume_low_body">Din alarmvolym är under 50 %. Höj den nu så att alarmet väcker dig tillförlitligt.</string>
+    <string name="volume_low_increase">Höj till max</string>
+    <string name="volume_low_keep">Behåll nuvarande</string>
+
+    <string name="battery_sheet_title">Håll alarmen pålitliga</string>
+    <string name="battery_sheet_body">Du har just ställt in ett alarm — låt oss se till att det verkligen väcker dig. Utan undantag från batterioptimering kan Android försätta StationAlarm i viloläge, och alarmet kan då ringa för sent eller inte alls.</string>
+    <string name="battery_sheet_open">Öppna inställningar</string>
+    <string name="battery_sheet_skip">Hoppa över för nu</string>
+    <string name="battery_sheet_dont_ask_again">Fråga inte igen</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Kolla in StationAlarm — en platsbaserad alarmapp för tåg och platser.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Dela StationAlarm</string>
+
+    <string name="home_search_placeholder">Sök station för att lägga till alarm…</string>
+    <string name="home_clear">Rensa</string>
+    <string name="home_hint_type_more">Skriv minst 2 tecken</string>
+    <string name="home_hint_no_stations">Inga stationer hittades</string>
+    <string name="home_empty_title">Inga alarm än</string>
+    <string name="home_empty_body">Sök efter en station ovan eller sätt ut en nål på kartan.</string>
+    <string name="home_empty_open_map">Öppna kartan</string>
+    <string name="home_remove_title">Ta bort alarmet?</string>
+    <string name="home_remove_body_format">Detta avslutar bevakningen av %s.</string>
+
+    <string name="card_badge_alarm">Alarm</string>
+    <string name="card_badge_notify">Avisering</string>
+    <string name="card_badge_ringing">Ringer</string>
+    <string name="card_badge_paused">Pausad</string>
+    <string name="card_alerts_within_format">Alarm inom %s</string>
+    <string name="card_last_triggered_format">Senast utlöst: %s</string>
+    <string name="card_paused_body">Pausad — slå på reglaget för att återuppta</string>
+    <string name="card_locating">Söker position…</string>
+    <string name="card_reminder_format">”%s”</string>
+    <string name="card_action_edit">Redigera</string>
+    <string name="card_action_map">Karta</string>
+    <string name="card_action_remove">Ta bort alarm</string>
+    <string name="card_action_rename">Byt namn på alarm</string>
+    <string name="card_action_save_name">Spara namn</string>
+    <string name="card_action_cancel_rename">Avbryt namnbyte</string>
+
+    <string name="time_today_format">Idag %s</string>
+    <string name="time_yesterday_format">I går %s</string>
+
+    <string name="alarm_config_name_label">Alarmnamn</string>
+    <string name="alarm_config_default_name">Alarm</string>
+    <string name="alarm_config_section_distance">Alarmavstånd</string>
+    <string name="alarm_config_ring_when_within">Alarmet ringer inom</string>
+    <string name="alarm_config_reminder_label">Påminnelse (valfritt)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Visa påminnelse när alarmet utlöses</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Visas på alarmskärmen och i aviseringen.</string>
+    <string name="alarm_config_section_alert_by">Avisera via</string>
+    <string name="alarm_config_channel_notify">Avisering</string>
+    <string name="alarm_config_channel_vibrate">Vibration</string>
+    <string name="alarm_config_channel_sound">Ljud</string>
+    <string name="alarm_config_set">Ställ in alarm</string>
+    <string name="alarm_config_update">Uppdatera alarm</string>
+
+    <string name="map_search_placeholder">Sök plats, landmärke, adress…</string>
+    <string name="map_search_clear">Rensa</string>
+    <string name="map_search_attribution">Sökning via LocationIQ.com</string>
+    <string name="map_my_location">Min plats</string>
+    <string name="map_pin_dropped_default">Utsatt nål</string>
+    <string name="map_pin_loading_address">Läser in adress...</string>
+    <string name="map_perimeter">Larmzon</string>
+    <string name="map_set_alarm">Ställ in alarm</string>
+    <string name="map_view_focus_radius_format">Alarmradie: %s km</string>
+    <string name="map_hint_railway_station">Indien · Järnvägsstation</string>
+
+    <string name="alarm_screen_wake_up">Vakna!</string>
+    <string name="alarm_screen_arrived_at">Framme vid</string>
+    <string name="alarm_screen_dismiss">Stäng av</string>
+    <string name="alarm_screen_press_button_hint">Tryck på valfri fysisk knapp för att stänga av</string>
+    <string name="alarm_screen_default_destination">Resmål</string>
+
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_distance_unit">Avståndsenhet</string>
+    <string name="settings_distance_km">Kilometer</string>
+    <string name="settings_distance_miles">Engelska mil</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Systemstandard</string>
+    <string name="settings_theme_light">Ljust</string>
+    <string name="settings_theme_dark">Mörkt</string>
+    <string name="settings_language">Språk</string>
+    <string name="settings_language_system">Systemstandard</string>
+    <string name="settings_language_more_coming">Fler språk kommer snart.</string>
+    <string name="settings_alarm_sound">Alarmljud</string>
+    <string name="settings_alarm_sound_current_format">Nuvarande: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Ljudet är inte tillgängligt — välj igen för att åtgärda det.</string>
+    <string name="settings_alarm_sound_change">Ändra</string>
+    <string name="settings_alarm_sound_reselect">Välj igen</string>
+    <string name="settings_alarm_sound_reset">Återställ</string>
+    <string name="settings_alarm_sound_test">Testa alarm (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Standardalarm</string>
+    <string name="settings_alarm_sound_custom_name">Eget ljud</string>
+    <string name="settings_sound_picker_title">Välj alarmljud</string>
+    <string name="settings_sound_picker_body">Välj en källa för alarmljudet.</string>
+    <string name="settings_sound_picker_system">Systemets ringsignaler</string>
+    <string name="settings_sound_picker_file">Lokal fil</string>
+    <string name="settings_sound_picker_select_title">Välj alarmljud</string>
+    <string name="settings_audio_routing">Ljudutgång</string>
+    <string name="settings_ring_speaker_title">Ring i högtalaren även med hörlurar</string>
+    <string name="settings_ring_speaker_subtitle">Låt telefonens högtalare ljuda högt även när hörlurar med sladd eller Bluetooth-ljud är anslutna.</string>
+    <string name="settings_escalating_title">Börja tyst, öka till full volym</string>
+    <string name="settings_escalating_subtitle_format">Ökar gradvis under %d s så att du vaknar naturligt</string>
+    <string name="settings_ramp_duration_format">Tid för ökning: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Alarmets längd</string>
+    <string name="settings_alarm_duration_subtitle">Hur länge alarmet ringer innan det stängs av automatiskt.</string>
+    <string name="settings_alarm_duration_format">Ringer i: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Körning i bakgrunden</string>
+    <string name="settings_battery_exemption">Undantag från batterioptimering</string>
+    <string name="settings_battery_exempt_yes">Obegränsad — alarmen utlöses tillförlitligt</string>
+    <string name="settings_battery_exempt_no">Begränsad — alarm kan utebli</string>
+    <string name="settings_battery_open">Öppna</string>
+    <string name="settings_debug_logs">Felsökningsloggar</string>
+    <string name="settings_debug_logs_subtitle">Dela loggar för att felsöka alarmproblem.</string>
+    <string name="settings_debug_logs_app">Apploggar</string>
+    <string name="settings_debug_logs_gps">GPS-loggar</string>
+
+    <string name="about_title">Om appen</string>
+    <string name="about_version_format">Version %s</string>
+    <string name="about_privacy">Integritetspolicy</string>
+    <string name="about_terms">Användarvillkor</string>
+    <string name="about_licenses">Licenser för öppen källkod</string>
+    <string name="about_made_with_love">Skapad med ♥ för resenärer.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Alarm inställt för %s</string>
+    <string name="snackbar_alarm_updated_format">Alarm uppdaterat för %s</string>
+    <string name="snackbar_no_recent_fix">Ingen aktuell position — försök ta dig till ett öppet område.</string>
+    <string name="snackbar_couldnt_read_location">Det gick inte att läsa av din plats.</string>
+
+    <string name="error_search_timed_out">Sökningen tog för lång tid — kontrollera din anslutning.</string>
+    <string name="error_no_internet">Ingen internetanslutning.</string>
+    <string name="error_too_many_requests">För många förfrågningar — försök igen om en stund.</string>
+    <string name="error_search_down">Söktjänsten är nere — försök igen om en stund.</string>
+    <string name="error_search_unavailable_format">Sökningen är inte tillgänglig (%d).</string>
+    <string name="error_search_unavailable">Sökningen är inte tillgänglig.</string>
+
+    <string name="notif_channel_service">Tjänst för stationsalarm</string>
+    <string name="notif_channel_service_desc">Visar spårningsstatus</string>
+    <string name="notif_channel_alerts">Aviseringar för stationsalarm</string>
+    <string name="notif_channel_alerts_desc">Alarmaviseringar med hög prioritet</string>
+    <string name="notif_foreground_title">Stationsalarm</string>
+    <string name="notif_foreground_stop_all">Stoppa alla</string>
+    <string name="notif_alert_title_format">Station nådd: %s</string>
+    <string name="notif_alert_body_default">Du har kommit fram till ditt resmål.</string>
+    <string name="notif_alert_body_reminder_format">Påminnelse: %s</string>
+    <string name="notif_alert_dismiss">Stäng av</string>
+    <string name="notif_watchdog_title">Söker GPS-signal…</string>
+    <string name="notif_watchdog_body_format">Spårar fortfarande — senaste position för %d min sedan.</string>
+    <string name="notif_watchdog_default_body">Spårar fortfarande — återupptas när positionen hittas igen.</string>
+    <string name="notif_watchdog_location_off_title">Plats är avstängd</string>
+    <string name="notif_watchdog_location_off_body">Tryck för att aktivera plats — alarmet är pausat tills dess.</string>
+    <string name="notif_audio_failure_title">Alarmet utlöstes utan ljud</string>
+    <string name="notif_audio_failure_body_format">Fel i ljudsystemet kl. %s — endast vibration.</string>
+    <string name="notif_boot_restart_title">Omstart behövs</string>
+    <string name="notif_boot_restart_body">Öppna StationAlarm för att aktivera dina alarm igen.</string>
+    <string name="notif_nearest_format">Närmaste station: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Bevakar stationer (%d)...</string>
+    <string name="notif_monitoring_default">Bevakar stationer...</string>
+    <string name="notif_alarm_ringing_count_format">Alarmet ringer — stationer nådda: %d</string>
+
+    <string name="force_update_title">Uppdatering krävs</string>
+    <string name="force_update_body">En nyare version av StationAlarm krävs för att alarmen ska fungera tillförlitligt. Uppdatera för att fortsätta.</string>
+    <string name="force_update_button">Uppdatera nu</string>
+    <string name="maintenance_default_body">Tjänsten är tillfälligt otillgänglig. Vi arbetar på det.</string>
+</resources>

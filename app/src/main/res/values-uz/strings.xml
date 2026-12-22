@@ -1,0 +1,202 @@
+<resources>
+    <!-- Uzbek (uz) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Bekor qilish</string>
+    <string name="common_remove">Olib tashlash</string>
+    <string name="common_back">Orqaga</string>
+    <string name="common_open_settings">Sozlamalarni ochish</string>
+    <string name="common_not_now">Hozir emas</string>
+
+    <string name="tab_alarms">Budilniklar</string>
+    <string name="tab_map">Xarita</string>
+    <string name="nav_menu">Menyu</string>
+    <string name="nav_settings">Sozlamalar</string>
+    <string name="nav_about">Ilova haqida</string>
+    <string name="nav_rate_us">Bizni baholang</string>
+    <string name="nav_share_app">Ilovani ulashish</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Joylashuvga ruxsat kerak</string>
+    <string name="permission_location_body">Ilova yopiq yoki telefon qulflangan boʻlsa ham, manzilingizga yaqinlashganingizda sizni uygʻotish va budilnikni jaranglatish uchun StationAlarm ilovasiga «Doim ruxsat berish» joylashuv ruxsati kerak.</string>
+    <string name="permission_location_steps">• Pastdagi «Sozlamalar» tugmasini bosing\n• «Ruxsatlar» bandini bosing\n• «Joylashuv» bandini tanlang\n• «Doim ruxsat berish» variantini tanlang</string>
+    <string name="permission_notifications_title">Bildirishnomalarni yoqing</string>
+    <string name="permission_notifications_body">Telefon qulflangan paytda budilniklarni koʻrsatish uchun StationAlarm ilovasiga bildirishnoma ruxsati kerak. Busiz budilnik fonda sezilmay jaranglashi va siz oʻz bekatingizni oʻtkazib yuborishingiz mumkin.</string>
+
+    <string name="gps_disabled_title">GPS oʻchirilgan</string>
+    <string name="gps_disabled_body">Aniq kuzatish uchun StationAlarm ilovasiga joylashuv xizmatlarini yoqishga ruxsat bering.</string>
+    <string name="gps_disabled_turn_on">GPSni yoqish</string>
+
+    <string name="volume_low_title">Budilnik ovozi past</string>
+    <string name="volume_low_body">Budilnik ovozi 50 foizdan past. Budilnik sizni ishonchli uygʻotishi uchun ovozni hozir oshiring.</string>
+    <string name="volume_low_increase">Maksimalgacha oshirish</string>
+    <string name="volume_low_keep">Hozirgisini qoldirish</string>
+
+    <string name="battery_sheet_title">Budilniklar ishonchli ishlashi uchun</string>
+    <string name="battery_sheet_body">Siz hozirgina budilnik qoʻydingiz — u sizni haqiqatan ham uygʻotishiga ishonch hosil qilaylik. Batareya istisnosi boʻlmasa, Android StationAlarm ilovasini uxlatib qoʻyishi mumkin va budilnik kech jaranglashi yoki umuman jaranglamasligi mumkin.</string>
+    <string name="battery_sheet_open">Sozlamalarni ochish</string>
+    <string name="battery_sheet_skip">Hozircha oʻtkazib yuborish</string>
+    <string name="battery_sheet_dont_ask_again">Boshqa soʻramaslik</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm bilan tanishing — joylashuvga asoslangan poyezd/joy budilnigi ilovasi.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm ilovasini ulashish</string>
+
+    <string name="home_search_placeholder">Budilnik qoʻshish uchun bekatni qidiring…</string>
+    <string name="home_clear">Tozalash</string>
+    <string name="home_hint_type_more">Kamida 2 ta belgi kiriting</string>
+    <string name="home_hint_no_stations">Bekatlar topilmadi</string>
+    <string name="home_empty_title">Hozircha budilniklar yoʻq</string>
+    <string name="home_empty_body">Yuqorida bekatni qidiring yoki xaritada belgi qoʻying.</string>
+    <string name="home_empty_open_map">Xaritani ochish</string>
+    <string name="home_remove_title">Budilnik olib tashlansinmi?</string>
+    <string name="home_remove_body_format">%s uchun kuzatuv toʻxtatiladi.</string>
+
+    <string name="card_badge_alarm">Budilnik</string>
+    <string name="card_badge_notify">Xabar</string>
+    <string name="card_badge_ringing">Jaranglamoqda</string>
+    <string name="card_badge_paused">Toʻxtatilgan</string>
+    <string name="card_alerts_within_format">%s masofada ogohlantiradi</string>
+    <string name="card_last_triggered_format">Oxirgi ishga tushishi: %s</string>
+    <string name="card_paused_body">Toʻxtatilgan — davom ettirish uchun tugmani yoqing</string>
+    <string name="card_locating">Joylashuv aniqlanmoqda…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">Tahrirlash</string>
+    <string name="card_action_map">Xarita</string>
+    <string name="card_action_remove">Budilnikni olib tashlash</string>
+    <string name="card_action_rename">Budilnik nomini oʻzgartirish</string>
+    <string name="card_action_save_name">Nomni saqlash</string>
+    <string name="card_action_cancel_rename">Nomni oʻzgartirishni bekor qilish</string>
+
+    <string name="time_today_format">Bugun %s</string>
+    <string name="time_yesterday_format">Kecha %s</string>
+
+    <string name="alarm_config_name_label">Budilnik nomi</string>
+    <string name="alarm_config_default_name">Budilnik</string>
+    <string name="alarm_config_section_distance">Ogohlantirish masofasi</string>
+    <string name="alarm_config_ring_when_within">Quyidagi masofada jaranglasin</string>
+    <string name="alarm_config_reminder_label">Eslatma (ixtiyoriy)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Budilnik ishlaganda eslatmani koʻrsatish</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Budilnik ekrani va bildirishnomada koʻrsatiladi.</string>
+    <string name="alarm_config_section_alert_by">Ogohlantirish usuli</string>
+    <string name="alarm_config_channel_notify">Bildirishnoma</string>
+    <string name="alarm_config_channel_vibrate">Tebranish</string>
+    <string name="alarm_config_channel_sound">Ovoz</string>
+    <string name="alarm_config_set">Budilnik qoʻyish</string>
+    <string name="alarm_config_update">Budilnikni yangilash</string>
+
+    <string name="map_search_placeholder">Joy, mashhur obyekt, manzilni qidiring…</string>
+    <string name="map_search_clear">Tozalash</string>
+    <string name="map_search_attribution">Qidiruv: LocationIQ.com</string>
+    <string name="map_my_location">Mening joylashuvim</string>
+    <string name="map_pin_dropped_default">Belgilangan nuqta</string>
+    <string name="map_pin_loading_address">Manzil yuklanmoqda...</string>
+    <string name="map_perimeter">Hudud</string>
+    <string name="map_set_alarm">Budilnik qoʻyish</string>
+    <string name="map_view_focus_radius_format">Ogohlantirish radiusi: %s km</string>
+    <string name="map_hint_railway_station">Hindiston · Temir yoʻl bekati</string>
+
+    <string name="alarm_screen_wake_up">Uygʻoning!</string>
+    <string name="alarm_screen_arrived_at">Yetib keldingiz:</string>
+    <string name="alarm_screen_dismiss">Toʻxtatish</string>
+    <string name="alarm_screen_press_button_hint">Toʻxtatish uchun istalgan jismoniy tugmani bosing</string>
+    <string name="alarm_screen_default_destination">Manzil</string>
+
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_distance_unit">Masofa birligi</string>
+    <string name="settings_distance_km">Kilometr</string>
+    <string name="settings_distance_miles">Mil</string>
+    <string name="settings_theme">Mavzu</string>
+    <string name="settings_theme_system">Tizim standarti</string>
+    <string name="settings_theme_light">Yorugʻ</string>
+    <string name="settings_theme_dark">Qorongʻi</string>
+    <string name="settings_language">Til</string>
+    <string name="settings_language_system">Tizim standarti</string>
+    <string name="settings_language_more_coming">Tez orada boshqa tillar ham qoʻshiladi.</string>
+    <string name="settings_alarm_sound">Budilnik ovozi</string>
+    <string name="settings_alarm_sound_current_format">Joriy: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Ovoz mavjud emas — tuzatish uchun qayta tanlang.</string>
+    <string name="settings_alarm_sound_change">Oʻzgartirish</string>
+    <string name="settings_alarm_sound_reselect">Qayta tanlash</string>
+    <string name="settings_alarm_sound_reset">Asliga qaytarish</string>
+    <string name="settings_alarm_sound_test">Budilnikni sinash (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Standart budilnik</string>
+    <string name="settings_alarm_sound_custom_name">Maxsus ovoz</string>
+    <string name="settings_sound_picker_title">Budilnik ovozini tanlang</string>
+    <string name="settings_sound_picker_body">Budilnik ovozi manbasini tanlang.</string>
+    <string name="settings_sound_picker_system">Tizim melodiyalari</string>
+    <string name="settings_sound_picker_file">Qurilmadagi fayl</string>
+    <string name="settings_sound_picker_select_title">Budilnik ovozini tanlash</string>
+    <string name="settings_audio_routing">Ovoz chiqishi</string>
+    <string name="settings_ring_speaker_title">Quloqchin bilan ham dinamikda jaranglatish</string>
+    <string name="settings_ring_speaker_subtitle">Simli yoki Bluetooth quloqchin ulangan boʻlsa ham, telefon dinamigi baland ovozda qoladi.</string>
+    <string name="settings_escalating_title">Sekin boshlab, toʻliq ovozgacha oshirish</string>
+    <string name="settings_escalating_subtitle_format">Tabiiy uygʻonishingiz uchun ovoz %d s davomida asta-sekin oshadi</string>
+    <string name="settings_ramp_duration_format">Oshish davomiyligi: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Budilnik davomiyligi</string>
+    <string name="settings_alarm_duration_subtitle">Budilnik oʻzi toʻxtashidan oldin qancha vaqt jaranglaydi.</string>
+    <string name="settings_alarm_duration_format">Jaranglash: %d daq</string>
+    <string name="settings_alarm_duration_min">1 daq</string>
+    <string name="settings_alarm_duration_max">15 daq</string>
+    <string name="settings_background_running">Fonda ishlash</string>
+    <string name="settings_battery_exemption">Batareya istisnosi</string>
+    <string name="settings_battery_exempt_yes">Cheklovsiz — budilniklar ishonchli jaranglaydi</string>
+    <string name="settings_battery_exempt_no">Cheklangan — budilniklar jaranglamasligi mumkin</string>
+    <string name="settings_battery_open">Ochish</string>
+    <string name="settings_debug_logs">Diagnostika jurnallari</string>
+    <string name="settings_debug_logs_subtitle">Budilnik muammolarini aniqlash uchun jurnallarni ulashing.</string>
+    <string name="settings_debug_logs_app">Ilova jurnallari</string>
+    <string name="settings_debug_logs_gps">GPS jurnallari</string>
+
+    <string name="about_title">Ilova haqida</string>
+    <string name="about_version_format">Versiya %s</string>
+    <string name="about_privacy">Maxfiylik siyosati</string>
+    <string name="about_terms">Foydalanish shartlari</string>
+    <string name="about_licenses">Ochiq manba litsenziyalari</string>
+    <string name="about_made_with_love">Sayohatchilar uchun ♥ bilan yaratilgan.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">%s uchun budilnik qoʻyildi</string>
+    <string name="snackbar_alarm_updated_format">%s uchun budilnik yangilandi</string>
+    <string name="snackbar_no_recent_fix">Yaqinda aniqlangan joylashuv yoʻq — ochiq joyga chiqib koʻring.</string>
+    <string name="snackbar_couldnt_read_location">Joylashuvingizni aniqlab boʻlmadi.</string>
+
+    <string name="error_search_timed_out">Qidiruv vaqti tugadi — ulanishni tekshiring.</string>
+    <string name="error_no_internet">Internet aloqasi yoʻq.</string>
+    <string name="error_too_many_requests">Juda koʻp soʻrov — birozdan keyin qayta urinib koʻring.</string>
+    <string name="error_search_down">Qidiruv xizmati ishlamayapti — birozdan keyin qayta urinib koʻring.</string>
+    <string name="error_search_unavailable_format">Qidiruv mavjud emas (%d).</string>
+    <string name="error_search_unavailable">Qidiruv mavjud emas.</string>
+
+    <string name="notif_channel_service">Bekat budilnigi xizmati</string>
+    <string name="notif_channel_service_desc">Kuzatuv holatini koʻrsatadi</string>
+    <string name="notif_channel_alerts">Bekat budilnigi ogohlantirishlari</string>
+    <string name="notif_channel_alerts_desc">Yuqori ustuvor budilnik ogohlantirishlari</string>
+    <string name="notif_foreground_title">Bekat budilnigi</string>
+    <string name="notif_foreground_stop_all">Hammasini toʻxtatish</string>
+    <string name="notif_alert_title_format">Bekatga yetdingiz: %s</string>
+    <string name="notif_alert_body_default">Manzilingizga yetib keldingiz.</string>
+    <string name="notif_alert_body_reminder_format">Eslatma: %s</string>
+    <string name="notif_alert_dismiss">Toʻxtatish</string>
+    <string name="notif_watchdog_title">GPS qidirilmoqda…</string>
+    <string name="notif_watchdog_body_format">Kuzatuv davom etmoqda — oxirgi joylashuv %d daq oldin aniqlangan.</string>
+    <string name="notif_watchdog_default_body">Kuzatuv davom etmoqda — joylashuv qaytganda tiklanadi.</string>
+    <string name="notif_watchdog_location_off_title">Joylashuv oʻchirilgan</string>
+    <string name="notif_watchdog_location_off_body">Joylashuvni yoqish uchun bosing — shu vaqtgacha budilnik toʻxtatilgan.</string>
+    <string name="notif_audio_failure_title">Budilnik ovozsiz ishladi</string>
+    <string name="notif_audio_failure_body_format">Audio tizimi xatosi (%s) — faqat tebranish.</string>
+    <string name="notif_boot_restart_title">Qayta ishga tushirish kerak</string>
+    <string name="notif_boot_restart_body">Budilniklaringizni qayta faollashtirish uchun StationAlarm ilovasini oching.</string>
+    <string name="notif_nearest_format">Eng yaqin bekat: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Kuzatilayotgan bekatlar: %d...</string>
+    <string name="notif_monitoring_default">Bekatlar kuzatilmoqda...</string>
+    <string name="notif_alarm_ringing_count_format">Budilnik jaranglamoqda — yetib kelingan bekatlar: %d</string>
+
+    <string name="force_update_title">Yangilash talab etiladi</string>
+    <string name="force_update_body">Budilniklar ishonchli ishlashi uchun StationAlarm ilovasining yangiroq versiyasi talab etiladi. Davom etish uchun yangilang.</string>
+    <string name="force_update_button">Hozir yangilash</string>
+    <string name="maintenance_default_body">Xizmat vaqtincha mavjud emas. Biz bu ustida ishlayapmiz.</string>
+</resources>

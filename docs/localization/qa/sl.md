@@ -1,0 +1,7 @@
+# Slovenian (sl) — QA notes
+Confidence: Medium
+Register: formal "vi" (plural "vi" imperatives in sentences; short singular-imperative style for buttons, as Android's own Slovenian UI does, e.g. "Prekliči")   Script/direction: Latin, LTR
+Android terms used: Settings = "Nastavitve", Permissions = "Dovoljenja", Location = "Lokacija", "Allow all the time" = "Dovoli ves čas", Notifications = "obvestila", Unrestricted = "Neomejeno", Restricted = "Omejeno". "alarm" = "alarm" (as in Google Clock's Slovenian UI), "ring" = "zvoni".
+Needs human review (key — why): permission_location_steps / permission_location_body — exact Android label for 'Allow all the time' ("Dovoli ves čas" vs "Vedno dovoli") is unverified; battery_sheet_body / settings_battery_exemption — "izjema pri optimizaciji baterije" is descriptive, not a fixed Android label; map_pin_dropped_default / home_empty_body — "Pripeta bucika" used for dropped pin (as in Google Maps); alarm_screen_arrived_at — "Prispeli ste" (station name shown below); settings_theme_system / settings_language_system — "Privzeto sistemsko".
+WARN lines left: card_badge_alarm, alarm_config_default_name ("Alarm" is the normal Slovenian word), settings_alarm_duration_min/max ("1 min", "15 min" are the standard abbreviation).
+Layout risks: card_action_cancel_rename ("Prekliči preimenovanje"), settings_ring_speaker_title, settings_escalating_title, settings_debug_logs ("Dnevniki za odpravljanje napak") and permission_location_body are longer than English.

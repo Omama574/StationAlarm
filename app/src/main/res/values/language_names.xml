@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ════════════════════════════════════════════════════════════════════
+         Language names shown in Settings → Language, each written in its OWN
+         language (autonym) so a user can find their language even when the UI
+         is in one they cannot read. Deliberately NOT translatable: the same
+         text is used in every locale. One entry per language in
+         util/SupportedLanguages.kt and res/xml/locales_config.xml.
+         ════════════════════════════════════════════════════════════════════ -->
+    <string name="settings_language_english" translatable="false">English</string>
+    <string name="settings_language_hindi" translatable="false">हिन्दी</string>
+    <string name="settings_language_spanish" translatable="false">Español</string>
+    <string name="settings_language_french" translatable="false">Français</string>
+    <string name="settings_language_german" translatable="false">Deutsch</string>
+    <string name="settings_language_portuguese_br" translatable="false">Português (Brasil)</string>
+    <string name="settings_language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="settings_language_italian" translatable="false">Italiano</string>
+    <string name="settings_language_russian" translatable="false">Русский</string>
+    <string name="settings_language_dutch" translatable="false">Nederlands</string>
+    <string name="settings_language_turkish" translatable="false">Türkçe</string>
+    <string name="settings_language_indonesian" translatable="false">Bahasa Indonesia</string>
+    <string name="settings_language_polish" translatable="false">Polski</string>
+    <string name="settings_language_vietnamese" translatable="false">Tiếng Việt</string>
+    <string name="settings_language_korean" translatable="false">한국어</string>
+    <string name="settings_language_japanese" translatable="false">日本語</string>
+    <string name="settings_language_bengali" translatable="false">বাংলা</string>
+    <string name="settings_language_tamil" translatable="false">தமிழ்</string>
+    <string name="settings_language_telugu" translatable="false">తెలుగు</string>
+    <string name="settings_language_marathi" translatable="false">मराठी</string>
+    <string name="settings_language_gujarati" translatable="false">ગુજરાતી</string>
+    <string name="settings_language_kannada" translatable="false">ಕನ್ನಡ</string>
+    <string name="settings_language_malayalam" translatable="false">മലയാളം</string>
+    <string name="settings_language_punjabi" translatable="false">ਪੰਜਾਬੀ</string>
+    <string name="settings_language_odia" translatable="false">ଓଡ଼ିଆ</string>
+    <string name="settings_language_assamese" translatable="false">অসমীয়া</string>
+    <string name="settings_language_nepali" translatable="false">नेपाली</string>
+    <string name="settings_language_urdu" translatable="false">اردو</string>
+    <string name="settings_language_arabic" translatable="false">العربية</string>
+    <string name="settings_language_persian" translatable="false">فارسی</string>
+    <string name="settings_language_hebrew" translatable="false">עברית</string>
+    <string name="settings_language_sinhala" translatable="false">සිංහල</string>
+    <string name="settings_language_chinese_simplified" translatable="false">简体中文</string>
+    <string name="settings_language_chinese_traditional" translatable="false">繁體中文</string>
+    <string name="settings_language_thai" translatable="false">ไทย</string>
+    <string name="settings_language_malay" translatable="false">Bahasa Melayu</string>
+    <string name="settings_language_filipino" translatable="false">Filipino</string>
+    <string name="settings_language_khmer" translatable="false">ខ្មែរ</string>
+    <string name="settings_language_lao" translatable="false">ລາວ</string>
+    <string name="settings_language_amharic" translatable="false">አማርኛ</string>
+    <string name="settings_language_georgian" translatable="false">ქართული</string>
+    <string name="settings_language_armenian" translatable="false">Հայերեն</string>
+    <string name="settings_language_kazakh" translatable="false">Қазақша</string>
+    <string name="settings_language_ukrainian" translatable="false">Українська</string>
+    <string name="settings_language_greek" translatable="false">Ελληνικά</string>
+    <string name="settings_language_bulgarian" translatable="false">Български</string>
+    <string name="settings_language_serbian" translatable="false">Српски</string>
+    <string name="settings_language_macedonian" translatable="false">Македонски</string>
+    <string name="settings_language_albanian" translatable="false">Shqip</string>
+    <string name="settings_language_swedish" translatable="false">Svenska</string>
+    <string name="settings_language_danish" translatable="false">Dansk</string>
+    <string name="settings_language_norwegian_bokmal" translatable="false">Norsk bokmål</string>
+    <string name="settings_language_finnish" translatable="false">Suomi</string>
+    <string name="settings_language_icelandic" translatable="false">Íslenska</string>
+    <string name="settings_language_estonian" translatable="false">Eesti</string>
+    <string name="settings_language_czech" translatable="false">Čeština</string>
+    <string name="settings_language_slovak" translatable="false">Slovenčina</string>
+    <string name="settings_language_hungarian" translatable="false">Magyar</string>
+    <string name="settings_language_romanian" translatable="false">Română</string>
+    <string name="settings_language_slovenian" translatable="false">Slovenščina</string>
+    <string name="settings_language_croatian" translatable="false">Hrvatski</string>
+    <string name="settings_language_lithuanian" translatable="false">Lietuvių</string>
+    <string name="settings_language_latvian" translatable="false">Latviešu</string>
+    <string name="settings_language_catalan" translatable="false">Català</string>
+    <string name="settings_language_azerbaijani" translatable="false">Azərbaycanca</string>
+    <string name="settings_language_uzbek" translatable="false">Oʻzbekcha</string>
+    <string name="settings_language_swahili" translatable="false">Kiswahili</string>
+    <string name="settings_language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="settings_language_zulu" translatable="false">isiZulu</string>
+</resources>
