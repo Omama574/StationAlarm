@@ -725,13 +725,17 @@ fun AppNavigation(isGpsEnabled: () -> Boolean) {
         val isEditing = editing != null
         val isActive = isEditing || activeStations.any { it.stationId == station.id }
         // Pre-fill name: edit → existing alarm name; new → station name
-        // (railway result or geocoded address). Raw "Dropped Pin" with no
-        // reverse-geocode becomes a plain "Alarm" placeholder.
+        // (railway result or geocoded address). The map's untranslated-by-geocoder
+        // "Dropped Pin" label (localised, see MapSearchViewModel) becomes a plain
+        // "Alarm" placeholder. Both names come from resources so they follow the
+        // app language; comparing against an English literal never matched outside "en".
+        val defaultAlarmName = stringResource(R.string.alarm_config_default_name)
+        val droppedPinLabel = stringResource(R.string.map_pin_dropped_default)
         val initialAlarmName = if (isEditing) {
-            editing!!.stationName.ifBlank { "Alarm" }
+            editing!!.stationName.ifBlank { defaultAlarmName }
         } else {
             val raw = station.name
-            if (raw.isBlank() || raw == "Dropped Pin") "Alarm" else raw
+            if (raw.isBlank() || raw == droppedPinLabel) defaultAlarmName else raw
         }
         StationConfigBottomSheet(
             station = station,
