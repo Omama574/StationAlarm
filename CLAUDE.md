@@ -41,24 +41,12 @@ Any semantic/behavioural change requires explicit approval before touching:
 
 ---
 
-## Tech Stack
+## Git
 do not add yourself as contirbutor while pushing to github
-| Layer | Tech |
-|---|---|
-| Language | Kotlin |
-| UI | Jetpack Compose + AndroidView (osmdroid) |
-| Map | osmdroid 6.1.20 + OSM MAPNIK tiles |
-| Geocoding | LocationIQ via Cloudflare Worker proxy (single source) |
-| Database | Room SQLite v6 |
-| Backend config | Firebase Remote Config (`geocoding_backend_url`) + Crashlytics |
 
 ---
 
 ## Architecture
-
-### Search (2-tier)
-1. **StationData** — offline Indian railway JSON, instant, zero API calls
-2. **LocationIQ** — via Cloudflare Worker, 500ms debounce, mapLatest cancellation
 
 ### Alarm Flow
 ```
@@ -75,34 +63,11 @@ Station selected → StationConfigBottomSheet → StationRepository.addActiveSta
 - The `alert` layer calls `markAlertingSync` and starts the service with `ACTION_ALERT_GEOFENCE_TRIGGERED`; every other layer only wakes the service (`ACTION_GEOFENCE_TRIGGERED`) so it restarts GPS polling.
 - Rows saved before `StationIds.sanitize` existed can still hold an `_` in the ID. The receiver mis-parses those, so only GPS polling can ring them.
 
-### Audio Routing (Bluetooth/Headphones)
-- **Dual Routing**: Alarm rings through speaker AND active external device (BT/Wired) by default.
-- **Dynamic**: `AlarmAudioController` uses `AudioDeviceCallback` to rebuild routes if Bluetooth drops during an alarm.
-- **Preferences**: Global `ring_speaker_with_headphones` toggle in `UserPreferences`.
-
 ---
 
-## Key Files
+## Data Access
 
-| File | Role |
-|---|---|
-| `service/LocationService.kt` | Core alarm engine — LOCKED |
-| `service/AlarmAudioController.kt` | Audio routing, focus, and playback — LOCKED |
-| `geofence/GeofenceManager.kt` | Geofence setup/teardown — LOCKED |
-| `receiver/GeofenceBroadcastReceiver.kt` | Geofence event handler |
-| `repository/StationRepository.kt` | Only place that touches Room + GeofenceManager |
-| `ui/screens/MapSearchScreen.kt` | Map tab — osmdroid + search + radius |
-| `ui/viewmodel/MapSearchViewModel.kt` | Geocoding calls, search logic |
-| `ui/screens/HomeScreen.kt` | My Stations tab — active alarms list |
-| `ui/screens/StationConfigBottomSheet.kt` | Shared alarm config (both tabs) |
-| `ui/screens/AlarmActivity.kt` | Full-screen alarm UI |
-| `data/UserPreferences.kt` | App settings (Theme, Units, Audio Routing) via DataStore |
-| `network/GeocodingService.kt` | Retrofit interface — provider-neutral Worker contract |
-| `network/GeocodingModels.kt` | Provider-neutral result models (`GeoSearchResult`, `GeocodingResponse`) |
-| `network/RetrofitClient.kt` | OkHttp client, dynamic Worker URL |
-| `data/StationData.kt` | Loader for stations.json |
-| `data/db/StationDatabase.kt` | Room v6 — `active_stations` only (`saved_places` dropped in v6) |
-| `StationAlarmApplication.kt` | App init — osmdroid config, Firebase, Remote Config |
+`repository/StationRepository.kt` is the only place that touches Room + GeofenceManager.
 
 ---
 
@@ -123,14 +88,6 @@ Station selected → StationConfigBottomSheet → StationRepository.addActiveSta
 
 ---
 
-## Build Commands
-
-```bash
-./gradlew compileDebugKotlin   # check compile only
-./gradlew testDebugUnitTest    # run unit tests
-./gradlew assembleDebug        # full debug build
-```
-
 ## Testing
 
 - **Stack**: JUnit4 + Robolectric 4.11.1 + `kotlinx-coroutines-test`. No mockk/mockito — use hand-written fakes (see `repository/FakeGms.java` and the `*TestSupport.kt` files).
@@ -150,11 +107,6 @@ Station selected → StationConfigBottomSheet → StationRepository.addActiveSta
 2. **Battery Optimization**: The app deliberately does not declare `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` (see `PLAY_STORE_READINESS.md`); `BatteryOptimizationHelper` deep-links to the App info page instead. Never write code that assumes the OS will keep the process alive without a foreground notification and a partial wake lock.
 3. **Wake Lock Discipline**: Always use `ServiceWakeLocks` to manage `PARTIAL_WAKE_LOCK`. The alarm must hold a wake lock until the user dismisses it. Current behaviour differs in two ways: an undismissed alarm is auto-dismissed after the ring duration (default 180 s, range 60–900 s), and the alarm wake lock itself has a hard 10-minute timeout (see the `@Ignore`d tests in `ServiceWakeLocksTest`).
 4. **Main Thread Safety**: `LocationService` and `AlarmAudioController` perform heavy I/O (DataStore, MediaPlayer, DB). Always use `serviceScope` or `Dispatchers.IO` to avoid ANRs.
-
-## GPS & Location Architecture
-- **Layered Provider**: Primary is Google's Fused Location Provider (FLP). Secondary is a "Coarse Fallback" using `LocationManager` (NETWORK/GPS) to handle cases where Google Play Services is throttled or killed.
-- **Adaptive Polling**: GPS interval scales from 10s (within 5 km) to 10m (beyond 60 km), plus a 5s cold-start hunt for the first 90s. Never bypass `adjustPollingInterval()` logic without explicit reason.
-- **FlpClientGuardian**: Internal logic that monitors FLP health and recreates the client if locations stop flowing during an active alarm.
 
 ## Logging Standards
 - **Logger**: Use for general lifecycle events (e.g., `SYNC_MONITORING_ADDED`, `ALERT_FIRED`). Logs are session-based CSVs.
