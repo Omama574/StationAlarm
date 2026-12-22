@@ -9,11 +9,15 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -31,9 +35,11 @@ import com.omama.stationalarm.R
 import com.omama.stationalarm.data.UserPreferences
 import com.omama.stationalarm.service.LocationService
 import kotlin.math.roundToInt
+import com.omama.stationalarm.util.AppLocaleController
 import com.omama.stationalarm.util.BatteryOptimizationHelper
 import com.omama.stationalarm.util.GpsLogger
 import com.omama.stationalarm.util.Logger
+import com.omama.stationalarm.util.SupportedLanguages
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -80,6 +86,7 @@ fun SettingsScreen(onBack: () -> Unit) {
     }
 
     var showSoundPicker by remember { mutableStateOf(false) }
+    var showLanguagePicker by remember { mutableStateOf(false) }
 
     Scaffold(
         topBar = {
@@ -147,50 +154,86 @@ fun SettingsScreen(onBack: () -> Unit) {
             Spacer(Modifier.height(24.dp))
 
             // ── Language ───────────────────────────────────────────────────
-            // The picker writes the selected tag to DataStore AND immediately
-            // hands it to AppCompatDelegate so all open Activities recreate
-            // with the new locale. On Android 13+ this is also reflected in
-            // the system per-app language picker.
+            // On Android 13+ the choice goes to the platform per-app language store
+            // (LocaleManager), which recreates the UI in the new language and is the
+            // same setting as Settings > Apps > StationAlarm > Language; the current
+            // value is read back from there. (AppCompatDelegate.setApplicationLocales
+            // is a silent no-op here because the activities are ComponentActivity.)
+            // Below Android 13 the phone's own language already selects the
+            // translation, so the row is read-only.
             SectionTitle(stringResource(R.string.settings_language))
-            val appLocale by UserPreferences.appLocaleFlow.collectAsState(initial = UserPreferences.LOCALE_SYSTEM)
-            val languageOptions = listOf(
-                UserPreferences.LOCALE_SYSTEM to stringResource(R.string.settings_language_system),
-                "en" to stringResource(R.string.settings_language_english),
-                "hi" to stringResource(R.string.settings_language_hindi),
-                "es" to stringResource(R.string.settings_language_spanish),
-                "fr" to stringResource(R.string.settings_language_french),
-                "de" to stringResource(R.string.settings_language_german),
-                "pt-BR" to stringResource(R.string.settings_language_portuguese_br),
-                "pt-PT" to stringResource(R.string.settings_language_portuguese_pt),
-                "it" to stringResource(R.string.settings_language_italian),
-                "ru" to stringResource(R.string.settings_language_russian),
-                "nl" to stringResource(R.string.settings_language_dutch),
-                "tr" to stringResource(R.string.settings_language_turkish),
-                "id" to stringResource(R.string.settings_language_indonesian),
-                "pl" to stringResource(R.string.settings_language_polish),
-                "vi" to stringResource(R.string.settings_language_vietnamese),
-                "ko" to stringResource(R.string.settings_language_korean),
-                "ja" to stringResource(R.string.settings_language_japanese),
-                "bn" to stringResource(R.string.settings_language_bengali),
-                "ta" to stringResource(R.string.settings_language_tamil),
-                "te" to stringResource(R.string.settings_language_telugu),
-                "mr" to stringResource(R.string.settings_language_marathi),
-                "gu" to stringResource(R.string.settings_language_gujarati),
-            )
+            val languagePickerEnabled = AppLocaleController.isSupported
+            val appLocale = remember { AppLocaleController.currentTag(context) }
+            // One row showing the current language; tapping it opens a scrollable list of every supported
+            // language (see util/SupportedLanguages.kt), each written in its own language.
+            val currentLanguageLabel = SupportedLanguages.nameResFor(appLocale)
+                ?.let { stringResource(it) }
+                ?: stringResource(R.string.settings_language_system)
+            val selectLanguage: (String) -> Unit = { tag ->
+                showLanguagePicker = false
+                scope.launch { UserPreferences.setAppLocale(tag) }
+                AppLocaleController.apply(context, tag)
+            }
             Column(modifier = Modifier.fillMaxWidth()) {
-                languageOptions.forEach { (tag, label) ->
-                    ThemeOption(
-                        label = label,
-                        selected = appLocale == tag,
-                        onClick = {
-                            scope.launch { UserPreferences.setAppLocale(tag) }
-                            val locales = if (tag == UserPreferences.LOCALE_SYSTEM) {
-                                androidx.core.os.LocaleListCompat.getEmptyLocaleList()
-                            } else {
-                                androidx.core.os.LocaleListCompat.forLanguageTags(tag)
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .then(if (languagePickerEnabled) Modifier.clickable { showLanguagePicker = true } else Modifier)
+                        .padding(vertical = 12.dp, horizontal = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = currentLanguageLabel,
+                        fontSize = 15.sp,
+                        color = MaterialTheme.colorScheme.onBackground,
+                        modifier = Modifier.weight(1f)
+                    )
+                    if (languagePickerEnabled) {
+                        Icon(
+                            imageVector = Icons.Default.ArrowDropDown,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onBackground
+                        )
+                    }
+                }
+                if (showLanguagePicker && languagePickerEnabled) {
+                    val options = listOf(UserPreferences.LOCALE_SYSTEM) + SupportedLanguages.all.map { it.tag }
+                    val listState = rememberLazyListState(
+                        initialFirstVisibleItemIndex = (options.indexOf(appLocale) - 2).coerceAtLeast(0)
+                    )
+                    AlertDialog(
+                        onDismissRequest = { showLanguagePicker = false },
+                        title = { Text(stringResource(R.string.settings_language), fontWeight = FontWeight.Bold) },
+                        text = {
+                            LazyColumn(
+                                state = listState,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(max = 420.dp)
+                            ) {
+                                item(key = UserPreferences.LOCALE_SYSTEM) {
+                                    ThemeOption(
+                                        label = stringResource(R.string.settings_language_system),
+                                        selected = appLocale == UserPreferences.LOCALE_SYSTEM,
+                                        onClick = { selectLanguage(UserPreferences.LOCALE_SYSTEM) }
+                                    )
+                                }
+                                items(SupportedLanguages.all, key = { it.tag }) { language ->
+                                    ThemeOption(
+                                        label = stringResource(language.nameRes),
+                                        selected = appLocale == language.tag,
+                                        onClick = { selectLanguage(language.tag) }
+                                    )
+                                }
                             }
-                            androidx.appcompat.app.AppCompatDelegate.setApplicationLocales(locales)
-                        }
+                        },
+                        confirmButton = {
+                            TextButton(onClick = { showLanguagePicker = false }) {
+                                Text(stringResource(R.string.common_cancel))
+                            }
+                        },
+                        containerColor = MaterialTheme.colorScheme.surface,
+                        shape = RoundedCornerShape(16.dp)
                     )
                 }
                 Spacer(Modifier.height(4.dp))
