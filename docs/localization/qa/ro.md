@@ -1,0 +1,6 @@
+# Romanian (ro) — QA notes
+Confidence: High
+Register: formal plural "dumneavoastră"/"dvs." (polite 2nd person plural imperatives, e.g. "Atingeți")   Script/direction: Latin (with ș ț ă â î comma-below diacritics), LTR
+Android terms used: Settings = "Setări", Permissions = "Permisiuni", Location = "Locație", "Allow all the time" = "Permite tot timpul", Notifications = "notificări", Unrestricted = "Nerestricționat", Restricted = "Restricționat". "alarm" = "alarmă", "ring" = "sună".
+Needs human review (key — why): permission_location_steps — verify "Permite tot timpul" against the Android version in use; battery_sheet_body / settings_battery_exemption — "excepție de la optimizarea bateriei" is descriptive, not a fixed Android label; map_hint_railway_station — "Gară" chosen for "Railway Station"; settings_theme_system / settings_language_system — "Prestabilită de sistem"; notif_alert_title_format — "Ați ajuns la stație: %s" (rephrased from "Station Reached").
+Layout risks: card_action_cancel_rename ("Anulați redenumirea"), alarm_config_ring_when_within ("Sună când sunteți la mai puțin de"), permission_location_body and battery_sheet_body are longer than English. Buttons use polite plural imperatives (Android itself uses informal singular such as "Anulează").

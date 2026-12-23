@@ -1,0 +1,202 @@
+<resources>
+    <!-- Serbian, Cyrillic (sr) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Откажи</string>
+    <string name="common_remove">Уклони</string>
+    <string name="common_back">Назад</string>
+    <string name="common_open_settings">Отвори подешавања</string>
+    <string name="common_not_now">Не сада</string>
+
+    <string name="tab_alarms">Аларми</string>
+    <string name="tab_map">Мапа</string>
+    <string name="nav_menu">Мени</string>
+    <string name="nav_settings">Подешавања</string>
+    <string name="nav_about">О апликацији</string>
+    <string name="nav_rate_us">Оцените нас</string>
+    <string name="nav_share_app">Подели апликацију</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Потребан је приступ локацији</string>
+    <string name="permission_location_body">StationAlarm захтева приступ локацији „Дозволи све време“ да би вас пробудио и огласио аларм када се приближите одредишту, док је апликација затворена или је телефон закључан.</string>
+    <string name="permission_location_steps">• Додирните „Подешавања“ испод\n• Додирните „Дозволе“\n• Изаберите „Локација“\n• Изаберите „Дозволи све време“</string>
+    <string name="permission_notifications_title">Омогућите обавештења</string>
+    <string name="permission_notifications_body">StationAlarm треба дозволу за обавештења да би приказивао аларме док је телефон закључан. Без ње аларм може да зазвони нечујно у позадини и да пропустите своју станицу.</string>
+
+    <string name="gps_disabled_title">GPS је искључен</string>
+    <string name="gps_disabled_body">Дозволите апликацији StationAlarm да укључи услуге локације ради прецизног праћења.</string>
+    <string name="gps_disabled_turn_on">Укључи GPS</string>
+
+    <string name="volume_low_title">Јачина звука аларма је ниска</string>
+    <string name="volume_low_body">Јачина звука вашег аларма је испод 50%. Повећајте је сада да би вас аларм поуздано пробудио.</string>
+    <string name="volume_low_increase">Повећај на максимум</string>
+    <string name="volume_low_keep">Задржи тренутну</string>
+
+    <string name="battery_sheet_title">Одржите аларме поузданим</string>
+    <string name="battery_sheet_body">Управо сте подесили аларм — хајде да се уверимо да ће вас заиста пробудити. Без изузетка од оптимизације батерије, Android може да успава StationAlarm, а аларм може да зазвони касно или уопште не.</string>
+    <string name="battery_sheet_open">Отвори подешавања</string>
+    <string name="battery_sheet_skip">Прескочи за сада</string>
+    <string name="battery_sheet_dont_ask_again">Не питај поново</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Погледајте StationAlarm — апликацију за аларм заснован на локацији, за возове и места.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Подели StationAlarm</string>
+
+    <string name="home_search_placeholder">Претражите станицу да бисте додали аларм…</string>
+    <string name="home_clear">Обриши</string>
+    <string name="home_hint_type_more">Унесите најмање 2 знака</string>
+    <string name="home_hint_no_stations">Нису пронађене станице</string>
+    <string name="home_empty_title">Још нема аларма</string>
+    <string name="home_empty_body">Потражите станицу изнад или поставите чиоду на мапу.</string>
+    <string name="home_empty_open_map">Отвори мапу</string>
+    <string name="home_remove_title">Уклонити аларм?</string>
+    <string name="home_remove_body_format">Ово ће зауставити праћење: %s.</string>
+
+    <string name="card_badge_alarm">Аларм</string>
+    <string name="card_badge_notify">Обавештење</string>
+    <string name="card_badge_ringing">Звони</string>
+    <string name="card_badge_paused">Паузирано</string>
+    <string name="card_alerts_within_format">Оглашава се у кругу од %s</string>
+    <string name="card_last_triggered_format">Последње активирање: %s</string>
+    <string name="card_paused_body">Паузирано — укључите прекидач да бисте наставили</string>
+    <string name="card_locating">Одређивање локације…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Измени</string>
+    <string name="card_action_map">Мапа</string>
+    <string name="card_action_remove">Уклони аларм</string>
+    <string name="card_action_rename">Преименуј аларм</string>
+    <string name="card_action_save_name">Сачувај назив</string>
+    <string name="card_action_cancel_rename">Откажи преименовање</string>
+
+    <string name="time_today_format">Данас %s</string>
+    <string name="time_yesterday_format">Јуче %s</string>
+
+    <string name="alarm_config_name_label">Назив аларма</string>
+    <string name="alarm_config_default_name">Аларм</string>
+    <string name="alarm_config_section_distance">Удаљеност упозорења</string>
+    <string name="alarm_config_ring_when_within">Звони у кругу од</string>
+    <string name="alarm_config_reminder_label">Напомена подсетника (необавезно)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Прикажи подсетник када се аларм активира</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Приказује се на екрану аларма и у обавештењу.</string>
+    <string name="alarm_config_section_alert_by">Упозори путем</string>
+    <string name="alarm_config_channel_notify">Обавештење</string>
+    <string name="alarm_config_channel_vibrate">Вибрација</string>
+    <string name="alarm_config_channel_sound">Звук</string>
+    <string name="alarm_config_set">Подеси аларм</string>
+    <string name="alarm_config_update">Ажурирај аларм</string>
+
+    <string name="map_search_placeholder">Претражите место, знаменитост, адресу…</string>
+    <string name="map_search_clear">Обриши</string>
+    <string name="map_search_attribution">Претрага: LocationIQ.com</string>
+    <string name="map_my_location">Моја локација</string>
+    <string name="map_pin_dropped_default">Постављена чиода</string>
+    <string name="map_pin_loading_address">Учитавање адресе…</string>
+    <string name="map_perimeter">Периметар</string>
+    <string name="map_set_alarm">Подеси аларм</string>
+    <string name="map_view_focus_radius_format">Радијус упозорења: %s км</string>
+    <string name="map_hint_railway_station">Индија · Железничка станица</string>
+
+    <string name="alarm_screen_wake_up">Пробудите се!</string>
+    <string name="alarm_screen_arrived_at">Стигли сте у</string>
+    <string name="alarm_screen_dismiss">Заустави</string>
+    <string name="alarm_screen_press_button_hint">Притисните било које физичко дугме да зауставите</string>
+    <string name="alarm_screen_default_destination">Одредиште</string>
+
+    <string name="settings_title">Подешавања</string>
+    <string name="settings_distance_unit">Јединица удаљености</string>
+    <string name="settings_distance_km">Километри</string>
+    <string name="settings_distance_miles">Миље</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_system">Подразумевано за систем</string>
+    <string name="settings_theme_light">Светла</string>
+    <string name="settings_theme_dark">Тамна</string>
+    <string name="settings_language">Језик</string>
+    <string name="settings_language_system">Подразумевано за систем</string>
+    <string name="settings_language_more_coming">Ускоро још језика.</string>
+    <string name="settings_alarm_sound">Звук аларма</string>
+    <string name="settings_alarm_sound_current_format">Тренутно: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Звук није доступан — поново изаберите да бисте то исправили.</string>
+    <string name="settings_alarm_sound_change">Промени</string>
+    <string name="settings_alarm_sound_reselect">Изабери поново</string>
+    <string name="settings_alarm_sound_reset">Ресетуј</string>
+    <string name="settings_alarm_sound_test">Тестирај аларм (3 с)</string>
+    <string name="settings_alarm_sound_default_name">Подразумевани аларм</string>
+    <string name="settings_alarm_sound_custom_name">Прилагођени звук</string>
+    <string name="settings_sound_picker_title">Избор звука аларма</string>
+    <string name="settings_sound_picker_body">Изаберите извор звука аларма.</string>
+    <string name="settings_sound_picker_system">Системске мелодије</string>
+    <string name="settings_sound_picker_file">Локална датотека</string>
+    <string name="settings_sound_picker_select_title">Изаберите звук аларма</string>
+    <string name="settings_audio_routing">Усмеравање звука</string>
+    <string name="settings_ring_speaker_title">Звони на звучнику и са слушалицама</string>
+    <string name="settings_ring_speaker_subtitle">Задржава јак звук на звучнику телефона када су прикључене жичане или Bluetooth слушалице.</string>
+    <string name="settings_escalating_title">Почни тихо, појачавај до пуне јачине</string>
+    <string name="settings_escalating_subtitle_format">Постепено расте током %d с да бисте се пробудили природно</string>
+    <string name="settings_ramp_duration_format">Трајање појачавања: %d с</string>
+    <string name="settings_ramp_15s">15 с</string>
+    <string name="settings_ramp_60s">60 с</string>
+    <string name="settings_alarm_duration">Трајање аларма</string>
+    <string name="settings_alarm_duration_subtitle">Колико дуго аларм звони пре аутоматског заустављања.</string>
+    <string name="settings_alarm_duration_format">Звони: %d мин</string>
+    <string name="settings_alarm_duration_min">1 мин</string>
+    <string name="settings_alarm_duration_max">15 мин</string>
+    <string name="settings_background_running">Рад у позадини</string>
+    <string name="settings_battery_exemption">Изузетак за батерију</string>
+    <string name="settings_battery_exempt_yes">Без ограничења — аларми ће се поуздано оглашавати</string>
+    <string name="settings_battery_exempt_no">Ограничено — аларми могу бити пропуштени</string>
+    <string name="settings_battery_open">Отвори</string>
+    <string name="settings_debug_logs">Евиденције за отклањање грешака</string>
+    <string name="settings_debug_logs_subtitle">Делите евиденције ради дијагностике проблема са алармом.</string>
+    <string name="settings_debug_logs_app">Евиденције апликације</string>
+    <string name="settings_debug_logs_gps">GPS евиденције</string>
+
+    <string name="about_title">О апликацији</string>
+    <string name="about_version_format">Верзија %s</string>
+    <string name="about_privacy">Политика приватности</string>
+    <string name="about_terms">Услови коришћења</string>
+    <string name="about_licenses">Лиценце отвореног кода</string>
+    <string name="about_made_with_love">Направљено са ♥ за путнике.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Аларм је подешен за %s</string>
+    <string name="snackbar_alarm_updated_format">Аларм је ажуриран за %s</string>
+    <string name="snackbar_no_recent_fix">Нема скорашњег одређивања локације — покушајте на отвореном простору.</string>
+    <string name="snackbar_couldnt_read_location">Није могуће прочитати вашу локацију.</string>
+
+    <string name="error_search_timed_out">Време претраге је истекло — проверите везу.</string>
+    <string name="error_no_internet">Нема интернет везе.</string>
+    <string name="error_too_many_requests">Превише захтева — покушајте поново за тренутак.</string>
+    <string name="error_search_down">Услуга претраге не ради — покушајте поново ускоро.</string>
+    <string name="error_search_unavailable_format">Претрага није доступна (%d).</string>
+    <string name="error_search_unavailable">Претрага није доступна.</string>
+
+    <string name="notif_channel_service">Услуга StationAlarm</string>
+    <string name="notif_channel_service_desc">Приказује статус праћења</string>
+    <string name="notif_channel_alerts">Упозорења StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Упозорења аларма високог приоритета</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Заустави све</string>
+    <string name="notif_alert_title_format">Стигли сте на станицу: %s</string>
+    <string name="notif_alert_body_default">Стигли сте на своје одредиште.</string>
+    <string name="notif_alert_body_reminder_format">Подсетник: %s</string>
+    <string name="notif_alert_dismiss">Заустави</string>
+    <string name="notif_watchdog_title">Тражење GPS-а…</string>
+    <string name="notif_watchdog_body_format">Праћење траје — последње одређивање пре %d мин.</string>
+    <string name="notif_watchdog_default_body">Праћење траје — наставиће се када се локација поново одреди.</string>
+    <string name="notif_watchdog_location_off_title">Локација је искључена</string>
+    <string name="notif_watchdog_location_off_body">Додирните да укључите локацију — аларм је паузиран до тада.</string>
+    <string name="notif_audio_failure_title">Аларм је зазвонио без звука</string>
+    <string name="notif_audio_failure_body_format">Грешка аудио система у %s — само вибрација.</string>
+    <string name="notif_boot_restart_title">Потребно је поновно покретање</string>
+    <string name="notif_boot_restart_body">Отворите StationAlarm да бисте поново активирали своје аларме.</string>
+    <string name="notif_nearest_format">Најближа станица: %1$s — %2$s км</string>
+    <string name="notif_monitoring_count_format">Станице које се прате: %d…</string>
+    <string name="notif_monitoring_default">Праћење станица…</string>
+    <string name="notif_alarm_ringing_count_format">Аларм звони — достигнуте станице: %d</string>
+
+    <string name="force_update_title">Потребно је ажурирање</string>
+    <string name="force_update_body">За поуздан рад аларма потребна је новија верзија апликације StationAlarm. Ажурирајте да бисте наставили.</string>
+    <string name="force_update_button">Ажурирај сада</string>
+    <string name="maintenance_default_body">Услуга је привремено недоступна. Радимо на томе.</string>
+</resources>

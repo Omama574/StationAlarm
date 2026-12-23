@@ -1,0 +1,202 @@
+<resources>
+    <!-- Finnish (fi) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Peruuta</string>
+    <string name="common_remove">Poista</string>
+    <string name="common_back">Takaisin</string>
+    <string name="common_open_settings">Avaa asetukset</string>
+    <string name="common_not_now">Ei nyt</string>
+
+    <string name="tab_alarms">Herätykset</string>
+    <string name="tab_map">Kartta</string>
+    <string name="nav_menu">Valikko</string>
+    <string name="nav_settings">Asetukset</string>
+    <string name="nav_about">Tietoja</string>
+    <string name="nav_rate_us">Arvioi meidät</string>
+    <string name="nav_share_app">Jaa sovellus</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Sijaintilupa vaaditaan</string>
+    <string name="permission_location_body">StationAlarm tarvitsee sijaintiluvan ”Salli aina”, jotta se voi herättää sinut ja soittaa herätyksen, kun lähestyt määränpäätäsi, myös silloin, kun sovellus on suljettu tai puhelin lukittu.</string>
+    <string name="permission_location_steps">• Napauta alla kohtaa ”Asetukset”\n• Napauta ”Käyttöoikeudet”\n• Valitse ”Sijainti”\n• Valitse ”Salli aina”</string>
+    <string name="permission_notifications_title">Ota ilmoitukset käyttöön</string>
+    <string name="permission_notifications_body">StationAlarm tarvitsee ilmoitusluvan voidakseen näyttää herätykset, kun puhelin on lukittu. Ilman sitä herätys voi soida äänettömästi taustalla, ja pysäkkisi voi mennä ohi.</string>
+
+    <string name="gps_disabled_title">GPS on pois käytöstä</string>
+    <string name="gps_disabled_body">Salli, että StationAlarm ottaa sijaintipalvelut käyttöön tarkkaa seurantaa varten.</string>
+    <string name="gps_disabled_turn_on">Ota GPS käyttöön</string>
+
+    <string name="volume_low_title">Herätyksen äänenvoimakkuus on alhainen</string>
+    <string name="volume_low_body">Herätyksen äänenvoimakkuus on alle 50 %. Nosta sitä nyt, jotta herätys herättää sinut varmasti.</string>
+    <string name="volume_low_increase">Nosta maksimiin</string>
+    <string name="volume_low_keep">Säilytä nykyinen</string>
+
+    <string name="battery_sheet_title">Pidä herätykset luotettavina</string>
+    <string name="battery_sheet_body">Asetit juuri herätyksen — varmistetaan, että se myös herättää sinut. Ilman akun optimoinnin poikkeusta Android voi asettaa StationAlarm-sovelluksen lepotilaan, jolloin herätys voi soida myöhässä tai ei lainkaan.</string>
+    <string name="battery_sheet_open">Avaa asetukset</string>
+    <string name="battery_sheet_skip">Ohita toistaiseksi</string>
+    <string name="battery_sheet_dont_ask_again">Älä kysy uudelleen</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Tutustu StationAlarm-sovellukseen — sijaintiin perustuva juna- ja paikkaherätyssovellus.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Jaa StationAlarm</string>
+
+    <string name="home_search_placeholder">Hae asemaa herätyksen lisäämiseksi…</string>
+    <string name="home_clear">Tyhjennä</string>
+    <string name="home_hint_type_more">Kirjoita vähintään 2 merkkiä</string>
+    <string name="home_hint_no_stations">Asemia ei löytynyt</string>
+    <string name="home_empty_title">Ei vielä herätyksiä</string>
+    <string name="home_empty_body">Hae asemaa yltä tai pudota karttaan nasta.</string>
+    <string name="home_empty_open_map">Avaa kartta</string>
+    <string name="home_remove_title">Poistetaanko herätys?</string>
+    <string name="home_remove_body_format">Tämä lopettaa kohteen %s seurannan.</string>
+
+    <string name="card_badge_alarm">Herätys</string>
+    <string name="card_badge_notify">Ilmoitus</string>
+    <string name="card_badge_ringing">Soi</string>
+    <string name="card_badge_paused">Tauolla</string>
+    <string name="card_alerts_within_format">Herättää %s etäisyydellä</string>
+    <string name="card_last_triggered_format">Viimeksi laukesi: %s</string>
+    <string name="card_paused_body">Tauolla — jatka kytkimellä</string>
+    <string name="card_locating">Haetaan sijaintia…</string>
+    <string name="card_reminder_format">”%s”</string>
+    <string name="card_action_edit">Muokkaa</string>
+    <string name="card_action_map">Kartta</string>
+    <string name="card_action_remove">Poista herätys</string>
+    <string name="card_action_rename">Nimeä herätys uudelleen</string>
+    <string name="card_action_save_name">Tallenna nimi</string>
+    <string name="card_action_cancel_rename">Peruuta nimeäminen</string>
+
+    <string name="time_today_format">Tänään klo %s</string>
+    <string name="time_yesterday_format">Eilen klo %s</string>
+
+    <string name="alarm_config_name_label">Herätyksen nimi</string>
+    <string name="alarm_config_default_name">Herätys</string>
+    <string name="alarm_config_section_distance">Herätysetäisyys</string>
+    <string name="alarm_config_ring_when_within">Herätys soi, kun matkaa on alle</string>
+    <string name="alarm_config_reminder_label">Muistutus (valinnainen)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Näytä muistutus, kun herätys soi</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Näytetään herätysnäytöllä ja ilmoituksessa.</string>
+    <string name="alarm_config_section_alert_by">Herätystapa</string>
+    <string name="alarm_config_channel_notify">Ilmoitus</string>
+    <string name="alarm_config_channel_vibrate">Värinä</string>
+    <string name="alarm_config_channel_sound">Ääni</string>
+    <string name="alarm_config_set">Aseta herätys</string>
+    <string name="alarm_config_update">Päivitä herätys</string>
+
+    <string name="map_search_placeholder">Hae paikkaa, maamerkkiä, osoitetta…</string>
+    <string name="map_search_clear">Tyhjennä</string>
+    <string name="map_search_attribution">Haun tarjoaa LocationIQ.com</string>
+    <string name="map_my_location">Oma sijainti</string>
+    <string name="map_pin_dropped_default">Pudotettu nasta</string>
+    <string name="map_pin_loading_address">Ladataan osoitetta...</string>
+    <string name="map_perimeter">Herätysalue</string>
+    <string name="map_set_alarm">Aseta herätys</string>
+    <string name="map_view_focus_radius_format">Herätyssäde: %s km</string>
+    <string name="map_hint_railway_station">Intia · Rautatieasema</string>
+
+    <string name="alarm_screen_wake_up">Herää!</string>
+    <string name="alarm_screen_arrived_at">Olet perillä</string>
+    <string name="alarm_screen_dismiss">Sammuta</string>
+    <string name="alarm_screen_press_button_hint">Sammuta painamalla mitä tahansa fyysistä painiketta</string>
+    <string name="alarm_screen_default_destination">Määränpää</string>
+
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_distance_unit">Etäisyysyksikkö</string>
+    <string name="settings_distance_km">Kilometrit</string>
+    <string name="settings_distance_miles">Mailit</string>
+    <string name="settings_theme">Teema</string>
+    <string name="settings_theme_system">Järjestelmän oletus</string>
+    <string name="settings_theme_light">Vaalea</string>
+    <string name="settings_theme_dark">Tumma</string>
+    <string name="settings_language">Kieli</string>
+    <string name="settings_language_system">Järjestelmän oletus</string>
+    <string name="settings_language_more_coming">Lisää kieliä tulossa pian.</string>
+    <string name="settings_alarm_sound">Herätysääni</string>
+    <string name="settings_alarm_sound_current_format">Nykyinen: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Ääni ei ole käytettävissä — korjaa valitsemalla uudelleen.</string>
+    <string name="settings_alarm_sound_change">Vaihda</string>
+    <string name="settings_alarm_sound_reselect">Valitse uudelleen</string>
+    <string name="settings_alarm_sound_reset">Palauta</string>
+    <string name="settings_alarm_sound_test">Testaa herätys (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Oletusherätys</string>
+    <string name="settings_alarm_sound_custom_name">Oma ääni</string>
+    <string name="settings_sound_picker_title">Valitse herätysääni</string>
+    <string name="settings_sound_picker_body">Valitse herätysäänen lähde.</string>
+    <string name="settings_sound_picker_system">Järjestelmän soittoäänet</string>
+    <string name="settings_sound_picker_file">Paikallinen tiedosto</string>
+    <string name="settings_sound_picker_select_title">Valitse herätysääni</string>
+    <string name="settings_audio_routing">Äänen ulostulo</string>
+    <string name="settings_ring_speaker_title">Soita kaiuttimesta myös kuulokkeilla</string>
+    <string name="settings_ring_speaker_subtitle">Pidä puhelimen kaiutin äänekkäänä, vaikka johdolliset tai Bluetooth-kuulokkeet on liitetty.</string>
+    <string name="settings_escalating_title">Aloita hiljaa, voimistu täyteen äänenvoimakkuuteen</string>
+    <string name="settings_escalating_subtitle_format">Voimistuu vähitellen %d s aikana, jotta heräät luonnollisesti</string>
+    <string name="settings_ramp_duration_format">Voimistumisen kesto: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Herätyksen kesto</string>
+    <string name="settings_alarm_duration_subtitle">Kuinka kauan herätys soi ennen automaattista pysähtymistä.</string>
+    <string name="settings_alarm_duration_format">Soi: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Toiminta taustalla</string>
+    <string name="settings_battery_exemption">Akun optimoinnin poikkeus</string>
+    <string name="settings_battery_exempt_yes">Rajoittamaton — herätykset soivat luotettavasti</string>
+    <string name="settings_battery_exempt_no">Rajoitettu — herätys voi jäädä väliin</string>
+    <string name="settings_battery_open">Avaa</string>
+    <string name="settings_debug_logs">Vianetsintälokit</string>
+    <string name="settings_debug_logs_subtitle">Jaa lokit herätysongelmien selvittämiseksi.</string>
+    <string name="settings_debug_logs_app">Sovelluksen lokit</string>
+    <string name="settings_debug_logs_gps">GPS-lokit</string>
+
+    <string name="about_title">Tietoja</string>
+    <string name="about_version_format">Versio %s</string>
+    <string name="about_privacy">Tietosuojakäytäntö</string>
+    <string name="about_terms">Käyttöehdot</string>
+    <string name="about_licenses">Avoimen lähdekoodin lisenssit</string>
+    <string name="about_made_with_love">Tehty rakkaudella ♥ matkustajille.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Herätys asetettu kohteelle %s</string>
+    <string name="snackbar_alarm_updated_format">Herätys päivitetty kohteelle %s</string>
+    <string name="snackbar_no_recent_fix">Ei tuoretta sijaintitietoa — yritä siirtyä avoimeen paikkaan.</string>
+    <string name="snackbar_couldnt_read_location">Sijaintia ei voitu lukea.</string>
+
+    <string name="error_search_timed_out">Haku aikakatkaistiin — tarkista yhteytesi.</string>
+    <string name="error_no_internet">Ei internetyhteyttä.</string>
+    <string name="error_too_many_requests">Liian monta pyyntöä — yritä hetken kuluttua uudelleen.</string>
+    <string name="error_search_down">Hakupalvelu ei ole käytössä — yritä pian uudelleen.</string>
+    <string name="error_search_unavailable_format">Haku ei ole käytettävissä (%d).</string>
+    <string name="error_search_unavailable">Haku ei ole käytettävissä.</string>
+
+    <string name="notif_channel_service">Asemaherätyspalvelu</string>
+    <string name="notif_channel_service_desc">Näyttää seurannan tilan</string>
+    <string name="notif_channel_alerts">Asemaherätykset</string>
+    <string name="notif_channel_alerts_desc">Korkean prioriteetin herätysilmoitukset</string>
+    <string name="notif_foreground_title">Asemaherätys</string>
+    <string name="notif_foreground_stop_all">Pysäytä kaikki</string>
+    <string name="notif_alert_title_format">Asema saavutettu: %s</string>
+    <string name="notif_alert_body_default">Olet saapunut määränpäähäsi.</string>
+    <string name="notif_alert_body_reminder_format">Muistutus: %s</string>
+    <string name="notif_alert_dismiss">Sammuta</string>
+    <string name="notif_watchdog_title">Haetaan GPS-signaalia…</string>
+    <string name="notif_watchdog_body_format">Seuranta käynnissä — viimeisin sijainti %d min sitten.</string>
+    <string name="notif_watchdog_default_body">Seuranta käynnissä — jatkuu, kun sijainti löytyy.</string>
+    <string name="notif_watchdog_location_off_title">Sijainti on pois päältä</string>
+    <string name="notif_watchdog_location_off_body">Napauta ottaaksesi sijainnin käyttöön — herätys on tauolla siihen asti.</string>
+    <string name="notif_audio_failure_title">Herätys laukesi ilman ääntä</string>
+    <string name="notif_audio_failure_body_format">Äänijärjestelmän virhe klo %s — vain värinä.</string>
+    <string name="notif_boot_restart_title">Uudelleenkäynnistys tarvitaan</string>
+    <string name="notif_boot_restart_body">Avaa StationAlarm ottaaksesi herätykset uudelleen käyttöön.</string>
+    <string name="notif_nearest_format">Lähin asema: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Seurataan asemia (%d)...</string>
+    <string name="notif_monitoring_default">Seurataan asemia...</string>
+    <string name="notif_alarm_ringing_count_format">Herätys soi — saavutettuja asemia: %d</string>
+
+    <string name="force_update_title">Päivitys vaaditaan</string>
+    <string name="force_update_body">StationAlarm-sovelluksen uudempi versio vaaditaan, jotta herätykset toimivat luotettavasti. Päivitä jatkaaksesi.</string>
+    <string name="force_update_button">Päivitä nyt</string>
+    <string name="maintenance_default_body">Palvelu ei ole tilapäisesti käytettävissä. Työstämme asiaa.</string>
+</resources>

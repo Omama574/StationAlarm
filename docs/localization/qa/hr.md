@@ -1,0 +1,7 @@
+# Croatian (hr) — QA notes
+Confidence: Medium
+Register: formal "Vi" (plural imperatives in sentences; short singular-imperative style for buttons, as Android's own Croatian UI does, e.g. "Odustani")   Script/direction: Latin, LTR
+Android terms used: Settings = "Postavke", Permissions = "Dopuštenja", Location = "Lokacija", "Allow all the time" = "Dopusti cijelo vrijeme", Notifications = "obavijesti", Unrestricted = "Neograničeno", Restricted = "Ograničeno". "alarm" = "alarm" (as in Google Clock's Croatian UI), "ring" = "zvoni".
+Needs human review (key — why): permission_location_steps / permission_location_body — exact Android label for 'Allow all the time' ("Dopusti cijelo vrijeme" vs "Uvijek dopusti") is unverified; battery_sheet_body / settings_battery_exemption — "izuzeće od optimizacije baterije" is descriptive, not a fixed Android label; map_pin_dropped_default / home_empty_body — "pribadača" used for pin; map_hint_railway_station — "Željeznička postaja" (vs "kolodvor"); alarm_screen_arrived_at — "Stigli ste" (station name shown below); settings_theme_system / settings_language_system — "Zadano sustava".
+WARN lines left: card_badge_alarm, alarm_config_default_name ("Alarm" is the normal Croatian word), settings_alarm_duration_min/max ("1 min", "15 min" are the standard abbreviation).
+Layout risks: card_action_cancel_rename ("Odustani od preimenovanja"), settings_debug_logs ("Zapisnici za otklanjanje pogrešaka"), settings_ring_speaker_title, settings_escalating_title and permission_location_body are longer than English.

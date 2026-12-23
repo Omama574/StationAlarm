@@ -1,0 +1,221 @@
+<resources>
+    <!-- Amharic (am) — machine translation, pending native-speaker review -->
+
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">ይቅር</string>
+    <string name="common_remove">አስወግድ</string>
+    <string name="common_back">ተመለስ</string>
+    <string name="common_open_settings">ቅንብሮችን ክፈት</string>
+    <string name="common_not_now">አሁን አይደለም</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">ማንቂያዎች</string>
+    <string name="tab_map">ካርታ</string>
+    <string name="nav_menu">ምናሌ</string>
+    <string name="nav_settings">ቅንብሮች</string>
+    <string name="nav_about">ስለ መተግበሪያው</string>
+    <string name="nav_rate_us">ደረጃ ይስጡን</string>
+    <string name="nav_share_app">መተግበሪያውን አጋራ</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">የአካባቢ መዳረሻ ያስፈልጋል</string>
+    <string name="permission_location_body">መተግበሪያው ሲዘጋ ወይም ስልክዎ ሲቆለፍ እንኳ ወደ መድረሻዎ ሲቃረቡ እርስዎን ለማንቃትና ማንቂያውን ለማደወል StationAlarm የ«ሁልጊዜ ፍቀድ» የአካባቢ መዳረሻ ያስፈልገዋል።</string>
+    <string name="permission_location_steps">• ከታች «ቅንብሮች»ን ይንኩ\n• «ፈቃዶች»ን ይንኩ\n• «አካባቢ»ን ይምረጡ\n• «ሁልጊዜ ፍቀድ»ን ይምረጡ</string>
+    <string name="permission_notifications_title">ማሳወቂያዎችን ያንቁ</string>
+    <string name="permission_notifications_body">ስልክዎ ሲቆለፍ ማንቂያዎችን ለማሳየት StationAlarm የማሳወቂያ ፈቃድ ያስፈልገዋል። ያለዚህ ፈቃድ ማንቂያው በጀርባ ያለ ድምፅ ሊደወል ይችላል፤ የሚወርዱበትንም ቦታ ሊያመልጥዎት ይችላል።</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS ጠፍቷል</string>
+    <string name="gps_disabled_body">ለትክክለኛ ክትትል StationAlarm የአካባቢ አገልግሎቶችን እንዲያበራ እባክዎ ይፍቀዱለት።</string>
+    <string name="gps_disabled_turn_on">GPS አብራ</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">የማንቂያ ድምፅ ዝቅተኛ ነው</string>
+    <string name="volume_low_body">የማንቂያዎ ድምፅ ከ50% በታች ነው። ማንቂያው በእርግጠኝነት እንዲያነቃዎት አሁን ድምፁን ያሳድጉ።</string>
+    <string name="volume_low_increase">ወደ ከፍተኛ ጨምር</string>
+    <string name="volume_low_keep">አሁን ያለውን አቆይ</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">ማንቂያዎችን አስተማማኝ ያድርጉ</string>
+    <string name="battery_sheet_body">አሁን ማንቂያ አዘጋጅተዋል — በእርግጥ እንደሚያነቃዎት እናረጋግጥ። ባትሪው «ያልተገደበ» ካልተደረገ አንድሮይድ StationAlarmን ሊያስተኛው ይችላል፤ ማንቂያዎም ዘግይቶ ሊደወል ወይም ጭራሽ ላይደወል ይችላል።</string>
+    <string name="battery_sheet_open">ቅንብሮችን ክፈት</string>
+    <string name="battery_sheet_skip">ለአሁን እለፍ</string>
+    <string name="battery_sheet_dont_ask_again">ዳግም አትጠይቅ</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarmን ይመልከቱ — አካባቢን መሠረት ያደረገ የባቡር/የቦታ ማንቂያ መተግበሪያ።\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarmን አጋራ</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">ማንቂያ ለመጨመር ጣቢያ ይፈልጉ…</string>
+    <string name="home_clear">አጽዳ</string>
+    <string name="home_hint_type_more">ቢያንስ 2 ቁምፊዎችን ይተይቡ</string>
+    <string name="home_hint_no_stations">ምንም ጣቢያ አልተገኘም</string>
+    <string name="home_empty_title">ገና ምንም ማንቂያ የለም</string>
+    <string name="home_empty_body">ከላይ ጣቢያ ይፈልጉ ወይም በካርታው ላይ ፒን ያስቀምጡ።</string>
+    <string name="home_empty_open_map">ካርታውን ክፈት</string>
+    <string name="home_remove_title">ማንቂያው ይወገድ?</string>
+    <string name="home_remove_body_format">ይህ የ%s ክትትልን ያቆማል።</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">ማንቂያ</string>
+    <string name="card_badge_notify">ማሳወቂያ</string>
+    <string name="card_badge_ringing">እየደወለ ነው</string>
+    <string name="card_badge_paused">ባለበት ቆሟል</string>
+    <string name="card_alerts_within_format">በ%s ርቀት ውስጥ ያሳውቃል</string>
+    <string name="card_last_triggered_format">መጨረሻ የደወለው: %s</string>
+    <string name="card_paused_body">ባለበት ቆሟል — ለመቀጠል ማብሪያውን ያብሩ</string>
+    <string name="card_locating">አካባቢ በመፈለግ ላይ…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">አርትዕ</string>
+    <string name="card_action_map">ካርታ</string>
+    <string name="card_action_remove">ማንቂያ አስወግድ</string>
+    <string name="card_action_rename">ማንቂያውን ዳግም ሰይም</string>
+    <string name="card_action_save_name">ስም አስቀምጥ</string>
+    <string name="card_action_cancel_rename">ዳግም መሰየምን ይቅር</string>
+
+    <string name="time_today_format">ዛሬ %s</string>
+    <string name="time_yesterday_format">ትናንት %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">የማንቂያ ስም</string>
+    <string name="alarm_config_default_name">ማንቂያ</string>
+    <string name="alarm_config_section_distance">የማንቂያ ርቀት</string>
+    <string name="alarm_config_ring_when_within">በዚህ ርቀት ውስጥ ሲሆኑ ይደውል</string>
+    <string name="alarm_config_reminder_label">የማስታወሻ ጽሑፍ (አማራጭ)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">ማንቂያው ሲደውል ማስታወሻ አሳይ</string>
+    <string name="alarm_config_reminder_toggle_subtitle">በማንቂያው ማያ ገጽ እና በማሳወቂያው ላይ ይታያል።</string>
+    <string name="alarm_config_section_alert_by">የማሳወቂያ መንገድ</string>
+    <string name="alarm_config_channel_notify">ማሳወቂያ</string>
+    <string name="alarm_config_channel_vibrate">ንዝረት</string>
+    <string name="alarm_config_channel_sound">ድምፅ</string>
+    <string name="alarm_config_set">ማንቂያ አዘጋጅ</string>
+    <string name="alarm_config_update">ማንቂያ አዘምን</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">ቦታ፣ ታዋቂ ምልክት፣ አድራሻ ይፈልጉ…</string>
+    <string name="map_search_clear">አጽዳ</string>
+    <string name="map_search_attribution">ፍለጋ በ LocationIQ.com</string>
+    <string name="map_my_location">የእኔ አካባቢ</string>
+    <string name="map_pin_dropped_default">የተጣለ ፒን</string>
+    <string name="map_pin_loading_address">አድራሻ በመጫን ላይ...</string>
+    <string name="map_perimeter">ወሰን</string>
+    <string name="map_set_alarm">ማንቂያ አዘጋጅ</string>
+    <string name="map_view_focus_radius_format">የማንቂያ ራዲየስ: %s ኪ.ሜ</string>
+    <string name="map_hint_railway_station">ህንድ · የባቡር ጣቢያ</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">ከእንቅልፍ ይንቁ!</string>
+    <string name="alarm_screen_arrived_at">የደረሱበት ቦታ</string>
+    <string name="alarm_screen_dismiss">አቁም</string>
+    <string name="alarm_screen_press_button_hint">ለማቆም ማንኛውንም አካላዊ አዝራር ይጫኑ</string>
+    <string name="alarm_screen_default_destination">መድረሻ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ቅንብሮች</string>
+    <string name="settings_distance_unit">የርቀት መለኪያ</string>
+    <string name="settings_distance_km">ኪሎሜትር</string>
+    <string name="settings_distance_miles">ማይል</string>
+    <string name="settings_theme">ገጽታ</string>
+    <string name="settings_theme_system">የስርዓት ነባሪ</string>
+    <string name="settings_theme_light">ብርሃን</string>
+    <string name="settings_theme_dark">ጨለማ</string>
+    <string name="settings_language">ቋንቋ</string>
+    <string name="settings_language_system">የስርዓት ነባሪ</string>
+    <string name="settings_language_more_coming">ተጨማሪ ቋንቋዎች በቅርቡ ይመጣሉ።</string>
+    <string name="settings_alarm_sound">የማንቂያ ድምፅ</string>
+    <string name="settings_alarm_sound_current_format">አሁን ያለው: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ ድምፁ አይገኝም — ለማስተካከል እንደገና ይምረጡ።</string>
+    <string name="settings_alarm_sound_change">ቀይር</string>
+    <string name="settings_alarm_sound_reselect">እንደገና ምረጥ</string>
+    <string name="settings_alarm_sound_reset">ዳግም አስጀምር</string>
+    <string name="settings_alarm_sound_test">ማንቂያውን ሞክር (3 ሰከንድ)</string>
+    <string name="settings_alarm_sound_default_name">ነባሪ ማንቂያ</string>
+    <string name="settings_alarm_sound_custom_name">ብጁ ድምፅ</string>
+    <string name="settings_sound_picker_title">የማንቂያ ድምፅ ይምረጡ</string>
+    <string name="settings_sound_picker_body">ለማንቂያ ድምፅዎ ምንጭ ይምረጡ።</string>
+    <string name="settings_sound_picker_system">የስርዓት የስልክ ጥሪ ድምፆች</string>
+    <string name="settings_sound_picker_file">ከመሣሪያ ፋይል</string>
+    <string name="settings_sound_picker_select_title">የማንቂያ ድምፅ ይምረጡ</string>
+    <string name="settings_audio_routing">የድምፅ ውጤት</string>
+    <string name="settings_ring_speaker_title">ከጆሮ ማዳመጫ ጋር በድምፅ ማጉያም ይደውል</string>
+    <string name="settings_ring_speaker_subtitle">ባለገመድ ወይም ብሉቱዝ ኦዲዮ ሲገናኝ የስልኩ ድምፅ ማጉያ ጮክ ብሎ እንዲቆይ ያድርጉ።</string>
+    <string name="settings_escalating_title">በጸጥታ ጀምሮ ወደ ሙሉ ድምፅ ያድጋል</string>
+    <string name="settings_escalating_subtitle_format">በተፈጥሮ እንዲነቁ በ%d ሰከንድ ውስጥ ቀስ በቀስ ይጨምራል</string>
+    <string name="settings_ramp_duration_format">የመጨመሪያ ጊዜ: %d ሰከንድ</string>
+    <string name="settings_ramp_15s">15 ሰከንድ</string>
+    <string name="settings_ramp_60s">60 ሰከንድ</string>
+    <string name="settings_alarm_duration">የማንቂያ ቆይታ</string>
+    <string name="settings_alarm_duration_subtitle">ማንቂያው በራስ-ሰር ከመቆሙ በፊት ለምን ያህል ጊዜ ይደውላል።</string>
+    <string name="settings_alarm_duration_format">የሚደውልበት ጊዜ: %d ደቂቃ</string>
+    <string name="settings_alarm_duration_min">1 ደቂቃ</string>
+    <string name="settings_alarm_duration_max">15 ደቂቃ</string>
+    <string name="settings_background_running">በጀርባ መሥራት</string>
+    <string name="settings_battery_exemption">ከባትሪ ገደብ ነፃ መሆን</string>
+    <string name="settings_battery_exempt_yes">ያልተገደበ — ማንቂያዎች በአስተማማኝ ሁኔታ ይደውላሉ</string>
+    <string name="settings_battery_exempt_no">የተገደበ — ማንቂያዎች ላይደውሉ ይችላሉ</string>
+    <string name="settings_battery_open">ክፈት</string>
+    <string name="settings_debug_logs">የማረሚያ ምዝግብ ማስታወሻዎች</string>
+    <string name="settings_debug_logs_subtitle">የማንቂያ ችግሮችን ለመመርመር ምዝግብ ማስታወሻዎችን ያጋሩ።</string>
+    <string name="settings_debug_logs_app">የመተግበሪያ ምዝግብ ማስታወሻ</string>
+    <string name="settings_debug_logs_gps">GPS ምዝግብ ማስታወሻ</string>
+
+    <!-- About screen -->
+    <string name="about_title">ስለ መተግበሪያው</string>
+    <string name="about_version_format">ስሪት %s</string>
+    <string name="about_privacy">የግላዊነት መመሪያ</string>
+    <string name="about_terms">የአጠቃቀም ደንቦች</string>
+    <string name="about_licenses">የክፍት ምንጭ ፈቃዶች</string>
+    <string name="about_made_with_love">ለተጓዦች በ ♥ የተሠራ።</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">ለ%s ማንቂያ ተዘጋጅቷል</string>
+    <string name="snackbar_alarm_updated_format">የ%s ማንቂያ ተዘምኗል</string>
+    <string name="snackbar_no_recent_fix">የቅርብ ጊዜ የአካባቢ መረጃ የለም — ክፍት ቦታ ለመሄድ ይሞክሩ።</string>
+    <string name="snackbar_couldnt_read_location">አካባቢዎን ማንበብ አልተቻለም።</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">ፍለጋው ጊዜው አልፎበታል — ግንኙነትዎን ያረጋግጡ።</string>
+    <string name="error_no_internet">የበይነመረብ ግንኙነት የለም።</string>
+    <string name="error_too_many_requests">በጣም ብዙ ጥያቄዎች — ትንሽ ቆይተው እንደገና ይሞክሩ።</string>
+    <string name="error_search_down">የፍለጋ አገልግሎቱ አይሠራም — ትንሽ ቆይተው እንደገና ይሞክሩ።</string>
+    <string name="error_search_unavailable_format">ፍለጋ አይገኝም (%d)።</string>
+    <string name="error_search_unavailable">ፍለጋ አይገኝም።</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">የጣቢያ ማንቂያ አገልግሎት</string>
+    <string name="notif_channel_service_desc">የክትትል ሁኔታን ያሳያል</string>
+    <string name="notif_channel_alerts">የጣቢያ ማንቂያ ማሳወቂያዎች</string>
+    <string name="notif_channel_alerts_desc">ከፍተኛ ቅድሚያ ያላቸው የማንቂያ ማሳወቂያዎች</string>
+    <string name="notif_foreground_title">የጣቢያ ማንቂያ</string>
+    <string name="notif_foreground_stop_all">ሁሉንም አቁም</string>
+    <string name="notif_alert_title_format">ጣቢያ ደርሰዋል: %s</string>
+    <string name="notif_alert_body_default">መድረሻዎ ላይ ደርሰዋል።</string>
+    <string name="notif_alert_body_reminder_format">ማስታወሻ: %s</string>
+    <string name="notif_alert_dismiss">አቁም</string>
+    <string name="notif_watchdog_title">GPS በመፈለግ ላይ…</string>
+    <string name="notif_watchdog_body_format">አሁንም በመከታተል ላይ — የመጨረሻው አካባቢ ከ%d ደቂቃ በፊት።</string>
+    <string name="notif_watchdog_default_body">አሁንም በመከታተል ላይ — አካባቢ ሲገኝ ይቀጥላል።</string>
+    <string name="notif_watchdog_location_off_title">አካባቢ ጠፍቷል</string>
+    <string name="notif_watchdog_location_off_body">አካባቢን ለማብራት ይንኩ — እስከዚያ ድረስ ማንቂያው ባለበት ቆሟል።</string>
+    <string name="notif_audio_failure_title">ማንቂያው ያለ ድምፅ ደወለ</string>
+    <string name="notif_audio_failure_body_format">%s ላይ የድምፅ ስርዓት ስህተት — ንዝረት ብቻ።</string>
+    <string name="notif_boot_restart_title">ዳግም መጀመር ያስፈልጋል</string>
+    <string name="notif_boot_restart_body">ማንቂያዎችዎን እንደገና ለማዘጋጀት StationAlarmን ይክፈቱ።</string>
+    <string name="notif_nearest_format">በጣም ቅርብ ጣቢያ: %1$s — %2$s ኪ.ሜ</string>
+    <string name="notif_monitoring_count_format">%d ጣቢያዎችን በመከታተል ላይ...</string>
+    <string name="notif_monitoring_default">ጣቢያዎችን በመከታተል ላይ...</string>
+    <string name="notif_alarm_ringing_count_format">ማንቂያ እየደወለ ነው — %d ጣቢያዎች ደርሰዋል</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">ማዘመን ያስፈልጋል</string>
+    <string name="force_update_body">ማንቂያዎች በአስተማማኝ ሁኔታ እንዲሠሩ አዲስ የStationAlarm ስሪት ያስፈልጋል። ለመቀጠል እባክዎ ያዘምኑ።</string>
+    <string name="force_update_button">አሁን አዘምን</string>
+    <string name="maintenance_default_body">አገልግሎቱ ለጊዜው አይገኝም። እየሠራንበት ነው።</string>
+</resources>

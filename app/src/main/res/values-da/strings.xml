@@ -1,0 +1,202 @@
+<resources>
+    <!-- Danish (da) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Annuller</string>
+    <string name="common_remove">Fjern</string>
+    <string name="common_back">Tilbage</string>
+    <string name="common_open_settings">Åbn indstillinger</string>
+    <string name="common_not_now">Ikke nu</string>
+
+    <string name="tab_alarms">Alarmer</string>
+    <string name="tab_map">Kort</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_settings">Indstillinger</string>
+    <string name="nav_about">Om</string>
+    <string name="nav_rate_us">Bedøm os</string>
+    <string name="nav_share_app">Del appen</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Adgang til placering påkrævet</string>
+    <string name="permission_location_body">StationAlarm kræver placeringsadgang med „Tillad hele tiden“ for at kunne vække dig og ringe, når du nærmer dig din destination, også når appen er lukket, eller din telefon er låst.</string>
+    <string name="permission_location_steps">• Tryk på „Indstillinger“ nedenfor\n• Tryk på „Tilladelser“\n• Vælg „Placering“\n• Vælg „Tillad hele tiden“</string>
+    <string name="permission_notifications_title">Aktivér notifikationer</string>
+    <string name="permission_notifications_body">StationAlarm skal have tilladelse til notifikationer for at kunne vise alarmer, mens din telefon er låst. Uden den kan alarmen ringe lydløst i baggrunden, og du kan misse dit stop.</string>
+
+    <string name="gps_disabled_title">GPS er slået fra</string>
+    <string name="gps_disabled_body">Giv StationAlarm lov til at slå placeringstjenester til for præcis sporing.</string>
+    <string name="gps_disabled_turn_on">Slå GPS til</string>
+
+    <string name="volume_low_title">Alarmlydstyrken er lav</string>
+    <string name="volume_low_body">Din alarmlydstyrke er under 50 %. Øg den nu, så alarmen vækker dig pålideligt.</string>
+    <string name="volume_low_increase">Øg til maks.</string>
+    <string name="volume_low_keep">Behold nuværende</string>
+
+    <string name="battery_sheet_title">Hold alarmerne pålidelige</string>
+    <string name="battery_sheet_body">Du har lige indstillet en alarm — lad os sikre, at den faktisk vækker dig. Uden undtagelse fra batterioptimering kan Android sætte StationAlarm i dvale, og din alarm kan ringe for sent eller slet ikke.</string>
+    <string name="battery_sheet_open">Åbn indstillinger</string>
+    <string name="battery_sheet_skip">Spring over nu</string>
+    <string name="battery_sheet_dont_ask_again">Spørg ikke igen</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Se StationAlarm — en placeringsbaseret alarm-app til tog og steder.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Del StationAlarm</string>
+
+    <string name="home_search_placeholder">Søg efter station for at tilføje alarm…</string>
+    <string name="home_clear">Ryd</string>
+    <string name="home_hint_type_more">Skriv mindst 2 tegn</string>
+    <string name="home_hint_no_stations">Ingen stationer fundet</string>
+    <string name="home_empty_title">Ingen alarmer endnu</string>
+    <string name="home_empty_body">Søg efter en station ovenfor, eller sæt en nål på kortet.</string>
+    <string name="home_empty_open_map">Åbn kortet</string>
+    <string name="home_remove_title">Fjern alarm?</string>
+    <string name="home_remove_body_format">Dette stopper overvågningen af %s.</string>
+
+    <string name="card_badge_alarm">Alarm</string>
+    <string name="card_badge_notify">Notifikation</string>
+    <string name="card_badge_ringing">Ringer</string>
+    <string name="card_badge_paused">På pause</string>
+    <string name="card_alerts_within_format">Alarm inden for %s</string>
+    <string name="card_last_triggered_format">Senest udløst: %s</string>
+    <string name="card_paused_body">På pause — slå kontakten til for at genoptage</string>
+    <string name="card_locating">Finder placering…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Rediger</string>
+    <string name="card_action_map">Kort</string>
+    <string name="card_action_remove">Fjern alarm</string>
+    <string name="card_action_rename">Omdøb alarm</string>
+    <string name="card_action_save_name">Gem navn</string>
+    <string name="card_action_cancel_rename">Annuller omdøbning</string>
+
+    <string name="time_today_format">I dag kl. %s</string>
+    <string name="time_yesterday_format">I går kl. %s</string>
+
+    <string name="alarm_config_name_label">Alarmnavn</string>
+    <string name="alarm_config_default_name">Alarm</string>
+    <string name="alarm_config_section_distance">Alarmafstand</string>
+    <string name="alarm_config_ring_when_within">Alarmen ringer inden for</string>
+    <string name="alarm_config_reminder_label">Påmindelse (valgfri)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Vis påmindelse, når alarmen udløses</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Vises på alarmskærmen og i notifikationen.</string>
+    <string name="alarm_config_section_alert_by">Advar via</string>
+    <string name="alarm_config_channel_notify">Notifikation</string>
+    <string name="alarm_config_channel_vibrate">Vibration</string>
+    <string name="alarm_config_channel_sound">Lyd</string>
+    <string name="alarm_config_set">Indstil alarm</string>
+    <string name="alarm_config_update">Opdater alarm</string>
+
+    <string name="map_search_placeholder">Søg efter sted, vartegn, adresse…</string>
+    <string name="map_search_clear">Ryd</string>
+    <string name="map_search_attribution">Søgning via LocationIQ.com</string>
+    <string name="map_my_location">Min placering</string>
+    <string name="map_pin_dropped_default">Placeret nål</string>
+    <string name="map_pin_loading_address">Indlæser adresse...</string>
+    <string name="map_perimeter">Alarmzone</string>
+    <string name="map_set_alarm">Indstil alarm</string>
+    <string name="map_view_focus_radius_format">Alarmradius: %s km</string>
+    <string name="map_hint_railway_station">Indien · Togstation</string>
+
+    <string name="alarm_screen_wake_up">Vågn op!</string>
+    <string name="alarm_screen_arrived_at">Ankommet til</string>
+    <string name="alarm_screen_dismiss">Afvis</string>
+    <string name="alarm_screen_press_button_hint">Tryk på en vilkårlig fysisk knap for at afvise</string>
+    <string name="alarm_screen_default_destination">Destination</string>
+
+    <string name="settings_title">Indstillinger</string>
+    <string name="settings_distance_unit">Afstandsenhed</string>
+    <string name="settings_distance_km">Kilometer</string>
+    <string name="settings_distance_miles">Engelske mil</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Systemstandard</string>
+    <string name="settings_theme_light">Lyst</string>
+    <string name="settings_theme_dark">Mørkt</string>
+    <string name="settings_language">Sprog</string>
+    <string name="settings_language_system">Systemstandard</string>
+    <string name="settings_language_more_coming">Flere sprog kommer snart.</string>
+    <string name="settings_alarm_sound">Alarmlyd</string>
+    <string name="settings_alarm_sound_current_format">Nuværende: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Lyden er utilgængelig — vælg igen for at rette det.</string>
+    <string name="settings_alarm_sound_change">Skift</string>
+    <string name="settings_alarm_sound_reselect">Vælg igen</string>
+    <string name="settings_alarm_sound_reset">Nulstil</string>
+    <string name="settings_alarm_sound_test">Test alarm (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Standardalarm</string>
+    <string name="settings_alarm_sound_custom_name">Brugerdefineret lyd</string>
+    <string name="settings_sound_picker_title">Vælg alarmlyd</string>
+    <string name="settings_sound_picker_body">Vælg en kilde til din alarmlyd.</string>
+    <string name="settings_sound_picker_system">Systemringetoner</string>
+    <string name="settings_sound_picker_file">Lokal fil</string>
+    <string name="settings_sound_picker_select_title">Vælg alarmlyd</string>
+    <string name="settings_audio_routing">Lydudgang</string>
+    <string name="settings_ring_speaker_title">Ring i højttaleren sammen med hovedtelefoner</string>
+    <string name="settings_ring_speaker_subtitle">Lad telefonens højttaler spille højt, selv når hovedtelefoner med ledning eller Bluetooth-lyd er tilsluttet.</string>
+    <string name="settings_escalating_title">Start stille, øg til fuld lydstyrke</string>
+    <string name="settings_escalating_subtitle_format">Øges gradvist over %d s, så du vågner naturligt</string>
+    <string name="settings_ramp_duration_format">Tid til opbygning: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Alarmvarighed</string>
+    <string name="settings_alarm_duration_subtitle">Hvor længe alarmen ringer, før den stopper automatisk.</string>
+    <string name="settings_alarm_duration_format">Ringer i: %d min.</string>
+    <string name="settings_alarm_duration_min">1 min.</string>
+    <string name="settings_alarm_duration_max">15 min.</string>
+    <string name="settings_background_running">Kørsel i baggrunden</string>
+    <string name="settings_battery_exemption">Undtagelse fra batterioptimering</string>
+    <string name="settings_battery_exempt_yes">Ubegrænset — alarmer udløses pålideligt</string>
+    <string name="settings_battery_exempt_no">Begrænset — alarmer kan udeblive</string>
+    <string name="settings_battery_open">Åbn</string>
+    <string name="settings_debug_logs">Fejlfindingslogge</string>
+    <string name="settings_debug_logs_subtitle">Del logge til diagnosticering af alarmproblemer.</string>
+    <string name="settings_debug_logs_app">App-logge</string>
+    <string name="settings_debug_logs_gps">GPS-logge</string>
+
+    <string name="about_title">Om</string>
+    <string name="about_version_format">Version %s</string>
+    <string name="about_privacy">Privatlivspolitik</string>
+    <string name="about_terms">Brugsvilkår</string>
+    <string name="about_licenses">Open source-licenser</string>
+    <string name="about_made_with_love">Lavet med ♥ til rejsende.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Alarm indstillet til %s</string>
+    <string name="snackbar_alarm_updated_format">Alarm opdateret for %s</string>
+    <string name="snackbar_no_recent_fix">Ingen nylig placering — prøv at flytte dig til et åbent område.</string>
+    <string name="snackbar_couldnt_read_location">Kunne ikke aflæse din placering.</string>
+
+    <string name="error_search_timed_out">Søgningen tog for lang tid — tjek din forbindelse.</string>
+    <string name="error_no_internet">Ingen internetforbindelse.</string>
+    <string name="error_too_many_requests">For mange forespørgsler — prøv igen om lidt.</string>
+    <string name="error_search_down">Søgetjenesten er nede — prøv igen om lidt.</string>
+    <string name="error_search_unavailable_format">Søgning utilgængelig (%d).</string>
+    <string name="error_search_unavailable">Søgning utilgængelig.</string>
+
+    <string name="notif_channel_service">Tjeneste for stationsalarm</string>
+    <string name="notif_channel_service_desc">Viser sporingsstatus</string>
+    <string name="notif_channel_alerts">Notifikationer for stationsalarm</string>
+    <string name="notif_channel_alerts_desc">Alarmnotifikationer med høj prioritet</string>
+    <string name="notif_foreground_title">Stationsalarm</string>
+    <string name="notif_foreground_stop_all">Stop alle</string>
+    <string name="notif_alert_title_format">Station nået: %s</string>
+    <string name="notif_alert_body_default">Du er ankommet til din destination.</string>
+    <string name="notif_alert_body_reminder_format">Påmindelse: %s</string>
+    <string name="notif_alert_dismiss">Afvis</string>
+    <string name="notif_watchdog_title">Søger efter GPS…</string>
+    <string name="notif_watchdog_body_format">Sporer stadig — seneste placering for %d min. siden.</string>
+    <string name="notif_watchdog_default_body">Sporer stadig — genoptages, når placeringen er fundet igen.</string>
+    <string name="notif_watchdog_location_off_title">Placering er slået fra</string>
+    <string name="notif_watchdog_location_off_body">Tryk for at slå placering til — alarmen er på pause, indtil da.</string>
+    <string name="notif_audio_failure_title">Alarmen lød uden lyd</string>
+    <string name="notif_audio_failure_body_format">Fejl i lydsystemet kl. %s — kun vibration.</string>
+    <string name="notif_boot_restart_title">Genstart nødvendig</string>
+    <string name="notif_boot_restart_body">Åbn StationAlarm for at aktivere dine alarmer igen.</string>
+    <string name="notif_nearest_format">Nærmeste station: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Overvåger stationer (%d)...</string>
+    <string name="notif_monitoring_default">Overvåger stationer...</string>
+    <string name="notif_alarm_ringing_count_format">Alarmen ringer — stationer nået: %d</string>
+
+    <string name="force_update_title">Opdatering påkrævet</string>
+    <string name="force_update_body">En nyere version af StationAlarm er påkrævet for at holde alarmerne pålidelige. Opdater for at fortsætte.</string>
+    <string name="force_update_button">Opdater nu</string>
+    <string name="maintenance_default_body">Tjenesten er midlertidigt utilgængelig. Vi arbejder på sagen.</string>
+</resources>

@@ -1,0 +1,202 @@
+<resources>
+    <!-- Hebrew (he) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">ביטול</string>
+    <string name="common_remove">הסרה</string>
+    <string name="common_back">חזרה</string>
+    <string name="common_open_settings">פתיחת ההגדרות</string>
+    <string name="common_not_now">לא עכשיו</string>
+
+    <string name="tab_alarms">מעוררים</string>
+    <string name="tab_map">מפה</string>
+    <string name="nav_menu">תפריט</string>
+    <string name="nav_settings">הגדרות</string>
+    <string name="nav_about">אודות</string>
+    <string name="nav_rate_us">דירוג האפליקציה</string>
+    <string name="nav_share_app">שיתוף האפליקציה</string>
+    <string name="nav_drawer_app_version_format">גרסה %s</string>
+
+    <string name="permission_location_title">נדרשת גישה למיקום</string>
+    <string name="permission_location_body">כדי להעיר אותך ולהשמיע את המעורר בהתקרבות ליעד, גם כשהאפליקציה סגורה או הטלפון נעול, StationAlarm זקוקה לגישה למיקום עם האפשרות “אפשר כל הזמן”.</string>
+    <string name="permission_location_steps">• הקש על “הגדרות” למטה\n• הקש על “הרשאות”\n• בחר “מיקום”\n• בחר “אפשר כל הזמן”</string>
+    <string name="permission_notifications_title">הפעלת התראות</string>
+    <string name="permission_notifications_body">כדי להציג מעוררים כשהטלפון נעול, StationAlarm זקוקה להרשאת התראות. בלעדיה המעורר עלול לצלצל בשקט ברקע, ואתה עלול לפספס את התחנה שלך.</string>
+
+    <string name="gps_disabled_title">ה-GPS מושבת</string>
+    <string name="gps_disabled_body">נא לאפשר ל-StationAlarm להפעיל את שירותי המיקום לצורך מעקב מדויק.</string>
+    <string name="gps_disabled_turn_on">הפעלת GPS</string>
+
+    <string name="volume_low_title">עוצמת המעורר נמוכה</string>
+    <string name="volume_low_body">עוצמת המעורר נמוכה מ-50%. הגבר אותה עכשיו כדי שהמעורר יעיר אותך בוודאות.</string>
+    <string name="volume_low_increase">הגברה למקסימום</string>
+    <string name="volume_low_keep">השארה ללא שינוי</string>
+
+    <string name="battery_sheet_title">שמירה על אמינות המעוררים</string>
+    <string name="battery_sheet_body">הרגע הגדרת מעורר — חשוב לוודא שהוא באמת יעיר אותך. ללא פטור מאופטימיזציית סוללה, מערכת Android עשויה להרדים את StationAlarm, והמעורר עלול לצלצל באיחור או לא לצלצל בכלל.</string>
+    <string name="battery_sheet_open">פתיחת ההגדרות</string>
+    <string name="battery_sheet_skip">דילוג בינתיים</string>
+    <string name="battery_sheet_dont_ask_again">אל תשאל שוב</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">הכירו את StationAlarm — אפליקציית מעורר מבוסס מיקום לרכבות ולמקומות.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">שיתוף StationAlarm</string>
+
+    <string name="home_search_placeholder">חיפוש תחנה להוספת מעורר…</string>
+    <string name="home_clear">ניקוי</string>
+    <string name="home_hint_type_more">הקלד לפחות 2 תווים</string>
+    <string name="home_hint_no_stations">לא נמצאו תחנות</string>
+    <string name="home_empty_title">אין מעוררים עדיין</string>
+    <string name="home_empty_body">חפש תחנה למעלה, או הצב סיכה במפה.</string>
+    <string name="home_empty_open_map">פתיחת המפה</string>
+    <string name="home_remove_title">להסיר את המעורר?</string>
+    <string name="home_remove_body_format">הניטור של %s ייפסק.</string>
+
+    <string name="card_badge_alarm">מעורר</string>
+    <string name="card_badge_notify">התראה</string>
+    <string name="card_badge_ringing">מצלצל</string>
+    <string name="card_badge_paused">מושהה</string>
+    <string name="card_alerts_within_format">התראה בטווח %s</string>
+    <string name="card_last_triggered_format">הופעל לאחרונה: %s</string>
+    <string name="card_paused_body">מושהה — הפעל את המתג כדי להמשיך</string>
+    <string name="card_locating">מאתר מיקום…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">עריכה</string>
+    <string name="card_action_map">מפה</string>
+    <string name="card_action_remove">הסרת המעורר</string>
+    <string name="card_action_rename">שינוי שם המעורר</string>
+    <string name="card_action_save_name">שמירת השם</string>
+    <string name="card_action_cancel_rename">ביטול שינוי השם</string>
+
+    <string name="time_today_format">היום %s</string>
+    <string name="time_yesterday_format">אתמול %s</string>
+
+    <string name="alarm_config_name_label">שם המעורר</string>
+    <string name="alarm_config_default_name">מעורר</string>
+    <string name="alarm_config_section_distance">מרחק התראה</string>
+    <string name="alarm_config_ring_when_within">צלצול במרחק של עד</string>
+    <string name="alarm_config_reminder_label">הערת תזכורת (לא חובה)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">הצגת תזכורת כשהמעורר מופעל</string>
+    <string name="alarm_config_reminder_toggle_subtitle">מוצגת במסך המעורר ובהתראה.</string>
+    <string name="alarm_config_section_alert_by">אופן ההתראה</string>
+    <string name="alarm_config_channel_notify">התראה</string>
+    <string name="alarm_config_channel_vibrate">רטט</string>
+    <string name="alarm_config_channel_sound">צליל</string>
+    <string name="alarm_config_set">הגדרת מעורר</string>
+    <string name="alarm_config_update">עדכון המעורר</string>
+
+    <string name="map_search_placeholder">חיפוש מקום, ציון דרך או כתובת…</string>
+    <string name="map_search_clear">ניקוי</string>
+    <string name="map_search_attribution">חיפוש באמצעות LocationIQ.com</string>
+    <string name="map_my_location">המיקום שלי</string>
+    <string name="map_pin_dropped_default">סיכה שהוצבה</string>
+    <string name="map_pin_loading_address">טוען כתובת…</string>
+    <string name="map_perimeter">היקף</string>
+    <string name="map_set_alarm">הגדרת מעורר</string>
+    <string name="map_view_focus_radius_format">רדיוס התראה: %s ק״מ</string>
+    <string name="map_hint_railway_station">הודו · תחנת רכבת</string>
+
+    <string name="alarm_screen_wake_up">להתעורר!</string>
+    <string name="alarm_screen_arrived_at">הגעת אל</string>
+    <string name="alarm_screen_dismiss">כיבוי</string>
+    <string name="alarm_screen_press_button_hint">לחץ על כל לחצן פיזי כדי לכבות</string>
+    <string name="alarm_screen_default_destination">יעד</string>
+
+    <string name="settings_title">הגדרות</string>
+    <string name="settings_distance_unit">יחידת מרחק</string>
+    <string name="settings_distance_km">קילומטרים</string>
+    <string name="settings_distance_miles">מיילים</string>
+    <string name="settings_theme">ערכת נושא</string>
+    <string name="settings_theme_system">ברירת המחדל של המערכת</string>
+    <string name="settings_theme_light">בהירה</string>
+    <string name="settings_theme_dark">כהה</string>
+    <string name="settings_language">שפה</string>
+    <string name="settings_language_system">ברירת המחדל של המערכת</string>
+    <string name="settings_language_more_coming">שפות נוספות יתווספו בקרוב.</string>
+    <string name="settings_alarm_sound">צליל המעורר</string>
+    <string name="settings_alarm_sound_current_format">נוכחי: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ הצליל אינו זמין — יש לבחור מחדש כדי לתקן.</string>
+    <string name="settings_alarm_sound_change">שינוי</string>
+    <string name="settings_alarm_sound_reselect">בחירה מחדש</string>
+    <string name="settings_alarm_sound_reset">איפוס</string>
+    <string name="settings_alarm_sound_test">בדיקת מעורר (3 שנ׳)</string>
+    <string name="settings_alarm_sound_default_name">מעורר ברירת מחדל</string>
+    <string name="settings_alarm_sound_custom_name">צליל מותאם אישית</string>
+    <string name="settings_sound_picker_title">בחירת צליל מעורר</string>
+    <string name="settings_sound_picker_body">בחר מקור לצליל המעורר.</string>
+    <string name="settings_sound_picker_system">צלצולי המערכת</string>
+    <string name="settings_sound_picker_file">קובץ מקומי</string>
+    <string name="settings_sound_picker_select_title">בחירת צליל מעורר</string>
+    <string name="settings_audio_routing">ניתוב שמע</string>
+    <string name="settings_ring_speaker_title">צלצול ברמקול גם עם אוזניות</string>
+    <string name="settings_ring_speaker_subtitle">הרמקול של הטלפון יישאר חזק גם כשמחוברות אוזניות חוטיות או Bluetooth.</string>
+    <string name="settings_escalating_title">התחלה בשקט ועלייה לעוצמה מלאה</string>
+    <string name="settings_escalating_subtitle_format">העוצמה עולה בהדרגה במשך %d שנ׳ כדי שההתעוררות תהיה טבעית</string>
+    <string name="settings_ramp_duration_format">משך העלייה: %d שנ׳</string>
+    <string name="settings_ramp_15s">15 שנ׳</string>
+    <string name="settings_ramp_60s">60 שנ׳</string>
+    <string name="settings_alarm_duration">משך המעורר</string>
+    <string name="settings_alarm_duration_subtitle">למשך כמה זמן המעורר מצלצל לפני שיופסק אוטומטית.</string>
+    <string name="settings_alarm_duration_format">משך הצלצול: %d דק׳</string>
+    <string name="settings_alarm_duration_min">1 דק׳</string>
+    <string name="settings_alarm_duration_max">15 דק׳</string>
+    <string name="settings_background_running">הפעלה ברקע</string>
+    <string name="settings_battery_exemption">פטור מאופטימיזציית סוללה</string>
+    <string name="settings_battery_exempt_yes">ללא הגבלה — המעוררים יפעלו בוודאות</string>
+    <string name="settings_battery_exempt_no">מוגבל — ייתכן שהמעוררים לא יפעלו</string>
+    <string name="settings_battery_open">פתיחה</string>
+    <string name="settings_debug_logs">יומני ניפוי באגים</string>
+    <string name="settings_debug_logs_subtitle">שיתוף יומנים לאבחון בעיות במעורר.</string>
+    <string name="settings_debug_logs_app">יומני האפליקציה</string>
+    <string name="settings_debug_logs_gps">יומני GPS</string>
+
+    <string name="about_title">אודות</string>
+    <string name="about_version_format">גרסה %s</string>
+    <string name="about_privacy">מדיניות פרטיות</string>
+    <string name="about_terms">תנאי שימוש</string>
+    <string name="about_licenses">רישיונות קוד פתוח</string>
+    <string name="about_made_with_love">נוצר ב-♥ עבור נוסעים.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">המעורר הוגדר עבור %s</string>
+    <string name="snackbar_alarm_updated_format">המעורר עודכן עבור %s</string>
+    <string name="snackbar_no_recent_fix">אין איתור מיקום עדכני — נסה לעבור לאזור פתוח.</string>
+    <string name="snackbar_couldnt_read_location">לא ניתן היה לקרוא את המיקום שלך.</string>
+
+    <string name="error_search_timed_out">זמן החיפוש הסתיים — בדוק את החיבור שלך.</string>
+    <string name="error_no_internet">אין חיבור לאינטרנט.</string>
+    <string name="error_too_many_requests">יותר מדי בקשות — נסה שוב בעוד רגע.</string>
+    <string name="error_search_down">שירות החיפוש אינו זמין — נסה שוב בקרוב.</string>
+    <string name="error_search_unavailable_format">החיפוש אינו זמין (%d).</string>
+    <string name="error_search_unavailable">החיפוש אינו זמין.</string>
+
+    <string name="notif_channel_service">שירות StationAlarm</string>
+    <string name="notif_channel_service_desc">מציג את מצב המעקב</string>
+    <string name="notif_channel_alerts">התראות StationAlarm</string>
+    <string name="notif_channel_alerts_desc">התראות מעורר בעדיפות גבוהה</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">עצירת הכול</string>
+    <string name="notif_alert_title_format">הגעה לתחנה: %s</string>
+    <string name="notif_alert_body_default">הגעת ליעד שלך.</string>
+    <string name="notif_alert_body_reminder_format">תזכורת: %s</string>
+    <string name="notif_alert_dismiss">כיבוי</string>
+    <string name="notif_watchdog_title">מתבצע חיפוש GPS…</string>
+    <string name="notif_watchdog_body_format">המעקב נמשך — האיתור האחרון לפני %d דק׳.</string>
+    <string name="notif_watchdog_default_body">המעקב נמשך — יתחדש כשהאיתור יחזור.</string>
+    <string name="notif_watchdog_location_off_title">המיקום כבוי</string>
+    <string name="notif_watchdog_location_off_body">הקש כדי להפעיל מיקום — המעורר מושהה עד אז.</string>
+    <string name="notif_audio_failure_title">המעורר הופעל בשקט</string>
+    <string name="notif_audio_failure_body_format">שגיאה במערכת השמע ב-%s — רטט בלבד.</string>
+    <string name="notif_boot_restart_title">נדרשת הפעלה מחדש</string>
+    <string name="notif_boot_restart_body">פתח את StationAlarm כדי להפעיל מחדש את המעוררים שלך.</string>
+    <string name="notif_nearest_format">התחנה הקרובה ביותר: %1$s — %2$s ק״מ</string>
+    <string name="notif_monitoring_count_format">ניטור תחנות: %d</string>
+    <string name="notif_monitoring_default">ניטור תחנות…</string>
+    <string name="notif_alarm_ringing_count_format">המעורר מצלצל — הגעה לתחנות: %d</string>
+
+    <string name="force_update_title">נדרש עדכון</string>
+    <string name="force_update_body">נדרשת גרסה חדשה יותר של StationAlarm כדי שהמעוררים ימשיכו לפעול בצורה אמינה. יש לעדכן כדי להמשיך.</string>
+    <string name="force_update_button">עדכון עכשיו</string>
+    <string name="maintenance_default_body">השירות אינו זמין זמנית. אנחנו מטפלים בכך.</string>
+</resources>

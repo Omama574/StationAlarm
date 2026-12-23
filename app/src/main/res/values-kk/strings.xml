@@ -1,0 +1,221 @@
+<resources>
+    <!-- Kazakh (kk) — machine translation, pending native-speaker review -->
+
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Бас тарту</string>
+    <string name="common_remove">Алып тастау</string>
+    <string name="common_back">Артқа</string>
+    <string name="common_open_settings">Параметрлерді ашу</string>
+    <string name="common_not_now">Қазір емес</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">Оятқыштар</string>
+    <string name="tab_map">Карта</string>
+    <string name="nav_menu">Мәзір</string>
+    <string name="nav_settings">Параметрлер</string>
+    <string name="nav_about">Қолданба туралы</string>
+    <string name="nav_rate_us">Бізді бағалаңыз</string>
+    <string name="nav_share_app">Қолданбамен бөлісу</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">Геодерекке қолжетімділік қажет</string>
+    <string name="permission_location_body">Қолданба жабық немесе телефон құлыпталған кезде де межелі жерге жақындағанда сізді оятып, оятқышты қосу үшін StationAlarm қолданбасына геодерекке «Үнемі рұқсат ету» рұқсаты қажет.</string>
+    <string name="permission_location_steps">• Төмендегі «Параметрлер» түймесін басыңыз\n• «Рұқсаттар» түймесін басыңыз\n• «Геодерек» опциясын таңдаңыз\n• «Үнемі рұқсат ету» опциясын таңдаңыз</string>
+    <string name="permission_notifications_title">Хабарландыруларды қосыңыз</string>
+    <string name="permission_notifications_body">Телефон құлыпталған кезде оятқыштарды көрсету үшін StationAlarm қолданбасына хабарландыру рұқсаты қажет. Онсыз оятқыш фонда үнсіз қосылуы мүмкін, ал сіз түсетін аялдамадан өтіп кетуіңіз ықтимал.</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS өшірулі</string>
+    <string name="gps_disabled_body">Дәл бақылау үшін StationAlarm қолданбасына геодерек қызметтерін қосуға рұқсат беріңіз.</string>
+    <string name="gps_disabled_turn_on">GPS қосу</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">Оятқыш дыбысы төмен</string>
+    <string name="volume_low_body">Оятқыш дыбысы 50%-дан төмен. Оятқыш сізді сенімді оятуы үшін дыбысты қазір арттырыңыз.</string>
+    <string name="volume_low_increase">Ең жоғарыға дейін арттыру</string>
+    <string name="volume_low_keep">Қазіргісін қалдыру</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">Оятқыштар сенімді жұмыс істесін</string>
+    <string name="battery_sheet_body">Оятқышты жаңа ғана қойдыңыз — оның сізді шынымен оятатынына көз жеткізейік. Батарея үшін «Шектеусіз» режимі таңдалмаса, Android StationAlarm қолданбасын ұйықтатып қоюы мүмкін, сонда оятқыш кешігіп немесе мүлде қосылмай қалуы ықтимал.</string>
+    <string name="battery_sheet_open">Параметрлерді ашу</string>
+    <string name="battery_sheet_skip">Әзірге өткізіп жіберу</string>
+    <string name="battery_sheet_dont_ask_again">Қайта сұрамау</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm қолданбасын қолданып көріңіз — пойызға немесе орынға арналған геодерекке негізделген оятқыш.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm қолданбасымен бөлісу</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">Оятқыш қосу үшін бекетті іздеңіз…</string>
+    <string name="home_clear">Тазалау</string>
+    <string name="home_hint_type_more">Кемінде 2 таңба енгізіңіз</string>
+    <string name="home_hint_no_stations">Бекеттер табылмады</string>
+    <string name="home_empty_title">Оятқыштар әлі жоқ</string>
+    <string name="home_empty_body">Жоғарыдан бекетті іздеңіз немесе картаға белгі қойыңыз.</string>
+    <string name="home_empty_open_map">Картаны ашу</string>
+    <string name="home_remove_title">Оятқыш алынып тасталсын ба?</string>
+    <string name="home_remove_body_format">Бақылау тоқтатылады: %s.</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">Оятқыш</string>
+    <string name="card_badge_notify">Хабарлау</string>
+    <string name="card_badge_ringing">Қоңырау соғуда</string>
+    <string name="card_badge_paused">Кідіртілген</string>
+    <string name="card_alerts_within_format">%s ішінде ескертеді</string>
+    <string name="card_last_triggered_format">Соңғы іске қосылу: %s</string>
+    <string name="card_paused_body">Кідіртілген — жалғастыру үшін қосқышты қосыңыз</string>
+    <string name="card_locating">Орын анықталуда…</string>
+    <string name="card_reminder_format">«%s»</string>
+    <string name="card_action_edit">Өзгерту</string>
+    <string name="card_action_map">Карта</string>
+    <string name="card_action_remove">Оятқышты алып тастау</string>
+    <string name="card_action_rename">Оятқыштың атын өзгерту</string>
+    <string name="card_action_save_name">Атын сақтау</string>
+    <string name="card_action_cancel_rename">Атын өзгертуден бас тарту</string>
+
+    <string name="time_today_format">Бүгін %s</string>
+    <string name="time_yesterday_format">Кеше %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">Оятқыш атауы</string>
+    <string name="alarm_config_default_name">Оятқыш</string>
+    <string name="alarm_config_section_distance">Ескерту қашықтығы</string>
+    <string name="alarm_config_ring_when_within">Мына қашықтыққа жеткенде қоңырау соғылсын</string>
+    <string name="alarm_config_reminder_label">Ескертпе (міндетті емес)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Оятқыш қосылғанда ескертпені көрсету</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Оятқыш экранында және хабарландыруда көрсетіледі.</string>
+    <string name="alarm_config_section_alert_by">Ескерту тәсілі</string>
+    <string name="alarm_config_channel_notify">Хабарландыру</string>
+    <string name="alarm_config_channel_vibrate">Діріл</string>
+    <string name="alarm_config_channel_sound">Дыбыс</string>
+    <string name="alarm_config_set">Оятқыш қою</string>
+    <string name="alarm_config_update">Оятқышты жаңарту</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">Орынды, көрікті жерді, мекенжайды іздеңіз…</string>
+    <string name="map_search_clear">Тазалау</string>
+    <string name="map_search_attribution">Іздеу: LocationIQ.com</string>
+    <string name="map_my_location">Менің орным</string>
+    <string name="map_pin_dropped_default">Қойылған белгі</string>
+    <string name="map_pin_loading_address">Мекенжай жүктелуде...</string>
+    <string name="map_perimeter">Периметр</string>
+    <string name="map_set_alarm">Оятқыш қою</string>
+    <string name="map_view_focus_radius_format">Ескерту радиусы: %s км</string>
+    <string name="map_hint_railway_station">Үндістан · Теміржол бекеті</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">Ояныңыз!</string>
+    <string name="alarm_screen_arrived_at">Жеттіңіз</string>
+    <string name="alarm_screen_dismiss">Өшіру</string>
+    <string name="alarm_screen_press_button_hint">Өшіру үшін кез келген физикалық түймені басыңыз</string>
+    <string name="alarm_screen_default_destination">Межелі жер</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Параметрлер</string>
+    <string name="settings_distance_unit">Қашықтық бірлігі</string>
+    <string name="settings_distance_km">Километр</string>
+    <string name="settings_distance_miles">Миль</string>
+    <string name="settings_theme">Тақырып</string>
+    <string name="settings_theme_system">Жүйелік әдепкі</string>
+    <string name="settings_theme_light">Ашық</string>
+    <string name="settings_theme_dark">Қараңғы</string>
+    <string name="settings_language">Тіл</string>
+    <string name="settings_language_system">Жүйелік әдепкі</string>
+    <string name="settings_language_more_coming">Жақында басқа тілдер қосылады.</string>
+    <string name="settings_alarm_sound">Оятқыш дыбысы</string>
+    <string name="settings_alarm_sound_current_format">Қазіргісі: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Дыбыс қолжетімсіз — түзету үшін қайта таңдаңыз.</string>
+    <string name="settings_alarm_sound_change">Өзгерту</string>
+    <string name="settings_alarm_sound_reselect">Қайта таңдау</string>
+    <string name="settings_alarm_sound_reset">Бастапқы күйге қайтару</string>
+    <string name="settings_alarm_sound_test">Оятқышты сынау (3 с)</string>
+    <string name="settings_alarm_sound_default_name">Әдепкі оятқыш</string>
+    <string name="settings_alarm_sound_custom_name">Жеке дыбыс</string>
+    <string name="settings_sound_picker_title">Оятқыш дыбысын таңдау</string>
+    <string name="settings_sound_picker_body">Оятқыш дыбысының көзін таңдаңыз.</string>
+    <string name="settings_sound_picker_system">Жүйелік қоңырау әуендері</string>
+    <string name="settings_sound_picker_file">Құрылғыдағы файл</string>
+    <string name="settings_sound_picker_select_title">Оятқыш дыбысын таңдау</string>
+    <string name="settings_audio_routing">Дыбыс шығысы</string>
+    <string name="settings_ring_speaker_title">Құлаққап қосулы кезде де динамикте дыбыстау</string>
+    <string name="settings_ring_speaker_subtitle">Сымды немесе Bluetooth аудио қосылған кезде телефон динамигі қатты дыбыстай береді.</string>
+    <string name="settings_escalating_title">Баяу бастап, толық дыбысқа дейін күшейту</string>
+    <string name="settings_escalating_subtitle_format">Табиғи оянуыңыз үшін дыбыс %d с ішінде біртіндеп күшейеді</string>
+    <string name="settings_ramp_duration_format">Күшею ұзақтығы: %d с</string>
+    <string name="settings_ramp_15s">15 с</string>
+    <string name="settings_ramp_60s">60 с</string>
+    <string name="settings_alarm_duration">Оятқыш ұзақтығы</string>
+    <string name="settings_alarm_duration_subtitle">Оятқыш өздігінен тоқтағанға дейін қанша уақыт қоңырау соғады.</string>
+    <string name="settings_alarm_duration_format">Қоңырау соғу ұзақтығы: %d мин</string>
+    <string name="settings_alarm_duration_min">1 мин</string>
+    <string name="settings_alarm_duration_max">15 мин</string>
+    <string name="settings_background_running">Фондық жұмыс</string>
+    <string name="settings_battery_exemption">Батарея үшін шектеусіз режим</string>
+    <string name="settings_battery_exempt_yes">Шектеусіз — оятқыштар сенімді қосылады</string>
+    <string name="settings_battery_exempt_no">Шектелген — оятқыштар қосылмай қалуы мүмкін</string>
+    <string name="settings_battery_open">Ашу</string>
+    <string name="settings_debug_logs">Жөндеу журналдары</string>
+    <string name="settings_debug_logs_subtitle">Оятқыш мәселелерін анықтау үшін журналдармен бөлісіңіз.</string>
+    <string name="settings_debug_logs_app">Қолданба журналдары</string>
+    <string name="settings_debug_logs_gps">GPS журналдары</string>
+
+    <!-- About screen -->
+    <string name="about_title">Қолданба туралы</string>
+    <string name="about_version_format">Нұсқа %s</string>
+    <string name="about_privacy">Құпиялылық саясаты</string>
+    <string name="about_terms">Пайдалану шарттары</string>
+    <string name="about_licenses">Ашық бастапқы код лицензиялары</string>
+    <string name="about_made_with_love">Саяхатшыларға арнап ♥-пен жасалған.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">Оятқыш қойылды: %s</string>
+    <string name="snackbar_alarm_updated_format">Оятқыш жаңартылды: %s</string>
+    <string name="snackbar_no_recent_fix">Соңғы геодерек жоқ — ашық жерге шығып көріңіз.</string>
+    <string name="snackbar_couldnt_read_location">Орналасқан жеріңізді анықтау мүмкін болмады.</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">Іздеу уақыты бітті — байланысты тексеріңіз.</string>
+    <string name="error_no_internet">Интернет байланысы жоқ.</string>
+    <string name="error_too_many_requests">Тым көп сұрау — сәлден соң қайталап көріңіз.</string>
+    <string name="error_search_down">Іздеу қызметі жұмыс істемейді — жақын арада қайталап көріңіз.</string>
+    <string name="error_search_unavailable_format">Іздеу қолжетімсіз (%d).</string>
+    <string name="error_search_unavailable">Іздеу қолжетімсіз.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Бекет оятқышының қызметі</string>
+    <string name="notif_channel_service_desc">Бақылау күйін көрсетеді</string>
+    <string name="notif_channel_alerts">Бекет оятқышының ескертулері</string>
+    <string name="notif_channel_alerts_desc">Жоғары басымдықты оятқыш ескертулері</string>
+    <string name="notif_foreground_title">Бекет оятқышы</string>
+    <string name="notif_foreground_stop_all">Барлығын тоқтату</string>
+    <string name="notif_alert_title_format">Бекетке жеттіңіз: %s</string>
+    <string name="notif_alert_body_default">Сіз межелі жерге жеттіңіз.</string>
+    <string name="notif_alert_body_reminder_format">Ескертпе: %s</string>
+    <string name="notif_alert_dismiss">Өшіру</string>
+    <string name="notif_watchdog_title">GPS іздестірілуде…</string>
+    <string name="notif_watchdog_body_format">Бақылау жалғасуда — соңғы геодерек %d мин бұрын.</string>
+    <string name="notif_watchdog_default_body">Бақылау жалғасуда — геодерек қайта пайда болғанда жалғасады.</string>
+    <string name="notif_watchdog_location_off_title">Геодерек өшірулі</string>
+    <string name="notif_watchdog_location_off_body">Геодеректі қосу үшін түртіңіз — оған дейін оятқыш кідіртілген.</string>
+    <string name="notif_audio_failure_title">Оятқыш дыбыссыз қосылды</string>
+    <string name="notif_audio_failure_body_format">Аудио жүйесінің қатесі (%s) — тек діріл.</string>
+    <string name="notif_boot_restart_title">Қайта іске қосу қажет</string>
+    <string name="notif_boot_restart_body">Оятқыштарды қайта белсендіру үшін StationAlarm қолданбасын ашыңыз.</string>
+    <string name="notif_nearest_format">Ең жақын бекет: %1$s — %2$s км</string>
+    <string name="notif_monitoring_count_format">Бақылануда: %d бекет...</string>
+    <string name="notif_monitoring_default">Бекеттер бақылануда...</string>
+    <string name="notif_alarm_ringing_count_format">Оятқыш қоңырау соғуда — жеткен бекеттер: %d</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">Жаңарту қажет</string>
+    <string name="force_update_body">Оятқыштар сенімді жұмыс істеуі үшін StationAlarm қолданбасының жаңа нұсқасы қажет. Жалғастыру үшін жаңартыңыз.</string>
+    <string name="force_update_button">Қазір жаңарту</string>
+    <string name="maintenance_default_body">Қызмет уақытша қолжетімсіз. Біз оны жөндеп жатырмыз.</string>
+</resources>

@@ -1,0 +1,202 @@
+<resources>
+    <!-- Zulu (zu) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Khansela</string>
+    <string name="common_remove">Susa</string>
+    <string name="common_back">Emuva</string>
+    <string name="common_open_settings">Vula Izilungiselelo</string>
+    <string name="common_not_now">Hhayi Manje</string>
+
+    <string name="tab_alarms">Ama-alamu</string>
+    <string name="tab_map">Imephu</string>
+    <string name="nav_menu">Imenyu</string>
+    <string name="nav_settings">Izilungiselelo</string>
+    <string name="nav_about">Mayelana</string>
+    <string name="nav_rate_us">Sinikeze Izinga</string>
+    <string name="nav_share_app">Yabelana Nge-app</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Kudingeka Ukufinyelela Indawo</string>
+    <string name="permission_location_body">I-StationAlarm idinga ukufinyelela indawo kwe-“Vumela ngaso sonke isikhathi” ukuze ikuvuse futhi ikhale i-alamu uma usondela endaweni oya kuyo, noma i-app ivaliwe noma ifoni yakho ikhiyiwe.</string>
+    <string name="permission_location_steps">• Thinta “Izilungiselelo” ngezansi\n• Thinta “Izimvume”\n• Khetha “Indawo”\n• Khetha “Vumela ngaso sonke isikhathi”</string>
+    <string name="permission_notifications_title">Vula Izaziso</string>
+    <string name="permission_notifications_body">I-StationAlarm idinga imvume yezaziso ukuze ikhombise ama-alamu ngenkathi ifoni yakho ikhiyiwe. Ngaphandle kwayo, i-alamu ingakhala ngokuthula ngemuva futhi ungaphuthelwa yisiteshi sakho.</string>
+
+    <string name="gps_disabled_title">I-GPS Ivaliwe</string>
+    <string name="gps_disabled_body">Sicela uvumele i-StationAlarm ivule amasevisi endawo ukuze kube nokulandelela okunembile.</string>
+    <string name="gps_disabled_turn_on">Vula i-GPS</string>
+
+    <string name="volume_low_title">Ivolumu ye-alamu iphansi</string>
+    <string name="volume_low_body">Ivolumu ye-alamu yakho iphansi kuka-50%. Yenyusa manje ukuze i-alamu ikuvuse ngokuthembekile.</string>
+    <string name="volume_low_increase">Yenyusa kube phezulu</string>
+    <string name="volume_low_keep">Gcina okwamanje</string>
+
+    <string name="battery_sheet_title">Gcina ama-alamu ethembekile</string>
+    <string name="battery_sheet_body">Usanda kusetha i-alamu — masiqinisekise ukuthi ikuvusa ngempela. Ngaphandle kokususa imikhawulo yebhethri, i-Android ingayilalisa i-StationAlarm, futhi i-alamu yakho ingase ikhale sekwephuzile noma ingakhali nhlobo.</string>
+    <string name="battery_sheet_open">Vula izilungiselelo</string>
+    <string name="battery_sheet_skip">Yeqa okwamanje</string>
+    <string name="battery_sheet_dont_ask_again">Ungabuzi futhi</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Hlola i-StationAlarm — i-app ye-alamu yesitimela/yendawo esebenzisa indawo yakho.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Yabelana nge-StationAlarm</string>
+
+    <string name="home_search_placeholder">Sesha isiteshi ukuze ungeze i-alamu…</string>
+    <string name="home_clear">Sula</string>
+    <string name="home_hint_type_more">Thayipha okungenani izinhlamvu ezi-2</string>
+    <string name="home_hint_no_stations">Azikho iziteshi ezitholakele</string>
+    <string name="home_empty_title">Awekho ama-alamu okwamanje</string>
+    <string name="home_empty_body">Sesha isiteshi ngenhla, noma ubeke iphini kumephu.</string>
+    <string name="home_empty_open_map">Vula imephu</string>
+    <string name="home_remove_title">Susa i-alamu?</string>
+    <string name="home_remove_body_format">Lokhu kuzoyeka ukulandelela %s.</string>
+
+    <string name="card_badge_alarm">I-alamu</string>
+    <string name="card_badge_notify">Isaziso</string>
+    <string name="card_badge_ringing">Iyakhala</string>
+    <string name="card_badge_paused">Imisiwe</string>
+    <string name="card_alerts_within_format">Ixwayisa ngaphakathi kuka-%s</string>
+    <string name="card_last_triggered_format">Ikhale okokugcina: %s</string>
+    <string name="card_paused_body">Imisiwe — thinta iswishi ukuze iqhubeke</string>
+    <string name="card_locating">Ifuna indawo…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">Hlela</string>
+    <string name="card_action_map">Imephu</string>
+    <string name="card_action_remove">Susa i-alamu</string>
+    <string name="card_action_rename">Shintsha igama le-alamu</string>
+    <string name="card_action_save_name">Gcina igama</string>
+    <string name="card_action_cancel_rename">Khansela ukushintsha igama</string>
+
+    <string name="time_today_format">Namuhla %s</string>
+    <string name="time_yesterday_format">Izolo %s</string>
+
+    <string name="alarm_config_name_label">Igama le-alamu</string>
+    <string name="alarm_config_default_name">I-alamu</string>
+    <string name="alarm_config_section_distance">Ibanga lesixwayiso</string>
+    <string name="alarm_config_ring_when_within">Khala uma ungaphakathi</string>
+    <string name="alarm_config_reminder_label">Inothi lesikhumbuzo (akuphoqelekile)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Khombisa isikhumbuzo uma i-alamu ikhala</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Sikhonjiswa esikrinini se-alamu nasesazisweni.</string>
+    <string name="alarm_config_section_alert_by">Indlela yokuxwayisa</string>
+    <string name="alarm_config_channel_notify">Isaziso</string>
+    <string name="alarm_config_channel_vibrate">Dlidliza</string>
+    <string name="alarm_config_channel_sound">Umsindo</string>
+    <string name="alarm_config_set">Setha i-alamu</string>
+    <string name="alarm_config_update">Buyekeza i-alamu</string>
+
+    <string name="map_search_placeholder">Sesha indawo, uphawu lwendawo, ikheli…</string>
+    <string name="map_search_clear">Sula</string>
+    <string name="map_search_attribution">Usesho nge-LocationIQ.com</string>
+    <string name="map_my_location">Indawo yami</string>
+    <string name="map_pin_dropped_default">Iphini Elibekiwe</string>
+    <string name="map_pin_loading_address">Ilayisha ikheli...</string>
+    <string name="map_perimeter">Umjikelezo</string>
+    <string name="map_set_alarm">Setha I-alamu</string>
+    <string name="map_view_focus_radius_format">Ibanga lesixwayiso: %s km</string>
+    <string name="map_hint_railway_station">I-India · Isiteshi Sesitimela</string>
+
+    <string name="alarm_screen_wake_up">Vuka!</string>
+    <string name="alarm_screen_arrived_at">Ufikile</string>
+    <string name="alarm_screen_dismiss">Misa</string>
+    <string name="alarm_screen_press_button_hint">Cindezela noma iyiphi inkinobho yefoni ukuze umise</string>
+    <string name="alarm_screen_default_destination">Indawo oya kuyo</string>
+
+    <string name="settings_title">Izilungiselelo</string>
+    <string name="settings_distance_unit">Iyunithi Yebanga</string>
+    <string name="settings_distance_km">Amakhilomitha</string>
+    <string name="settings_distance_miles">Amamayela</string>
+    <string name="settings_theme">Itimu</string>
+    <string name="settings_theme_system">Okuzenzakalelayo kwesistimu</string>
+    <string name="settings_theme_light">Okukhanyayo</string>
+    <string name="settings_theme_dark">Okumnyama</string>
+    <string name="settings_language">Ulimi</string>
+    <string name="settings_language_system">Okuzenzakalelayo kwesistimu</string>
+    <string name="settings_language_more_coming">Izilimi eziningi ziyeza maduze.</string>
+    <string name="settings_alarm_sound">Umsindo We-alamu</string>
+    <string name="settings_alarm_sound_current_format">Wamanje: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Umsindo awutholakali — khetha futhi ukuze ulungise.</string>
+    <string name="settings_alarm_sound_change">Shintsha</string>
+    <string name="settings_alarm_sound_reselect">Khetha futhi</string>
+    <string name="settings_alarm_sound_reset">Setha kabusha</string>
+    <string name="settings_alarm_sound_test">Hlola i-alamu (3 s)</string>
+    <string name="settings_alarm_sound_default_name">I-alamu ejwayelekile</string>
+    <string name="settings_alarm_sound_custom_name">Umsindo wangokwezifiso</string>
+    <string name="settings_sound_picker_title">Khetha Umsindo We-alamu</string>
+    <string name="settings_sound_picker_body">Khetha umthombo womsindo we-alamu yakho.</string>
+    <string name="settings_sound_picker_system">Amathoni okukhala esistimu</string>
+    <string name="settings_sound_picker_file">Ifayela elisefoni</string>
+    <string name="settings_sound_picker_select_title">Khetha umsindo we-alamu</string>
+    <string name="settings_audio_routing">Indlela Yomsindo</string>
+    <string name="settings_ring_speaker_title">Khalisa isipikha namahedifoni</string>
+    <string name="settings_ring_speaker_subtitle">Gcina isipikha sefoni sinomsindo ophezulu uma amahedifoni anentambo noma e-Bluetooth axhunyiwe.</string>
+    <string name="settings_escalating_title">Qala kuthule, ukhuphuke ufike emsindweni ogcwele</string>
+    <string name="settings_escalating_subtitle_format">Ikhuphuka kancane isikhathi esingu-%d s ukuze uvuke ngokwemvelo</string>
+    <string name="settings_ramp_duration_format">Isikhathi sokukhuphuka: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Isikhathi Se-alamu</string>
+    <string name="settings_alarm_duration_subtitle">Isikhathi i-alamu ekhala ngaso ngaphambi kokuma ngokwayo.</string>
+    <string name="settings_alarm_duration_format">Ikhala: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Ukusebenza Ngemuva</string>
+    <string name="settings_battery_exemption">Ukususwa kwemikhawulo yebhethri</string>
+    <string name="settings_battery_exempt_yes">Akukhawulelwe — ama-alamu azokhala ngokuthembekile</string>
+    <string name="settings_battery_exempt_no">Kukhawulelwe — ama-alamu angase aphuthelwe</string>
+    <string name="settings_battery_open">Vula</string>
+    <string name="settings_debug_logs">Amalogi Okulungisa</string>
+    <string name="settings_debug_logs_subtitle">Yabelana ngamalogi ukuze kuxazululwe izinkinga ze-alamu.</string>
+    <string name="settings_debug_logs_app">Amalogi E-app</string>
+    <string name="settings_debug_logs_gps">Amalogi E-GPS</string>
+
+    <string name="about_title">Mayelana</string>
+    <string name="about_version_format">Inguqulo %s</string>
+    <string name="about_privacy">Inqubomgomo Yobumfihlo</string>
+    <string name="about_terms">Imigomo Yokusetshenziswa</string>
+    <string name="about_licenses">Amalayisense Omthombo Ovulekile</string>
+    <string name="about_made_with_love">Yenziwe ngothando ♥ ngenxa yabahambi.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">I-alamu isethiwe: %s</string>
+    <string name="snackbar_alarm_updated_format">I-alamu ibuyekeziwe: %s</string>
+    <string name="snackbar_no_recent_fix">Ayikho indawo emisha etholakele — zama ukuya endaweni evulekile.</string>
+    <string name="snackbar_couldnt_read_location">Ayikwazanga ukufunda indawo yakho.</string>
+
+    <string name="error_search_timed_out">Usesho luthathe isikhathi eside — hlola uxhumo lwakho.</string>
+    <string name="error_no_internet">Alukho uxhumo lwe-inthanethi.</string>
+    <string name="error_too_many_requests">Izicelo eziningi kakhulu — zama futhi ngemuva kwesikhashana.</string>
+    <string name="error_search_down">Isevisi yosesho ayisebenzi — zama futhi maduze.</string>
+    <string name="error_search_unavailable_format">Usesho alutholakali (%d).</string>
+    <string name="error_search_unavailable">Usesho alutholakali.</string>
+
+    <string name="notif_channel_service">Isevisi ye-Station Alarm</string>
+    <string name="notif_channel_service_desc">Ikhombisa isimo sokulandelela</string>
+    <string name="notif_channel_alerts">Izixwayiso ze-Station Alarm</string>
+    <string name="notif_channel_alerts_desc">Izixwayiso ze-alamu ezibalulekile kakhulu</string>
+    <string name="notif_foreground_title">Station Alarm</string>
+    <string name="notif_foreground_stop_all">Misa konke</string>
+    <string name="notif_alert_title_format">Isiteshi Sifikiwe: %s</string>
+    <string name="notif_alert_body_default">Ufike lapho uya khona.</string>
+    <string name="notif_alert_body_reminder_format">Isikhumbuzo: %s</string>
+    <string name="notif_alert_dismiss">Misa</string>
+    <string name="notif_watchdog_title">Ifuna i-GPS…</string>
+    <string name="notif_watchdog_body_format">Isalandelela — indawo yokugcina itholakale %d min edlule.</string>
+    <string name="notif_watchdog_default_body">Isalandelela — izoqhubeka uma indawo ibuya.</string>
+    <string name="notif_watchdog_location_off_title">Indawo ivaliwe</string>
+    <string name="notif_watchdog_location_off_body">Thinta ukuze uvule indawo — i-alamu imisiwe kuze kube yilapho.</string>
+    <string name="notif_audio_failure_title">I-alamu ikhale ngokuthula</string>
+    <string name="notif_audio_failure_body_format">Iphutha lesistimu yomsindo ngo-%s — ukudlidliza kuphela.</string>
+    <string name="notif_boot_restart_title">Kudingeka ukuqala kabusha</string>
+    <string name="notif_boot_restart_body">Vula i-StationAlarm ukuze usethe kabusha ama-alamu akho.</string>
+    <string name="notif_nearest_format">Isiteshi esiseduze: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Iziteshi ezilandelelwayo: %d...</string>
+    <string name="notif_monitoring_default">Ilandelela iziteshi...</string>
+    <string name="notif_alarm_ringing_count_format">I-alamu iyakhala — iziteshi ezifikiwe: %d</string>
+
+    <string name="force_update_title">Kudingeka ukubuyekeza</string>
+    <string name="force_update_body">Inguqulo entsha ye-StationAlarm iyadingeka ukuze ama-alamu aqhubeke esebenza ngokuthembekile. Sicela ubuyekeze ukuze uqhubeke.</string>
+    <string name="force_update_button">Buyekeza manje</string>
+    <string name="maintenance_default_body">Isevisi ayitholakali okwesikhashana. Siyayilungisa.</string>
+</resources>

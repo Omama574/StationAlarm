@@ -1,0 +1,202 @@
+<resources>
+    <!-- Albanian (sq) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Anulo</string>
+    <string name="common_remove">Hiq</string>
+    <string name="common_back">Prapa</string>
+    <string name="common_open_settings">Hap cilësimet</string>
+    <string name="common_not_now">Jo tani</string>
+
+    <string name="tab_alarms">Alarmet</string>
+    <string name="tab_map">Harta</string>
+    <string name="nav_menu">Menyja</string>
+    <string name="nav_settings">Cilësimet</string>
+    <string name="nav_about">Rreth aplikacionit</string>
+    <string name="nav_rate_us">Na vlerësoni</string>
+    <string name="nav_share_app">Ndaj aplikacionin</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Kërkohet qasje në vendndodhje</string>
+    <string name="permission_location_body">StationAlarm kërkon qasje në vendndodhje „Lejo gjatë gjithë kohës“ për t’ju zgjuar dhe për të bërë që alarmi të bjerë kur i afroheni destinacionit, edhe kur aplikacioni është i mbyllur ose telefoni është i kyçur.</string>
+    <string name="permission_location_steps">• Trokitni te „Cilësimet“ më poshtë\n• Trokitni te „Lejet“\n• Zgjidhni „Vendndodhja“\n• Zgjidhni „Lejo gjatë gjithë kohës“</string>
+    <string name="permission_notifications_title">Aktivizoni njoftimet</string>
+    <string name="permission_notifications_body">StationAlarm ka nevojë për leje njoftimesh për të shfaqur alarmet kur telefoni është i kyçur. Pa të, alarmi mund të bjerë në heshtje në sfond dhe mund ta humbisni stacionin tuaj.</string>
+
+    <string name="gps_disabled_title">GPS është i çaktivizuar</string>
+    <string name="gps_disabled_body">Ju lutemi lejoni StationAlarm të aktivizojë shërbimet e vendndodhjes për ndjekje të saktë.</string>
+    <string name="gps_disabled_turn_on">Aktivizo GPS</string>
+
+    <string name="volume_low_title">Volumi i alarmit është i ulët</string>
+    <string name="volume_low_body">Volumi i alarmit tuaj është nën 50%. Rriteni tani që alarmi t’ju zgjojë me siguri.</string>
+    <string name="volume_low_increase">Rrite në maksimum</string>
+    <string name="volume_low_keep">Mbaje aktualin</string>
+
+    <string name="battery_sheet_title">Mbajini alarmet të besueshme</string>
+    <string name="battery_sheet_body">Sapo vendosët një alarm — le të sigurohemi që do t’ju zgjojë vërtet. Pa përjashtim nga optimizimi i baterisë, Android mund ta vërë StationAlarm në gjumë dhe alarmi mund të bjerë me vonesë ose aspak.</string>
+    <string name="battery_sheet_open">Hap cilësimet</string>
+    <string name="battery_sheet_skip">Anashkalo tani</string>
+    <string name="battery_sheet_dont_ask_again">Mos pyet përsëri</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Shihni StationAlarm — një aplikacion alarmi sipas vendndodhjes për trena dhe vende.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Ndaj StationAlarm</string>
+
+    <string name="home_search_placeholder">Kërkoni një stacion për të shtuar alarm…</string>
+    <string name="home_clear">Pastro</string>
+    <string name="home_hint_type_more">Shkruani të paktën 2 karaktere</string>
+    <string name="home_hint_no_stations">Nuk u gjet asnjë stacion</string>
+    <string name="home_empty_title">Ende pa alarme</string>
+    <string name="home_empty_body">Kërkoni një stacion më sipër ose vendosni një shënues në hartë.</string>
+    <string name="home_empty_open_map">Hap hartën</string>
+    <string name="home_remove_title">Të hiqet alarmi?</string>
+    <string name="home_remove_body_format">Kjo do ta ndalojë ndjekjen për %s.</string>
+
+    <string name="card_badge_alarm">Alarm</string>
+    <string name="card_badge_notify">Njoftim</string>
+    <string name="card_badge_ringing">Po bie</string>
+    <string name="card_badge_paused">Pezulluar</string>
+    <string name="card_alerts_within_format">Njofton brenda %s</string>
+    <string name="card_last_triggered_format">Aktivizimi i fundit: %s</string>
+    <string name="card_paused_body">Pezulluar — ndizni çelësin për të vazhduar</string>
+    <string name="card_locating">Po gjendet vendndodhja…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Ndrysho</string>
+    <string name="card_action_map">Harta</string>
+    <string name="card_action_remove">Hiq alarmin</string>
+    <string name="card_action_rename">Riemërto alarmin</string>
+    <string name="card_action_save_name">Ruaj emrin</string>
+    <string name="card_action_cancel_rename">Anulo riemërtimin</string>
+
+    <string name="time_today_format">Sot %s</string>
+    <string name="time_yesterday_format">Dje %s</string>
+
+    <string name="alarm_config_name_label">Emri i alarmit</string>
+    <string name="alarm_config_default_name">Alarm</string>
+    <string name="alarm_config_section_distance">Distanca e njoftimit</string>
+    <string name="alarm_config_ring_when_within">Bie kur jam brenda</string>
+    <string name="alarm_config_reminder_label">Shënim kujtese (opsionale)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Shfaq kujtesën kur aktivizohet alarmi</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Shfaqet në ekranin e alarmit dhe në njoftim.</string>
+    <string name="alarm_config_section_alert_by">Njofto me</string>
+    <string name="alarm_config_channel_notify">Njoftim</string>
+    <string name="alarm_config_channel_vibrate">Dridhje</string>
+    <string name="alarm_config_channel_sound">Tingull</string>
+    <string name="alarm_config_set">Vendos alarmin</string>
+    <string name="alarm_config_update">Përditëso alarmin</string>
+
+    <string name="map_search_placeholder">Kërkoni një vend, pikë referimi, adresë…</string>
+    <string name="map_search_clear">Pastro</string>
+    <string name="map_search_attribution">Kërkim nga LocationIQ.com</string>
+    <string name="map_my_location">Vendndodhja ime</string>
+    <string name="map_pin_dropped_default">Shënues i vendosur</string>
+    <string name="map_pin_loading_address">Po ngarkohet adresa…</string>
+    <string name="map_perimeter">Perimetri</string>
+    <string name="map_set_alarm">Vendos alarmin</string>
+    <string name="map_view_focus_radius_format">Rrezja e njoftimit: %s km</string>
+    <string name="map_hint_railway_station">Indi · Stacion hekurudhor</string>
+
+    <string name="alarm_screen_wake_up">Zgjohuni!</string>
+    <string name="alarm_screen_arrived_at">Arritët në</string>
+    <string name="alarm_screen_dismiss">Ndalo</string>
+    <string name="alarm_screen_press_button_hint">Shtypni çdo buton fizik për ta ndaluar</string>
+    <string name="alarm_screen_default_destination">Destinacioni</string>
+
+    <string name="settings_title">Cilësimet</string>
+    <string name="settings_distance_unit">Njësia e distancës</string>
+    <string name="settings_distance_km">Kilometra</string>
+    <string name="settings_distance_miles">Milje</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">E parazgjedhur e sistemit</string>
+    <string name="settings_theme_light">E çelët</string>
+    <string name="settings_theme_dark">E errët</string>
+    <string name="settings_language">Gjuha</string>
+    <string name="settings_language_system">E parazgjedhur e sistemit</string>
+    <string name="settings_language_more_coming">Së shpejti do të ketë më shumë gjuhë.</string>
+    <string name="settings_alarm_sound">Tingulli i alarmit</string>
+    <string name="settings_alarm_sound_current_format">Aktual: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Tingulli nuk është i disponueshëm — zgjidhni përsëri për ta rregulluar.</string>
+    <string name="settings_alarm_sound_change">Ndrysho</string>
+    <string name="settings_alarm_sound_reselect">Zgjidh përsëri</string>
+    <string name="settings_alarm_sound_reset">Rivendos</string>
+    <string name="settings_alarm_sound_test">Testo alarmin (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Alarmi i parazgjedhur</string>
+    <string name="settings_alarm_sound_custom_name">Tingull i personalizuar</string>
+    <string name="settings_sound_picker_title">Zgjidhni tingullin e alarmit</string>
+    <string name="settings_sound_picker_body">Zgjidhni një burim për tingullin e alarmit.</string>
+    <string name="settings_sound_picker_system">Zilet e sistemit</string>
+    <string name="settings_sound_picker_file">Skedar lokal</string>
+    <string name="settings_sound_picker_select_title">Zgjidhni tingullin e alarmit</string>
+    <string name="settings_audio_routing">Drejtimi i audios</string>
+    <string name="settings_ring_speaker_title">Alarmi në altoparlant edhe me kufje</string>
+    <string name="settings_ring_speaker_subtitle">E mban altoparlantin e telefonit të fortë kur janë të lidhura kufje me tel ose Bluetooth.</string>
+    <string name="settings_escalating_title">Nis ngadalë, rritu deri në volum të plotë</string>
+    <string name="settings_escalating_subtitle_format">Rritet gradualisht brenda %d s që të zgjoheni natyrshëm</string>
+    <string name="settings_ramp_duration_format">Kohëzgjatja e rritjes: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Kohëzgjatja e alarmit</string>
+    <string name="settings_alarm_duration_subtitle">Sa gjatë bie alarmi para se të ndalojë automatikisht.</string>
+    <string name="settings_alarm_duration_format">Bie për: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Ekzekutimi në sfond</string>
+    <string name="settings_battery_exemption">Përjashtim për baterinë</string>
+    <string name="settings_battery_exempt_yes">Pa kufizime — alarmet do të bien me siguri</string>
+    <string name="settings_battery_exempt_no">Me kufizime — alarmet mund të humbasin</string>
+    <string name="settings_battery_open">Hap</string>
+    <string name="settings_debug_logs">Regjistra korrigjimi</string>
+    <string name="settings_debug_logs_subtitle">Ndani regjistrat për diagnostikimin e problemeve me alarmin.</string>
+    <string name="settings_debug_logs_app">Regjistrat e aplikacionit</string>
+    <string name="settings_debug_logs_gps">Regjistrat e GPS-it</string>
+
+    <string name="about_title">Rreth aplikacionit</string>
+    <string name="about_version_format">Versioni %s</string>
+    <string name="about_privacy">Politika e privatësisë</string>
+    <string name="about_terms">Kushtet e përdorimit</string>
+    <string name="about_licenses">Licencat me burim të hapur</string>
+    <string name="about_made_with_love">Bërë me ♥ për udhëtarët.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Alarmi u vendos për %s</string>
+    <string name="snackbar_alarm_updated_format">Alarmi u përditësua për %s</string>
+    <string name="snackbar_no_recent_fix">Nuk ka vendndodhje të fundit — provoni të lëvizni në një zonë të hapur.</string>
+    <string name="snackbar_couldnt_read_location">Vendndodhja juaj nuk mund të lexohej.</string>
+
+    <string name="error_search_timed_out">Kërkimi skadoi — kontrolloni lidhjen.</string>
+    <string name="error_no_internet">Nuk ka lidhje interneti.</string>
+    <string name="error_too_many_requests">Shumë kërkesa — provoni përsëri pas pak.</string>
+    <string name="error_search_down">Shërbimi i kërkimit nuk funksionon — provoni përsëri së shpejti.</string>
+    <string name="error_search_unavailable_format">Kërkimi nuk është i disponueshëm (%d).</string>
+    <string name="error_search_unavailable">Kërkimi nuk është i disponueshëm.</string>
+
+    <string name="notif_channel_service">Shërbimi StationAlarm</string>
+    <string name="notif_channel_service_desc">Shfaq statusin e ndjekjes</string>
+    <string name="notif_channel_alerts">Njoftimet e StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Njoftime alarmi me përparësi të lartë</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Ndalo të gjitha</string>
+    <string name="notif_alert_title_format">Stacioni u arrit: %s</string>
+    <string name="notif_alert_body_default">Keni arritur në destinacionin tuaj.</string>
+    <string name="notif_alert_body_reminder_format">Kujtesë: %s</string>
+    <string name="notif_alert_dismiss">Ndalo</string>
+    <string name="notif_watchdog_title">Po kërkohet GPS…</string>
+    <string name="notif_watchdog_body_format">Ndjekja vazhdon — vendndodhja e fundit para %d min.</string>
+    <string name="notif_watchdog_default_body">Ndjekja vazhdon — do të rifillojë kur të gjendet përsëri vendndodhja.</string>
+    <string name="notif_watchdog_location_off_title">Vendndodhja është e çaktivizuar</string>
+    <string name="notif_watchdog_location_off_body">Trokitni për të aktivizuar vendndodhjen — alarmi është i pezulluar deri atëherë.</string>
+    <string name="notif_audio_failure_title">Alarmi ra pa zë</string>
+    <string name="notif_audio_failure_body_format">Gabim i sistemit audio në %s — vetëm dridhje.</string>
+    <string name="notif_boot_restart_title">Nevojitet rinisje</string>
+    <string name="notif_boot_restart_body">Hapni StationAlarm për të riaktivizuar alarmet tuaja.</string>
+    <string name="notif_nearest_format">Stacioni më i afërt: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Stacione në ndjekje: %d…</string>
+    <string name="notif_monitoring_default">Po ndiqen stacionet…</string>
+    <string name="notif_alarm_ringing_count_format">Alarmi po bie — stacione të arritura: %d</string>
+
+    <string name="force_update_title">Kërkohet përditësim</string>
+    <string name="force_update_body">Nevojitet një version më i ri i StationAlarm që alarmet të funksionojnë me siguri. Përditësoni për të vazhduar.</string>
+    <string name="force_update_button">Përditëso tani</string>
+    <string name="maintenance_default_body">Shërbimi nuk është i disponueshëm përkohësisht. Po punojmë për ta rregulluar.</string>
+</resources>

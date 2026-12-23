@@ -1,0 +1,221 @@
+<resources>
+    <!-- Odia (or) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">ବାତିଲ୍ କରନ୍ତୁ</string>
+    <string name="common_remove">ହଟାନ୍ତୁ</string>
+    <string name="common_back">ପଛକୁ</string>
+    <string name="common_open_settings">ସେଟିଂସ୍ ଖୋଲନ୍ତୁ</string>
+    <string name="common_not_now">ଏବେ ନୁହେଁ</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">ଆଲାର୍ମ</string>
+    <string name="tab_map">ମାନଚିତ୍ର</string>
+    <string name="nav_menu">ମେନୁ</string>
+    <string name="nav_settings">ସେଟିଂସ୍</string>
+    <string name="nav_about">ବିଷୟରେ</string>
+    <string name="nav_rate_us">ଆମକୁ ରେଟ୍ କରନ୍ତୁ</string>
+    <string name="nav_share_app">ଆପ୍ ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">ଲୋକେସନ୍ ଆକ୍ସେସ୍ ଆବଶ୍ୟକ</string>
+    <string name="permission_location_body">ଆପ୍ ବନ୍ଦ ଥିଲେ କିମ୍ବା ଫୋନ୍ ଲକ୍ ଥିଲେ ମଧ୍ୟ, ଆପଣ ଗନ୍ତବ୍ୟ ସ୍ଥାନ ନିକଟରେ ପହଞ୍ଚିଲେ ଆପଣଙ୍କୁ ଉଠାଇ ଆଲାର୍ମ ବଜାଇବାକୁ StationAlarm ଆପ୍ ପାଇଁ ‘ସବୁବେଳେ ଅନୁମତି ଦିଅନ୍ତୁ’ ଲୋକେସନ୍ ଆକ୍ସେସ୍ ଦରକାର।</string>
+    <string name="permission_location_steps">• ତଳେ ଥିବା ‘ସେଟିଂସ୍’ ଟାପ୍ କରନ୍ତୁ\n• ‘ଅନୁମତିଗୁଡ଼ିକ’ ଟାପ୍ କରନ୍ତୁ\n• ‘ଲୋକେସନ୍’ ବାଛନ୍ତୁ\n• ‘ସବୁବେଳେ ଅନୁମତି ଦିଅନ୍ତୁ’ ବାଛନ୍ତୁ</string>
+    <string name="permission_notifications_title">ବିଜ୍ଞପ୍ତି ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="permission_notifications_body">ଫୋନ୍ ଲକ୍ ଥିବା ବେଳେ ଆଲାର୍ମ ଦେଖାଇବାକୁ ହେଲେ StationAlarm ଆପ୍ ପାଇଁ ବିଜ୍ଞପ୍ତି ଅନୁମତି ଦରକାର। ଏହା ନଥିଲେ ଆଲାର୍ମ ବ୍ୟାକଗ୍ରାଉଣ୍ଡରେ ଚୁପଚାପ୍ ବାଜିପାରେ ଏବଂ ଆପଣଙ୍କ ଓହ୍ଲାଇବାର ଷ୍ଟେସନ୍ ଛାଡ଼ିଯାଇପାରେ।</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS ବନ୍ଦ ଅଛି</string>
+    <string name="gps_disabled_body">ସଠିକ୍ ଟ୍ରାକିଂ ପାଇଁ ଲୋକେସନ୍ ସେବା ଚାଲୁ କରିବାକୁ StationAlarm ଆପ୍ ପାଇଁ ଅନୁମତି ଦିଅନ୍ତୁ।</string>
+    <string name="gps_disabled_turn_on">GPS ଚାଲୁ କରନ୍ତୁ</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">ଆଲାର୍ମ ଭଲ୍ୟୁମ୍ କମ୍ ଅଛି</string>
+    <string name="volume_low_body">ଆପଣଙ୍କ ଆଲାର୍ମ ଭଲ୍ୟୁମ୍ 50%ରୁ କମ୍ ଅଛି। ଆଲାର୍ମ ନିଶ୍ଚୟ ଆପଣଙ୍କୁ ଉଠାଇବା ପାଇଁ ଏବେ ଏହାକୁ ବଢ଼ାନ୍ତୁ।</string>
+    <string name="volume_low_increase">ସର୍ବାଧିକ କରନ୍ତୁ</string>
+    <string name="volume_low_keep">ଯେମିତି ଅଛି ସେମିତି ରଖନ୍ତୁ</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">ଆଲାର୍ମ ଠିକ୍ ସମୟରେ ବାଜୁ</string>
+    <string name="battery_sheet_body">ଆପଣ ଏବେ ଗୋଟିଏ ଆଲାର୍ମ ସେଟ୍ କଲେ — ଏହା ପ୍ରକୃତରେ ଆପଣଙ୍କୁ ଉଠାଇବ ବୋଲି ନିଶ୍ଚିତ କରିନେବା। ବ୍ୟାଟେରୀ ଛାଡ଼ ନଥିଲେ Android, StationAlarm ଆପ୍‌କୁ ସ୍ଲିପ୍ ମୋଡ୍‌ରେ ରଖିପାରେ ଏବଂ ଆପଣଙ୍କ ଆଲାର୍ମ ଡେରିରେ ବାଜିପାରେ କିମ୍ବା ଆଦୌ ବାଜିପାରେ ନାହିଁ।</string>
+    <string name="battery_sheet_open">ସେଟିଂସ୍ ଖୋଲନ୍ତୁ</string>
+    <string name="battery_sheet_skip">ଏବେ ଛାଡ଼ିଦିଅନ୍ତୁ</string>
+    <string name="battery_sheet_dont_ask_again">ପୁଣି ପଚାରନ୍ତୁ ନାହିଁ</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm ଦେଖନ୍ତୁ — ଲୋକେସନ୍ ଭିତ୍ତିକ ଟ୍ରେନ୍/ସ୍ଥାନ ଆଲାର୍ମ ଆପ୍।\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm ସେୟାର୍ କରନ୍ତୁ</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">ଆଲାର୍ମ ପାଇଁ ଷ୍ଟେସନ୍ ଖୋଜନ୍ତୁ…</string>
+    <string name="home_clear">ସଫା କରନ୍ତୁ</string>
+    <string name="home_hint_type_more">ଅନ୍ତତଃ 2ଟି ଅକ୍ଷର ଟାଇପ୍ କରନ୍ତୁ</string>
+    <string name="home_hint_no_stations">କୌଣସି ଷ୍ଟେସନ୍ ମିଳିଲା ନାହିଁ</string>
+    <string name="home_empty_title">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଆଲାର୍ମ ନାହିଁ</string>
+    <string name="home_empty_body">ଉପରେ ଗୋଟିଏ ଷ୍ଟେସନ୍ ଖୋଜନ୍ତୁ, କିମ୍ବା ମାନଚିତ୍ରରେ ପିନ୍ ରଖନ୍ତୁ।</string>
+    <string name="home_empty_open_map">ମାନଚିତ୍ର ଖୋଲନ୍ତୁ</string>
+    <string name="home_remove_title">ଆଲାର୍ମ ହଟାଇବେ କି?</string>
+    <string name="home_remove_body_format">ଏହା ଦ୍ୱାରା %s ଉପରେ ନଜର ରଖିବା ବନ୍ଦ ହୋଇଯିବ।</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">ଆଲାର୍ମ</string>
+    <string name="card_badge_notify">ବିଜ୍ଞପ୍ତି</string>
+    <string name="card_badge_ringing">ବାଜୁଛି</string>
+    <string name="card_badge_paused">ବିରତ</string>
+    <string name="card_alerts_within_format">%s ଭିତରେ ସତର୍କ କରିବ</string>
+    <string name="card_last_triggered_format">ଶେଷଥର ବାଜିଥିଲା: %s</string>
+    <string name="card_paused_body">ବିରତ — ପୁଣି ଆରମ୍ଭ କରିବାକୁ ସ୍ୱିଚ୍ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="card_locating">ଲୋକେସନ୍ ଖୋଜାଯାଉଛି…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">ସମ୍ପାଦନ କରନ୍ତୁ</string>
+    <string name="card_action_map">ମାନଚିତ୍ର</string>
+    <string name="card_action_remove">ଆଲାର୍ମ ହଟାନ୍ତୁ</string>
+    <string name="card_action_rename">ଆଲାର୍ମର ନାମ ବଦଳାନ୍ତୁ</string>
+    <string name="card_action_save_name">ନାମ ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="card_action_cancel_rename">ନାମ ବଦଳାଇବା ବାତିଲ୍ କରନ୍ତୁ</string>
+
+    <!-- Today / Yesterday labels -->
+    <string name="time_today_format">ଆଜି %s</string>
+    <string name="time_yesterday_format">ଗତକାଲି %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">ଆଲାର୍ମର ନାମ</string>
+    <string name="alarm_config_default_name">ଆଲାର୍ମ</string>
+    <string name="alarm_config_section_distance">ସତର୍କ ଦୂରତା</string>
+    <string name="alarm_config_ring_when_within">ଏହି ଦୂରତା ଭିତରେ ବଜାନ୍ତୁ</string>
+    <string name="alarm_config_reminder_label">ସ୍ମରଣିକା ନୋଟ୍ (ଇଚ୍ଛାଧୀନ)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">ଆଲାର୍ମ ବାଜିଲେ ସ୍ମରଣିକା ଦେଖାନ୍ତୁ</string>
+    <string name="alarm_config_reminder_toggle_subtitle">ଆଲାର୍ମ ସ୍କ୍ରିନ୍ ଓ ବିଜ୍ଞପ୍ତିରେ ଦେଖାଯିବ।</string>
+    <string name="alarm_config_section_alert_by">ଏହି ଉପାୟରେ ସତର୍କ କରନ୍ତୁ</string>
+    <string name="alarm_config_channel_notify">ବିଜ୍ଞପ୍ତି</string>
+    <string name="alarm_config_channel_vibrate">ଭାଇବ୍ରେଟ୍</string>
+    <string name="alarm_config_channel_sound">ଧ୍ୱନି</string>
+    <string name="alarm_config_set">ଆଲାର୍ମ ସେଟ୍ କରନ୍ତୁ</string>
+    <string name="alarm_config_update">ଆଲାର୍ମ ଅପଡେଟ୍ କରନ୍ତୁ</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">ସ୍ଥାନ, ଲ୍ୟାଣ୍ଡମାର୍କ, ଠିକଣା ଖୋଜନ୍ତୁ…</string>
+    <string name="map_search_clear">ସଫା କରନ୍ତୁ</string>
+    <string name="map_search_attribution">LocationIQ.com ଦ୍ୱାରା ସନ୍ଧାନ</string>
+    <string name="map_my_location">ମୋ ଲୋକେସନ୍</string>
+    <string name="map_pin_dropped_default">ରଖାଯାଇଥିବା ପିନ୍</string>
+    <string name="map_pin_loading_address">ଠିକଣା ଲୋଡ୍ ହେଉଛି…</string>
+    <string name="map_perimeter">ପରିସୀମା</string>
+    <string name="map_set_alarm">ଆଲାର୍ମ ସେଟ୍ କରନ୍ତୁ</string>
+    <string name="map_view_focus_radius_format">ସତର୍କ ବ୍ୟାସାର୍ଦ୍ଧ: %s କିମି</string>
+    <string name="map_hint_railway_station">ଭାରତ · ରେଲୱେ ଷ୍ଟେସନ୍</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">ଉଠନ୍ତୁ!</string>
+    <string name="alarm_screen_arrived_at">ଆପଣ ପହଞ୍ଚିଲେ</string>
+    <string name="alarm_screen_dismiss">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="alarm_screen_press_button_hint">ବନ୍ଦ କରିବାକୁ ଫୋନରେ ଥିବା ଯେକୌଣସି ବଟନ୍ ଦବାନ୍ତୁ</string>
+    <string name="alarm_screen_default_destination">ଗନ୍ତବ୍ୟ ସ୍ଥାନ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ସେଟିଂସ୍</string>
+    <string name="settings_distance_unit">ଦୂରତାର ଏକକ</string>
+    <string name="settings_distance_km">କିଲୋମିଟର</string>
+    <string name="settings_distance_miles">ମାଇଲ୍</string>
+    <string name="settings_theme">ଥିମ୍</string>
+    <string name="settings_theme_system">ସିଷ୍ଟମ୍ ଡିଫଲ୍ଟ</string>
+    <string name="settings_theme_light">ଲାଇଟ୍</string>
+    <string name="settings_theme_dark">ଡାର୍କ୍</string>
+    <string name="settings_language">ଭାଷା</string>
+    <string name="settings_language_system">ସିଷ୍ଟମ୍ ଡିଫଲ୍ଟ</string>
+    <string name="settings_language_more_coming">ଆହୁରି ଭାଷା ଶୀଘ୍ର ଆସୁଛି।</string>
+    <string name="settings_alarm_sound">ଆଲାର୍ମ ଧ୍ୱନି</string>
+    <string name="settings_alarm_sound_current_format">ବର୍ତ୍ତମାନର: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ ଧ୍ୱନି ଉପଲବ୍ଧ ନାହିଁ — ଠିକ୍ କରିବାକୁ ପୁଣି ବାଛନ୍ତୁ।</string>
+    <string name="settings_alarm_sound_change">ବଦଳାନ୍ତୁ</string>
+    <string name="settings_alarm_sound_reselect">ପୁଣି ବାଛନ୍ତୁ</string>
+    <string name="settings_alarm_sound_reset">ରିସେଟ୍ କରନ୍ତୁ</string>
+    <string name="settings_alarm_sound_test">ଆଲାର୍ମ ଟେଷ୍ଟ୍ କରନ୍ତୁ (3 ସେକେଣ୍ଡ)</string>
+    <string name="settings_alarm_sound_default_name">ଡିଫଲ୍ଟ ଆଲାର୍ମ</string>
+    <string name="settings_alarm_sound_custom_name">କଷ୍ଟମ୍ ଧ୍ୱନି</string>
+    <string name="settings_sound_picker_title">ଆଲାର୍ମ ଧ୍ୱନି ବାଛନ୍ତୁ</string>
+    <string name="settings_sound_picker_body">ଆପଣଙ୍କ ଆଲାର୍ମ ଧ୍ୱନି ପାଇଁ ଉତ୍ସ ବାଛନ୍ତୁ।</string>
+    <string name="settings_sound_picker_system">ସିଷ୍ଟମ୍ ରିଙ୍ଗଟୋନ୍</string>
+    <string name="settings_sound_picker_file">ଫୋନରେ ଥିବା ଫାଇଲ୍</string>
+    <string name="settings_sound_picker_select_title">ଆଲାର୍ମ ଧ୍ୱନି ବାଛନ୍ତୁ</string>
+    <string name="settings_audio_routing">ଅଡିଓ ଆଉଟପୁଟ୍</string>
+    <string name="settings_ring_speaker_title">ହେଡଫୋନ୍ ଥିଲେ ବି ସ୍ପିକରରେ ବଜାନ୍ତୁ</string>
+    <string name="settings_ring_speaker_subtitle">ତାରଯୁକ୍ତ କିମ୍ବା ବ୍ଲୁଟୁଥ୍ ଅଡିଓ ଯୋଡ଼ା ଥିଲେ ବି ଫୋନ୍ ସ୍ପିକର୍ ଜୋରରେ ବାଜୁ ରହୁ।</string>
+    <string name="settings_escalating_title">ଧୀରେ ଆରମ୍ଭ କରି ପୂର୍ଣ୍ଣ ଭଲ୍ୟୁମ୍ ପର୍ଯ୍ୟନ୍ତ ବଢ଼ାନ୍ତୁ</string>
+    <string name="settings_escalating_subtitle_format">%d ସେକେଣ୍ଡରେ ଧୀରେ ଧୀରେ ବଢ଼େ, ଯାହା ଫଳରେ ଆପଣ ସ୍ୱାଭାବିକ ଭାବେ ଉଠିବେ</string>
+    <string name="settings_ramp_duration_format">ବଢ଼ିବା ସମୟ: %d ସେକେଣ୍ଡ</string>
+    <string name="settings_ramp_15s">15 ସେକେଣ୍ଡ</string>
+    <string name="settings_ramp_60s">60 ସେକେଣ୍ଡ</string>
+    <string name="settings_alarm_duration">ଆଲାର୍ମ ଅବଧି</string>
+    <string name="settings_alarm_duration_subtitle">ନିଜେ ନିଜେ ବନ୍ଦ ହେବା ପୂର୍ବରୁ ଆଲାର୍ମ କେତେ ସମୟ ବାଜିବ।</string>
+    <string name="settings_alarm_duration_format">ବାଜିବାର ଅବଧି: %d ମିନିଟ୍</string>
+    <string name="settings_alarm_duration_min">1 ମିନିଟ୍</string>
+    <string name="settings_alarm_duration_max">15 ମିନିଟ୍</string>
+    <string name="settings_background_running">ବ୍ୟାକଗ୍ରାଉଣ୍ଡରେ ଚାଲିବା</string>
+    <string name="settings_battery_exemption">ବ୍ୟାଟେରୀ ଛାଡ଼</string>
+    <string name="settings_battery_exempt_yes">ପ୍ରତିବନ୍ଧ ନାହିଁ — ଆଲାର୍ମ ଠିକ୍ ସମୟରେ ବାଜିବ</string>
+    <string name="settings_battery_exempt_no">ପ୍ରତିବନ୍ଧିତ — ଆଲାର୍ମ ବାଜି ନପାରେ</string>
+    <string name="settings_battery_open">ଖୋଲନ୍ତୁ</string>
+    <string name="settings_debug_logs">ଡିବଗ୍ ଲଗ୍</string>
+    <string name="settings_debug_logs_subtitle">ଆଲାର୍ମ ସମସ୍ୟା ଚିହ୍ନଟ ପାଇଁ ଲଗ୍ ସେୟାର୍ କରନ୍ତୁ।</string>
+    <string name="settings_debug_logs_app">ଆପ୍ ଲଗ୍</string>
+    <string name="settings_debug_logs_gps">GPS ଲଗ୍</string>
+
+    <!-- About screen -->
+    <string name="about_title">ବିଷୟରେ</string>
+    <string name="about_version_format">ସଂସ୍କରଣ %s</string>
+    <string name="about_privacy">ଗୋପନୀୟତା ନୀତି</string>
+    <string name="about_terms">ବ୍ୟବହାର ସର୍ତ୍ତାବଳୀ</string>
+    <string name="about_licenses">ଓପନ୍ ସୋର୍ସ ଲାଇସେନ୍ସ</string>
+    <string name="about_made_with_love">ଯାତ୍ରୀଙ୍କ ପାଇଁ ଭଲପାଇବା ସହ ♥ ନିର୍ମିତ।</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">%s ପାଇଁ ଆଲାର୍ମ ସେଟ୍ ହୋଇଛି</string>
+    <string name="snackbar_alarm_updated_format">%s ପାଇଁ ଆଲାର୍ମ ଅପଡେଟ୍ ହୋଇଛି</string>
+    <string name="snackbar_no_recent_fix">ସାମ୍ପ୍ରତିକ ଲୋକେସନ୍ ମିଳିଲା ନାହିଁ — ଖୋଲା ସ୍ଥାନକୁ ଯାଇ ଦେଖନ୍ତୁ।</string>
+    <string name="snackbar_couldnt_read_location">ଆପଣଙ୍କ ଲୋକେସନ୍ ମିଳିପାରିଲା ନାହିଁ।</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">ସନ୍ଧାନର ସମୟ ଶେଷ ହୋଇଗଲା — ଆପଣଙ୍କ ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ।</string>
+    <string name="error_no_internet">ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ନାହିଁ।</string>
+    <string name="error_too_many_requests">ବହୁତ ଅଧିକ ଅନୁରୋଧ — କିଛି ସମୟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="error_search_down">ସନ୍ଧାନ ସେବା ବନ୍ଦ ଅଛି — କିଛି ସମୟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="error_search_unavailable_format">ସନ୍ଧାନ ଉପଲବ୍ଧ ନାହିଁ (%d)।</string>
+    <string name="error_search_unavailable">ସନ୍ଧାନ ଉପଲବ୍ଧ ନାହିଁ।</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Station Alarm ସେବା</string>
+    <string name="notif_channel_service_desc">ଟ୍ରାକିଂ ସ୍ଥିତି ଦେଖାଏ</string>
+    <string name="notif_channel_alerts">Station Alarm ସତର୍କତା</string>
+    <string name="notif_channel_alerts_desc">ଉଚ୍ଚ ପ୍ରାଥମିକତା ଆଲାର୍ମ ସତର୍କତା</string>
+    <string name="notif_foreground_title">Station Alarm</string>
+    <string name="notif_foreground_stop_all">ସବୁ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="notif_alert_title_format">ଷ୍ଟେସନ୍ ପହଞ୍ଚିଗଲା: %s</string>
+    <string name="notif_alert_body_default">ଆପଣ ଆପଣଙ୍କ ଗନ୍ତବ୍ୟ ସ୍ଥାନରେ ପହଞ୍ଚିଯାଇଛନ୍ତି।</string>
+    <string name="notif_alert_body_reminder_format">ସ୍ମରଣିକା: %s</string>
+    <string name="notif_alert_dismiss">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="notif_watchdog_title">GPS ଖୋଜାଯାଉଛି…</string>
+    <string name="notif_watchdog_body_format">ଟ୍ରାକିଂ ଜାରି ଅଛି — ଶେଷ ଲୋକେସନ୍ %d ମିନିଟ୍ ପୂର୍ବେ ମିଳିଥିଲା।</string>
+    <string name="notif_watchdog_default_body">ଟ୍ରାକିଂ ଜାରି ଅଛି — ଲୋକେସନ୍ ମିଳିବା ମାତ୍ରେ ପୁଣି ଆରମ୍ଭ ହେବ।</string>
+    <string name="notif_watchdog_location_off_title">ଲୋକେସନ୍ ବନ୍ଦ ଅଛି</string>
+    <string name="notif_watchdog_location_off_body">ଲୋକେସନ୍ ଚାଲୁ କରିବାକୁ ଟାପ୍ କରନ୍ତୁ — ସେତେବେଳ ଯାଏ ଆଲାର୍ମ ବିରତ ରହିବ।</string>
+    <string name="notif_audio_failure_title">ଆଲାର୍ମ ଚୁପଚାପ୍ ବାଜିଲା</string>
+    <string name="notif_audio_failure_body_format">%s ସମୟରେ ଅଡିଓ ସିଷ୍ଟମ୍ ତ୍ରୁଟି — କେବଳ ଭାଇବ୍ରେସନ୍।</string>
+    <string name="notif_boot_restart_title">ରିଷ୍ଟାର୍ଟ ଆବଶ୍ୟକ</string>
+    <string name="notif_boot_restart_body">ଆପଣଙ୍କ ଆଲାର୍ମ ପୁଣି ସକ୍ରିୟ କରିବାକୁ StationAlarm ଖୋଲନ୍ତୁ।</string>
+    <string name="notif_nearest_format">ନିକଟତମ ଷ୍ଟେସନ୍: %1$s — %2$s କିମି</string>
+    <string name="notif_monitoring_count_format">%dଟି ଷ୍ଟେସନ୍ ଉପରେ ନଜର ରଖାଯାଉଛି…</string>
+    <string name="notif_monitoring_default">ଷ୍ଟେସନ୍ ଉପରେ ନଜର ରଖାଯାଉଛି…</string>
+    <string name="notif_alarm_ringing_count_format">ଆଲାର୍ମ ବାଜୁଛି — ପହଞ୍ଚିଥିବା ଷ୍ଟେସନ୍: %d</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">ଅପଡେଟ୍ ଆବଶ୍ୟକ</string>
+    <string name="force_update_body">ଆଲାର୍ମ ଠିକ୍ ଭାବେ କାମ କରିବା ପାଇଁ StationAlarm ର ନୂଆ ସଂସ୍କରଣ ଆବଶ୍ୟକ। ଜାରି ରଖିବାକୁ ଦୟାକରି ଅପଡେଟ୍ କରନ୍ତୁ।</string>
+    <string name="force_update_button">ଏବେ ଅପଡେଟ୍ କରନ୍ତୁ</string>
+    <string name="maintenance_default_body">ସେବା ଅସ୍ଥାୟୀ ଭାବେ ଉପଲବ୍ଧ ନାହିଁ। ଆମେ ଏହାକୁ ଠିକ୍ କରୁଛୁ।</string>
+</resources>

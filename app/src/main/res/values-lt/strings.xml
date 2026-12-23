@@ -1,0 +1,202 @@
+<resources>
+    <!-- Lithuanian (lt) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Atšaukti</string>
+    <string name="common_remove">Pašalinti</string>
+    <string name="common_back">Atgal</string>
+    <string name="common_open_settings">Atidaryti nustatymus</string>
+    <string name="common_not_now">Ne dabar</string>
+
+    <string name="tab_alarms">Žadintuvai</string>
+    <string name="tab_map">Žemėlapis</string>
+    <string name="nav_menu">Meniu</string>
+    <string name="nav_settings">Nustatymai</string>
+    <string name="nav_about">Apie</string>
+    <string name="nav_rate_us">Įvertinkite mus</string>
+    <string name="nav_share_app">Bendrinti programą</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Reikalinga prieiga prie vietovės</string>
+    <string name="permission_location_body">„StationAlarm“ reikalinga prieiga prie vietovės „Leisti visą laiką“, kad programa galėtų jus pažadinti ir įjungti žadintuvą, kai priartėsite prie tikslo, net jei programa uždaryta arba telefonas užrakintas.</string>
+    <string name="permission_location_steps">• Žemiau palieskite „Nustatymai“\n• Palieskite „Leidimai“\n• Pasirinkite „Vietovė“\n• Pasirinkite „Leisti visą laiką“</string>
+    <string name="permission_notifications_title">Įjunkite pranešimus</string>
+    <string name="permission_notifications_body">„StationAlarm“ reikalingas pranešimų leidimas, kad žadintuvai būtų rodomi, kai telefonas užrakintas. Be jo žadintuvas gali suveikti tyliai, fone, ir jūs praleisite savo stotį.</string>
+
+    <string name="gps_disabled_title">GPS išjungtas</string>
+    <string name="gps_disabled_body">Leiskite „StationAlarm“ įjungti vietovės paslaugas, kad sekimas būtų tikslus.</string>
+    <string name="gps_disabled_turn_on">Įjungti GPS</string>
+
+    <string name="volume_low_title">Žadintuvo garsumas mažas</string>
+    <string name="volume_low_body">Jūsų žadintuvo garsumas yra mažesnis nei 50 %. Padidinkite jį dabar, kad žadintuvas patikimai jus pažadintų.</string>
+    <string name="volume_low_increase">Padidinti iki maksimumo</string>
+    <string name="volume_low_keep">Palikti dabartinį</string>
+
+    <string name="battery_sheet_title">Užtikrinkite patikimus žadintuvus</string>
+    <string name="battery_sheet_body">Ką tik nustatėte žadintuvą — įsitikinkime, kad jis tikrai jus pažadins. Be akumuliatoriaus optimizavimo išimties Android gali užmigdyti „StationAlarm“, todėl žadintuvas gali suskambėti pavėlavęs arba visai nesuskambėti.</string>
+    <string name="battery_sheet_open">Atidaryti nustatymus</string>
+    <string name="battery_sheet_skip">Praleisti dabar</string>
+    <string name="battery_sheet_dont_ask_again">Daugiau neklausti</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Išbandykite „StationAlarm“ — vietove pagrįstą traukinio ir vietų žadintuvo programą.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Bendrinti „StationAlarm“</string>
+
+    <string name="home_search_placeholder">Ieškokite stoties žadintuvui pridėti…</string>
+    <string name="home_clear">Išvalyti</string>
+    <string name="home_hint_type_more">Įveskite bent 2 simbolius</string>
+    <string name="home_hint_no_stations">Stočių nerasta</string>
+    <string name="home_empty_title">Žadintuvų dar nėra</string>
+    <string name="home_empty_body">Susiraskite stotį aukščiau arba pažymėkite vietą žemėlapyje.</string>
+    <string name="home_empty_open_map">Atidaryti žemėlapį</string>
+    <string name="home_remove_title">Pašalinti žadintuvą?</string>
+    <string name="home_remove_body_format">Nebebus stebima: %s.</string>
+
+    <string name="card_badge_alarm">Žadintuvas</string>
+    <string name="card_badge_notify">Pranešimas</string>
+    <string name="card_badge_ringing">Skamba</string>
+    <string name="card_badge_paused">Pristabdyta</string>
+    <string name="card_alerts_within_format">Įspėja likus %s</string>
+    <string name="card_last_triggered_format">Paskutinį kartą suveikė: %s</string>
+    <string name="card_paused_body">Pristabdyta — perjunkite jungiklį, kad tęstumėte</string>
+    <string name="card_locating">Nustatoma vietovė…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Redaguoti</string>
+    <string name="card_action_map">Žemėlapis</string>
+    <string name="card_action_remove">Pašalinti žadintuvą</string>
+    <string name="card_action_rename">Pervardyti žadintuvą</string>
+    <string name="card_action_save_name">Išsaugoti pavadinimą</string>
+    <string name="card_action_cancel_rename">Atšaukti pervadinimą</string>
+
+    <string name="time_today_format">Šiandien %s</string>
+    <string name="time_yesterday_format">Vakar %s</string>
+
+    <string name="alarm_config_name_label">Žadintuvo pavadinimas</string>
+    <string name="alarm_config_default_name">Žadintuvas</string>
+    <string name="alarm_config_section_distance">Įspėjimo atstumas</string>
+    <string name="alarm_config_ring_when_within">Skambėti likus</string>
+    <string name="alarm_config_reminder_label">Priminimo pastaba (neprivaloma)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Rodyti priminimą, kai suskamba žadintuvas</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Rodoma žadintuvo ekrane ir pranešime.</string>
+    <string name="alarm_config_section_alert_by">Įspėjimo būdas</string>
+    <string name="alarm_config_channel_notify">Pranešimas</string>
+    <string name="alarm_config_channel_vibrate">Vibracija</string>
+    <string name="alarm_config_channel_sound">Garsas</string>
+    <string name="alarm_config_set">Nustatyti žadintuvą</string>
+    <string name="alarm_config_update">Atnaujinti žadintuvą</string>
+
+    <string name="map_search_placeholder">Ieškokite vietos, orientyro, adreso…</string>
+    <string name="map_search_clear">Išvalyti</string>
+    <string name="map_search_attribution">Paiešką teikia LocationIQ.com</string>
+    <string name="map_my_location">Mano vietovė</string>
+    <string name="map_pin_dropped_default">Pažymėta vieta</string>
+    <string name="map_pin_loading_address">Įkeliamas adresas...</string>
+    <string name="map_perimeter">Zona</string>
+    <string name="map_set_alarm">Nustatyti žadintuvą</string>
+    <string name="map_view_focus_radius_format">Įspėjimo spindulys: %s km</string>
+    <string name="map_hint_railway_station">Indija · Geležinkelio stotis</string>
+
+    <string name="alarm_screen_wake_up">Kelkitės!</string>
+    <string name="alarm_screen_arrived_at">Atvykimo vieta</string>
+    <string name="alarm_screen_dismiss">Išjungti</string>
+    <string name="alarm_screen_press_button_hint">Paspauskite bet kurį fizinį mygtuką, kad išjungtumėte</string>
+    <string name="alarm_screen_default_destination">Paskirties vieta</string>
+
+    <string name="settings_title">Nustatymai</string>
+    <string name="settings_distance_unit">Atstumo vienetas</string>
+    <string name="settings_distance_km">Kilometrai</string>
+    <string name="settings_distance_miles">Mylios</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Sistemos numatytoji</string>
+    <string name="settings_theme_light">Šviesi</string>
+    <string name="settings_theme_dark">Tamsi</string>
+    <string name="settings_language">Kalba</string>
+    <string name="settings_language_system">Sistemos numatytoji</string>
+    <string name="settings_language_more_coming">Netrukus bus daugiau kalbų.</string>
+    <string name="settings_alarm_sound">Žadintuvo garsas</string>
+    <string name="settings_alarm_sound_current_format">Dabartinis: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Garsas nepasiekiamas — pasirinkite iš naujo, kad išspręstumėte.</string>
+    <string name="settings_alarm_sound_change">Keisti</string>
+    <string name="settings_alarm_sound_reselect">Pasirinkti iš naujo</string>
+    <string name="settings_alarm_sound_reset">Atkurti</string>
+    <string name="settings_alarm_sound_test">Išbandyti žadintuvą (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Numatytasis žadintuvas</string>
+    <string name="settings_alarm_sound_custom_name">Pasirinktinis garsas</string>
+    <string name="settings_sound_picker_title">Pasirinkite žadintuvo garsą</string>
+    <string name="settings_sound_picker_body">Pasirinkite žadintuvo garso šaltinį.</string>
+    <string name="settings_sound_picker_system">Sistemos skambėjimo tonai</string>
+    <string name="settings_sound_picker_file">Vietinis failas</string>
+    <string name="settings_sound_picker_select_title">Pasirinkite žadintuvo garsą</string>
+    <string name="settings_audio_routing">Garso išvestis</string>
+    <string name="settings_ring_speaker_title">Skambėti garsiakalbiu su ausinėmis</string>
+    <string name="settings_ring_speaker_subtitle">Telefono garsiakalbis išlieka garsus, kai prijungtas laidinis arba Bluetooth garsas.</string>
+    <string name="settings_escalating_title">Pradėti tyliai, didinti iki pilno garsumo</string>
+    <string name="settings_escalating_subtitle_format">Garsumas palaipsniui didėja %d s, kad pabustumėte natūraliai</string>
+    <string name="settings_ramp_duration_format">Didėjimo trukmė: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Žadintuvo trukmė</string>
+    <string name="settings_alarm_duration_subtitle">Kiek laiko žadintuvas skamba, kol išsijungia automatiškai.</string>
+    <string name="settings_alarm_duration_format">Skamba: %d min.</string>
+    <string name="settings_alarm_duration_min">1 min.</string>
+    <string name="settings_alarm_duration_max">15 min.</string>
+    <string name="settings_background_running">Veikimas fone</string>
+    <string name="settings_battery_exemption">Akumuliatoriaus optimizavimo išimtis</string>
+    <string name="settings_battery_exempt_yes">Neapribota — žadintuvai suskambės patikimai</string>
+    <string name="settings_battery_exempt_no">Apribota — žadintuvai gali nesuskambėti</string>
+    <string name="settings_battery_open">Atidaryti</string>
+    <string name="settings_debug_logs">Derinimo žurnalai</string>
+    <string name="settings_debug_logs_subtitle">Bendrinkite žurnalus, kad padėtumėte nustatyti žadintuvo problemas.</string>
+    <string name="settings_debug_logs_app">Programos žurnalai</string>
+    <string name="settings_debug_logs_gps">GPS žurnalai</string>
+
+    <string name="about_title">Apie</string>
+    <string name="about_version_format">Versija %s</string>
+    <string name="about_privacy">Privatumo politika</string>
+    <string name="about_terms">Naudojimo sąlygos</string>
+    <string name="about_licenses">Atvirojo kodo licencijos</string>
+    <string name="about_made_with_love">Sukurta su ♥ keliautojams.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Žadintuvas nustatytas: %s</string>
+    <string name="snackbar_alarm_updated_format">Žadintuvas atnaujintas: %s</string>
+    <string name="snackbar_no_recent_fix">Naujų vietovės duomenų nėra — pabandykite išeiti į atvirą vietą.</string>
+    <string name="snackbar_couldnt_read_location">Nepavyko nustatyti jūsų vietovės.</string>
+
+    <string name="error_search_timed_out">Paieškos laikas baigėsi — patikrinkite ryšį.</string>
+    <string name="error_no_internet">Nėra interneto ryšio.</string>
+    <string name="error_too_many_requests">Per daug užklausų — po akimirkos bandykite dar kartą.</string>
+    <string name="error_search_down">Paieškos paslauga neveikia — netrukus bandykite dar kartą.</string>
+    <string name="error_search_unavailable_format">Paieška nepasiekiama (%d).</string>
+    <string name="error_search_unavailable">Paieška nepasiekiama.</string>
+
+    <string name="notif_channel_service">Stoties žadintuvo paslauga</string>
+    <string name="notif_channel_service_desc">Rodo sekimo būseną</string>
+    <string name="notif_channel_alerts">Stoties žadintuvo įspėjimai</string>
+    <string name="notif_channel_alerts_desc">Aukšto prioriteto žadintuvo įspėjimai</string>
+    <string name="notif_foreground_title">Stoties žadintuvas</string>
+    <string name="notif_foreground_stop_all">Sustabdyti viską</string>
+    <string name="notif_alert_title_format">Pasiekta stotis: %s</string>
+    <string name="notif_alert_body_default">Atvykote į savo paskirties vietą.</string>
+    <string name="notif_alert_body_reminder_format">Priminimas: %s</string>
+    <string name="notif_alert_dismiss">Išjungti</string>
+    <string name="notif_watchdog_title">Ieškoma GPS…</string>
+    <string name="notif_watchdog_body_format">Vis dar sekama — paskutinė vieta nustatyta prieš %d min.</string>
+    <string name="notif_watchdog_default_body">Vis dar sekama — tęsime, kai vėl bus nustatyta vieta.</string>
+    <string name="notif_watchdog_location_off_title">Vietovė išjungta</string>
+    <string name="notif_watchdog_location_off_body">Palieskite, kad įjungtumėte vietovę — iki tol žadintuvas pristabdytas.</string>
+    <string name="notif_audio_failure_title">Žadintuvas suveikė be garso</string>
+    <string name="notif_audio_failure_body_format">Garso sistemos klaida (%s) — tik vibracija.</string>
+    <string name="notif_boot_restart_title">Reikia paleisti iš naujo</string>
+    <string name="notif_boot_restart_body">Atidarykite „StationAlarm“, kad vėl įjungtumėte žadintuvus.</string>
+    <string name="notif_nearest_format">Artimiausia stotis: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Stebima stočių: %d...</string>
+    <string name="notif_monitoring_default">Stebimos stotys...</string>
+    <string name="notif_alarm_ringing_count_format">Žadintuvas skamba — pasiektų stočių: %d</string>
+
+    <string name="force_update_title">Reikalingas naujinimas</string>
+    <string name="force_update_body">Kad žadintuvai veiktų patikimai, reikalinga naujesnė „StationAlarm“ versija. Atnaujinkite, kad tęstumėte.</string>
+    <string name="force_update_button">Atnaujinti dabar</string>
+    <string name="maintenance_default_body">Paslauga laikinai nepasiekiama. Dirbame prie to.</string>
+</resources>

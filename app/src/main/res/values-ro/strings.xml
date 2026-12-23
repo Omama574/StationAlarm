@@ -1,0 +1,202 @@
+<resources>
+    <!-- Romanian (ro) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Anulați</string>
+    <string name="common_remove">Eliminați</string>
+    <string name="common_back">Înapoi</string>
+    <string name="common_open_settings">Deschideți setările</string>
+    <string name="common_not_now">Nu acum</string>
+
+    <string name="tab_alarms">Alarme</string>
+    <string name="tab_map">Hartă</string>
+    <string name="nav_menu">Meniu</string>
+    <string name="nav_settings">Setări</string>
+    <string name="nav_about">Despre</string>
+    <string name="nav_rate_us">Evaluați-ne</string>
+    <string name="nav_share_app">Distribuiți aplicația</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Este necesar accesul la locație</string>
+    <string name="permission_location_body">StationAlarm are nevoie de accesul la locație „Permite tot timpul” pentru a vă trezi și a suna alarma atunci când ajungeți aproape de destinație, chiar dacă aplicația este închisă sau telefonul este blocat.</string>
+    <string name="permission_location_steps">• Atingeți „Setări” mai jos\n• Atingeți „Permisiuni”\n• Selectați „Locație”\n• Alegeți „Permite tot timpul”</string>
+    <string name="permission_notifications_title">Activați notificările</string>
+    <string name="permission_notifications_body">StationAlarm are nevoie de permisiunea pentru notificări ca să afișeze alarmele când telefonul este blocat. Fără ea, alarma poate suna doar în liniște, în fundal, și veți rata stația.</string>
+
+    <string name="gps_disabled_title">GPS dezactivat</string>
+    <string name="gps_disabled_body">Permiteți aplicației StationAlarm să activeze serviciile de localizare pentru o urmărire precisă.</string>
+    <string name="gps_disabled_turn_on">Activați GPS-ul</string>
+
+    <string name="volume_low_title">Volumul alarmei este scăzut</string>
+    <string name="volume_low_body">Volumul alarmei este sub 50%. Măriți-l acum, pentru ca alarma să vă trezească în mod sigur.</string>
+    <string name="volume_low_increase">Creșteți la maximum</string>
+    <string name="volume_low_keep">Păstrați volumul</string>
+
+    <string name="battery_sheet_title">Alarme fiabile</string>
+    <string name="battery_sheet_body">Tocmai ați setat o alarmă — haideți să ne asigurăm că vă trezește cu adevărat. Fără o excepție de la optimizarea bateriei, Android poate pune aplicația StationAlarm în repaus, iar alarma poate suna cu întârziere sau deloc.</string>
+    <string name="battery_sheet_open">Deschideți setările</string>
+    <string name="battery_sheet_skip">Omiteți deocamdată</string>
+    <string name="battery_sheet_dont_ask_again">Nu mai întrebați</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Descoperiți StationAlarm — o aplicație cu alarmă bazată pe locație, pentru trenuri și alte locuri.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Distribuiți StationAlarm</string>
+
+    <string name="home_search_placeholder">Căutați o stație pentru a adăuga o alarmă…</string>
+    <string name="home_clear">Ștergeți</string>
+    <string name="home_hint_type_more">Introduceți cel puțin 2 caractere</string>
+    <string name="home_hint_no_stations">Nu s-a găsit nicio stație</string>
+    <string name="home_empty_title">Încă nu există alarme</string>
+    <string name="home_empty_body">Căutați o stație mai sus sau plasați un pin pe hartă.</string>
+    <string name="home_empty_open_map">Deschideți harta</string>
+    <string name="home_remove_title">Eliminați alarma?</string>
+    <string name="home_remove_body_format">Se va opri monitorizarea pentru %s.</string>
+
+    <string name="card_badge_alarm">Alarmă</string>
+    <string name="card_badge_notify">Notificare</string>
+    <string name="card_badge_ringing">Sună</string>
+    <string name="card_badge_paused">În pauză</string>
+    <string name="card_alerts_within_format">Alertă în raza de %s</string>
+    <string name="card_last_triggered_format">Ultima declanșare: %s</string>
+    <string name="card_paused_body">În pauză — activați comutatorul pentru a relua</string>
+    <string name="card_locating">Se localizează…</string>
+    <string name="card_reminder_format">„%s”</string>
+    <string name="card_action_edit">Editare</string>
+    <string name="card_action_map">Hartă</string>
+    <string name="card_action_remove">Eliminați alarma</string>
+    <string name="card_action_rename">Redenumiți alarma</string>
+    <string name="card_action_save_name">Salvați numele</string>
+    <string name="card_action_cancel_rename">Anulați redenumirea</string>
+
+    <string name="time_today_format">Azi %s</string>
+    <string name="time_yesterday_format">Ieri %s</string>
+
+    <string name="alarm_config_name_label">Numele alarmei</string>
+    <string name="alarm_config_default_name">Alarmă</string>
+    <string name="alarm_config_section_distance">Distanța de alertă</string>
+    <string name="alarm_config_ring_when_within">Sună când sunteți la mai puțin de</string>
+    <string name="alarm_config_reminder_label">Notă de memento (opțional)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Afișați memento-ul când sună alarma</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Se afișează pe ecranul alarmei și în notificare.</string>
+    <string name="alarm_config_section_alert_by">Alertă prin</string>
+    <string name="alarm_config_channel_notify">Notificare</string>
+    <string name="alarm_config_channel_vibrate">Vibrații</string>
+    <string name="alarm_config_channel_sound">Sunet</string>
+    <string name="alarm_config_set">Setați alarma</string>
+    <string name="alarm_config_update">Actualizați alarma</string>
+
+    <string name="map_search_placeholder">Căutați un loc, un reper, o adresă…</string>
+    <string name="map_search_clear">Ștergeți</string>
+    <string name="map_search_attribution">Căutare furnizată de LocationIQ.com</string>
+    <string name="map_my_location">Locația mea</string>
+    <string name="map_pin_dropped_default">Pin plasat</string>
+    <string name="map_pin_loading_address">Se încarcă adresa…</string>
+    <string name="map_perimeter">Perimetru</string>
+    <string name="map_set_alarm">Setați alarma</string>
+    <string name="map_view_focus_radius_format">Rază de alertă: %s km</string>
+    <string name="map_hint_railway_station">India · Gară</string>
+
+    <string name="alarm_screen_wake_up">Treziți-vă!</string>
+    <string name="alarm_screen_arrived_at">Ați ajuns la</string>
+    <string name="alarm_screen_dismiss">Opriți</string>
+    <string name="alarm_screen_press_button_hint">Apăsați orice buton fizic pentru a opri alarma</string>
+    <string name="alarm_screen_default_destination">Destinație</string>
+
+    <string name="settings_title">Setări</string>
+    <string name="settings_distance_unit">Unitate de distanță</string>
+    <string name="settings_distance_km">Kilometri</string>
+    <string name="settings_distance_miles">Mile</string>
+    <string name="settings_theme">Temă</string>
+    <string name="settings_theme_system">Prestabilită de sistem</string>
+    <string name="settings_theme_light">Luminoasă</string>
+    <string name="settings_theme_dark">Întunecată</string>
+    <string name="settings_language">Limbă</string>
+    <string name="settings_language_system">Prestabilită de sistem</string>
+    <string name="settings_language_more_coming">Vor urma în curând și alte limbi.</string>
+    <string name="settings_alarm_sound">Sunetul alarmei</string>
+    <string name="settings_alarm_sound_current_format">Curent: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Sunet indisponibil — selectați-l din nou pentru a remedia.</string>
+    <string name="settings_alarm_sound_change">Schimbați</string>
+    <string name="settings_alarm_sound_reselect">Selectați din nou</string>
+    <string name="settings_alarm_sound_reset">Resetați</string>
+    <string name="settings_alarm_sound_test">Testați alarma (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Alarmă implicită</string>
+    <string name="settings_alarm_sound_custom_name">Sunet personalizat</string>
+    <string name="settings_sound_picker_title">Alegeți sunetul alarmei</string>
+    <string name="settings_sound_picker_body">Alegeți sursa sunetului alarmei.</string>
+    <string name="settings_sound_picker_system">Sunete de apel ale sistemului</string>
+    <string name="settings_sound_picker_file">Fișier local</string>
+    <string name="settings_sound_picker_select_title">Selectați sunetul alarmei</string>
+    <string name="settings_audio_routing">Ieșire audio</string>
+    <string name="settings_ring_speaker_title">Sună pe difuzor chiar și cu căști</string>
+    <string name="settings_ring_speaker_subtitle">Difuzorul telefonului rămâne tare chiar și când este conectat un dispozitiv audio cu fir sau Bluetooth.</string>
+    <string name="settings_escalating_title">Începe încet, crește până la volum maxim</string>
+    <string name="settings_escalating_subtitle_format">Volumul crește treptat în %d s, ca să vă treziți firesc</string>
+    <string name="settings_ramp_duration_format">Durata creșterii: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Durata alarmei</string>
+    <string name="settings_alarm_duration_subtitle">Cât timp sună alarma înainte de oprirea automată.</string>
+    <string name="settings_alarm_duration_format">Sună timp de: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Rulare în fundal</string>
+    <string name="settings_battery_exemption">Excepție de la optimizarea bateriei</string>
+    <string name="settings_battery_exempt_yes">Nerestricționat — alarmele vor suna fiabil</string>
+    <string name="settings_battery_exempt_no">Restricționat — alarmele pot fi ratate</string>
+    <string name="settings_battery_open">Deschideți</string>
+    <string name="settings_debug_logs">Jurnale de depanare</string>
+    <string name="settings_debug_logs_subtitle">Distribuiți jurnale pentru diagnosticarea problemelor alarmei.</string>
+    <string name="settings_debug_logs_app">Jurnale aplicație</string>
+    <string name="settings_debug_logs_gps">Jurnale GPS</string>
+
+    <string name="about_title">Despre</string>
+    <string name="about_version_format">Versiunea %s</string>
+    <string name="about_privacy">Politica de confidențialitate</string>
+    <string name="about_terms">Termeni de utilizare</string>
+    <string name="about_licenses">Licențe open source</string>
+    <string name="about_made_with_love">Creat cu ♥ pentru călători.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Alarmă setată pentru %s</string>
+    <string name="snackbar_alarm_updated_format">Alarmă actualizată pentru %s</string>
+    <string name="snackbar_no_recent_fix">Nicio locație recentă — încercați să mergeți într-o zonă deschisă.</string>
+    <string name="snackbar_couldnt_read_location">Nu s-a putut citi locația dvs.</string>
+
+    <string name="error_search_timed_out">Căutarea a expirat — verificați conexiunea.</string>
+    <string name="error_no_internet">Nicio conexiune la internet.</string>
+    <string name="error_too_many_requests">Prea multe solicitări — încercați din nou peste puțin timp.</string>
+    <string name="error_search_down">Serviciul de căutare nu funcționează — încercați din nou în curând.</string>
+    <string name="error_search_unavailable_format">Căutare indisponibilă (%d).</string>
+    <string name="error_search_unavailable">Căutare indisponibilă.</string>
+
+    <string name="notif_channel_service">Serviciu StationAlarm</string>
+    <string name="notif_channel_service_desc">Afișează starea urmăririi</string>
+    <string name="notif_channel_alerts">Alerte StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Alerte de alarmă cu prioritate ridicată</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Opriți tot</string>
+    <string name="notif_alert_title_format">Ați ajuns la stație: %s</string>
+    <string name="notif_alert_body_default">Ați ajuns la destinație.</string>
+    <string name="notif_alert_body_reminder_format">Memento: %s</string>
+    <string name="notif_alert_dismiss">Opriți</string>
+    <string name="notif_watchdog_title">Se caută GPS…</string>
+    <string name="notif_watchdog_body_format">Urmărirea continuă — ultima poziție acum %d min.</string>
+    <string name="notif_watchdog_default_body">Urmărirea continuă — va relua când revine o poziție.</string>
+    <string name="notif_watchdog_location_off_title">Locația este dezactivată</string>
+    <string name="notif_watchdog_location_off_body">Atingeți pentru a activa locația — alarma este în pauză până atunci.</string>
+    <string name="notif_audio_failure_title">Alarma a sunat fără sunet</string>
+    <string name="notif_audio_failure_body_format">Eroare a sistemului audio la %s — doar vibrații.</string>
+    <string name="notif_boot_restart_title">Este necesară repornirea</string>
+    <string name="notif_boot_restart_body">Deschideți StationAlarm pentru a reactiva alarmele.</string>
+    <string name="notif_nearest_format">Cea mai apropiată stație: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Se monitorizează stații: %d…</string>
+    <string name="notif_monitoring_default">Se monitorizează stațiile…</string>
+    <string name="notif_alarm_ringing_count_format">Alarma sună — stații atinse: %d</string>
+
+    <string name="force_update_title">Actualizare necesară</string>
+    <string name="force_update_body">Este necesară o versiune mai nouă a aplicației StationAlarm pentru ca alarmele să funcționeze fiabil. Actualizați pentru a continua.</string>
+    <string name="force_update_button">Actualizați acum</string>
+    <string name="maintenance_default_body">Serviciul este temporar indisponibil. Lucrăm la remediere.</string>
+</resources>

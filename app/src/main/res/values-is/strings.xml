@@ -1,0 +1,202 @@
+<resources>
+    <!-- Icelandic (is) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Hætta við</string>
+    <string name="common_remove">Fjarlægja</string>
+    <string name="common_back">Til baka</string>
+    <string name="common_open_settings">Opna stillingar</string>
+    <string name="common_not_now">Ekki núna</string>
+
+    <string name="tab_alarms">Vekjarar</string>
+    <string name="tab_map">Kort</string>
+    <string name="nav_menu">Valmynd</string>
+    <string name="nav_settings">Stillingar</string>
+    <string name="nav_about">Um appið</string>
+    <string name="nav_rate_us">Gefðu okkur einkunn</string>
+    <string name="nav_share_app">Deila appi</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Aðgangur að staðsetningu nauðsynlegur</string>
+    <string name="permission_location_body">StationAlarm þarf aðgang að staðsetningu með „Leyfa alltaf“ til að geta vakið þig og hringt þegar þú nálgast áfangastaðinn, jafnvel þótt appið sé lokað eða síminn læstur.</string>
+    <string name="permission_location_steps">• Ýttu á „Stillingar“ hér fyrir neðan\n• Ýttu á „Heimildir“\n• Veldu „Staðsetning“\n• Veldu „Leyfa alltaf“</string>
+    <string name="permission_notifications_title">Kveiktu á tilkynningum</string>
+    <string name="permission_notifications_body">StationAlarm þarf heimild fyrir tilkynningar til að geta sýnt vekjara þegar síminn er læstur. Án hennar getur vekjarinn hringt hljóðlaust í bakgrunni og þú gætir misst af stoppistöðinni þinni.</string>
+
+    <string name="gps_disabled_title">Slökkt á GPS</string>
+    <string name="gps_disabled_body">Leyfðu StationAlarm að kveikja á staðsetningarþjónustu svo rakning sé nákvæm.</string>
+    <string name="gps_disabled_turn_on">Kveikja á GPS</string>
+
+    <string name="volume_low_title">Hljóðstyrkur vekjara er lágur</string>
+    <string name="volume_low_body">Hljóðstyrkur vekjarans er undir 50%. Hækkaðu hann núna svo vekjarinn veki þig örugglega.</string>
+    <string name="volume_low_increase">Hækka í hámark</string>
+    <string name="volume_low_keep">Halda núverandi</string>
+
+    <string name="battery_sheet_title">Haltu vekjurum áreiðanlegum</string>
+    <string name="battery_sheet_body">Þú varst að stilla vekjara — tryggjum að hann veki þig örugglega. Án undanþágu frá rafhlöðubestun getur Android svæft StationAlarm og vekjarinn getur hringt of seint eða alls ekki.</string>
+    <string name="battery_sheet_open">Opna stillingar</string>
+    <string name="battery_sheet_skip">Sleppa í bili</string>
+    <string name="battery_sheet_dont_ask_again">Ekki spyrja aftur</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Kynntu þér StationAlarm — staðsetningartengt vekjaraforrit fyrir lestir og staði.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Deila StationAlarm</string>
+
+    <string name="home_search_placeholder">Leitaðu að stöð til að bæta við vekjara…</string>
+    <string name="home_clear">Hreinsa</string>
+    <string name="home_hint_type_more">Sláðu inn að minnsta kosti 2 stafi</string>
+    <string name="home_hint_no_stations">Engar stöðvar fundust</string>
+    <string name="home_empty_title">Engir vekjarar enn</string>
+    <string name="home_empty_body">Leitaðu að stöð hér fyrir ofan eða settu nælu á kortið.</string>
+    <string name="home_empty_open_map">Opna kortið</string>
+    <string name="home_remove_title">Fjarlægja vekjara?</string>
+    <string name="home_remove_body_format">Þetta hættir að vakta %s.</string>
+
+    <string name="card_badge_alarm">Vekjari</string>
+    <string name="card_badge_notify">Tilkynning</string>
+    <string name="card_badge_ringing">Hringir</string>
+    <string name="card_badge_paused">Í bið</string>
+    <string name="card_alerts_within_format">Vekur innan %s</string>
+    <string name="card_last_triggered_format">Síðast ræst: %s</string>
+    <string name="card_paused_body">Í bið — kveiktu á rofanum til að halda áfram</string>
+    <string name="card_locating">Finn staðsetningu…</string>
+    <string name="card_reminder_format">„%s“</string>
+    <string name="card_action_edit">Breyta</string>
+    <string name="card_action_map">Kort</string>
+    <string name="card_action_remove">Fjarlægja vekjara</string>
+    <string name="card_action_rename">Endurnefna vekjara</string>
+    <string name="card_action_save_name">Vista nafn</string>
+    <string name="card_action_cancel_rename">Hætta við endurnefningu</string>
+
+    <string name="time_today_format">Í dag kl. %s</string>
+    <string name="time_yesterday_format">Í gær kl. %s</string>
+
+    <string name="alarm_config_name_label">Heiti vekjara</string>
+    <string name="alarm_config_default_name">Vekjari</string>
+    <string name="alarm_config_section_distance">Vekjarafjarlægð</string>
+    <string name="alarm_config_ring_when_within">Vekjarinn hringir innan</string>
+    <string name="alarm_config_reminder_label">Áminning (valfrjálst)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Sýna áminningu þegar vekjarinn hringir</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Birtist á vekjaraskjánum og í tilkynningunni.</string>
+    <string name="alarm_config_section_alert_by">Tilkynna með</string>
+    <string name="alarm_config_channel_notify">Tilkynning</string>
+    <string name="alarm_config_channel_vibrate">Titringur</string>
+    <string name="alarm_config_channel_sound">Hljóð</string>
+    <string name="alarm_config_set">Stilla vekjara</string>
+    <string name="alarm_config_update">Uppfæra vekjara</string>
+
+    <string name="map_search_placeholder">Leita að stað, kennileiti, heimilisfangi…</string>
+    <string name="map_search_clear">Hreinsa</string>
+    <string name="map_search_attribution">Leit frá LocationIQ.com</string>
+    <string name="map_my_location">Staðsetning mín</string>
+    <string name="map_pin_dropped_default">Sett nál</string>
+    <string name="map_pin_loading_address">Hleð heimilisfangi...</string>
+    <string name="map_perimeter">Vekjarasvæði</string>
+    <string name="map_set_alarm">Stilla vekjara</string>
+    <string name="map_view_focus_radius_format">Radíus vekjara: %s km</string>
+    <string name="map_hint_railway_station">Indland · Lestarstöð</string>
+
+    <string name="alarm_screen_wake_up">Vaknaðu!</string>
+    <string name="alarm_screen_arrived_at">Áfangastað náð</string>
+    <string name="alarm_screen_dismiss">Slökkva</string>
+    <string name="alarm_screen_press_button_hint">Ýttu á hvaða hnapp sem er á símanum til að slökkva</string>
+    <string name="alarm_screen_default_destination">Áfangastaður</string>
+
+    <string name="settings_title">Stillingar</string>
+    <string name="settings_distance_unit">Fjarlægðareining</string>
+    <string name="settings_distance_km">Kílómetrar</string>
+    <string name="settings_distance_miles">Mílur</string>
+    <string name="settings_theme">Þema</string>
+    <string name="settings_theme_system">Sjálfgefið kerfisins</string>
+    <string name="settings_theme_light">Ljóst</string>
+    <string name="settings_theme_dark">Dökkt</string>
+    <string name="settings_language">Tungumál</string>
+    <string name="settings_language_system">Sjálfgefið kerfisins</string>
+    <string name="settings_language_more_coming">Fleiri tungumál væntanleg.</string>
+    <string name="settings_alarm_sound">Vekjarahljóð</string>
+    <string name="settings_alarm_sound_current_format">Núverandi: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Hljóð ekki tiltækt — veldu aftur til að laga.</string>
+    <string name="settings_alarm_sound_change">Breyta</string>
+    <string name="settings_alarm_sound_reselect">Velja aftur</string>
+    <string name="settings_alarm_sound_reset">Endurstilla</string>
+    <string name="settings_alarm_sound_test">Prófa vekjara (3 s)</string>
+    <string name="settings_alarm_sound_default_name">Sjálfgefinn vekjari</string>
+    <string name="settings_alarm_sound_custom_name">Sérsniðið hljóð</string>
+    <string name="settings_sound_picker_title">Veldu vekjarahljóð</string>
+    <string name="settings_sound_picker_body">Veldu uppruna vekjarahljóðsins.</string>
+    <string name="settings_sound_picker_system">Hringitónar kerfisins</string>
+    <string name="settings_sound_picker_file">Skrá í tækinu</string>
+    <string name="settings_sound_picker_select_title">Veldu vekjarahljóð</string>
+    <string name="settings_audio_routing">Hljóðúttak</string>
+    <string name="settings_ring_speaker_title">Hringja í hátalara samhliða heyrnartólum</string>
+    <string name="settings_ring_speaker_subtitle">Haltu hátalara símans háværum þegar heyrnartól með snúru eða Bluetooth-hljóðtæki eru tengd.</string>
+    <string name="settings_escalating_title">Byrja lágt og hækka í fullan styrk</string>
+    <string name="settings_escalating_subtitle_format">Hækkar smám saman á %d s svo þú vaknir eðlilega</string>
+    <string name="settings_ramp_duration_format">Lengd hækkunar: %d s</string>
+    <string name="settings_ramp_15s">15 s</string>
+    <string name="settings_ramp_60s">60 s</string>
+    <string name="settings_alarm_duration">Lengd vekjara</string>
+    <string name="settings_alarm_duration_subtitle">Hversu lengi vekjarinn hringir áður en hann stöðvast sjálfkrafa.</string>
+    <string name="settings_alarm_duration_format">Hringir í: %d mín.</string>
+    <string name="settings_alarm_duration_min">1 mín.</string>
+    <string name="settings_alarm_duration_max">15 mín.</string>
+    <string name="settings_background_running">Keyrsla í bakgrunni</string>
+    <string name="settings_battery_exemption">Undanþága frá rafhlöðubestun</string>
+    <string name="settings_battery_exempt_yes">Ótakmarkað — vekjarar hringja áreiðanlega</string>
+    <string name="settings_battery_exempt_no">Takmarkað — vekjarar gætu brugðist</string>
+    <string name="settings_battery_open">Opna</string>
+    <string name="settings_debug_logs">Villuleitarskrár</string>
+    <string name="settings_debug_logs_subtitle">Deildu skrám til að greina vandamál með vekjara.</string>
+    <string name="settings_debug_logs_app">Skrár appsins</string>
+    <string name="settings_debug_logs_gps">GPS-skrár</string>
+
+    <string name="about_title">Um appið</string>
+    <string name="about_version_format">Útgáfa %s</string>
+    <string name="about_privacy">Persónuverndarstefna</string>
+    <string name="about_terms">Notkunarskilmálar</string>
+    <string name="about_licenses">Leyfi fyrir opinn hugbúnað</string>
+    <string name="about_made_with_love">Gert með ♥ fyrir ferðalanga.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Vekjari stilltur fyrir %s</string>
+    <string name="snackbar_alarm_updated_format">Vekjari uppfærður fyrir %s</string>
+    <string name="snackbar_no_recent_fix">Engin nýleg staðsetning — reyndu að fara á opið svæði.</string>
+    <string name="snackbar_couldnt_read_location">Ekki tókst að lesa staðsetningu þína.</string>
+
+    <string name="error_search_timed_out">Leit rann út á tíma — athugaðu tenginguna.</string>
+    <string name="error_no_internet">Engin nettenging.</string>
+    <string name="error_too_many_requests">Of margar beiðnir — reyndu aftur eftir smá stund.</string>
+    <string name="error_search_down">Leitarþjónustan er óvirk — reyndu aftur fljótlega.</string>
+    <string name="error_search_unavailable_format">Leit ekki tiltæk (%d).</string>
+    <string name="error_search_unavailable">Leit ekki tiltæk.</string>
+
+    <string name="notif_channel_service">Þjónusta stöðvavekjara</string>
+    <string name="notif_channel_service_desc">Sýnir stöðu rakningar</string>
+    <string name="notif_channel_alerts">Tilkynningar stöðvavekjara</string>
+    <string name="notif_channel_alerts_desc">Vekjaratilkynningar í forgangi</string>
+    <string name="notif_foreground_title">Stöðvavekjari</string>
+    <string name="notif_foreground_stop_all">Stöðva allt</string>
+    <string name="notif_alert_title_format">Komið á stöð: %s</string>
+    <string name="notif_alert_body_default">Komið er á áfangastað.</string>
+    <string name="notif_alert_body_reminder_format">Áminning: %s</string>
+    <string name="notif_alert_dismiss">Slökkva</string>
+    <string name="notif_watchdog_title">Leita að GPS…</string>
+    <string name="notif_watchdog_body_format">Rakning heldur áfram — síðasta staðsetning fyrir %d mín.</string>
+    <string name="notif_watchdog_default_body">Rakning heldur áfram — hefst aftur þegar staðsetning finnst.</string>
+    <string name="notif_watchdog_location_off_title">Slökkt á staðsetningu</string>
+    <string name="notif_watchdog_location_off_body">Ýttu til að kveikja á staðsetningu — vekjarinn er í bið þar til.</string>
+    <string name="notif_audio_failure_title">Vekjarinn hringdi hljóðlaust</string>
+    <string name="notif_audio_failure_body_format">Villa í hljóðkerfi kl. %s — aðeins titringur.</string>
+    <string name="notif_boot_restart_title">Endurræsingar þörf</string>
+    <string name="notif_boot_restart_body">Opnaðu StationAlarm til að virkja vekjarana þína aftur.</string>
+    <string name="notif_nearest_format">Næsta stöð: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Vöktun stöðva (%d)...</string>
+    <string name="notif_monitoring_default">Vöktun stöðva...</string>
+    <string name="notif_alarm_ringing_count_format">Vekjari hringir — komið á stöðvar: %d</string>
+
+    <string name="force_update_title">Uppfærsla nauðsynleg</string>
+    <string name="force_update_body">Nýrri útgáfu af StationAlarm er krafist til að vekjarar virki áreiðanlega. Uppfærðu til að halda áfram.</string>
+    <string name="force_update_button">Uppfæra núna</string>
+    <string name="maintenance_default_body">Þjónustan er tímabundið óaðgengileg. Við erum að vinna í málinu.</string>
+</resources>

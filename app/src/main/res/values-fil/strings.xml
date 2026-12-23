@@ -1,0 +1,202 @@
+<resources>
+    <!-- Filipino (fil) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <string name="common_cancel">Kanselahin</string>
+    <string name="common_remove">Alisin</string>
+    <string name="common_back">Bumalik</string>
+    <string name="common_open_settings">Buksan ang Mga Setting</string>
+    <string name="common_not_now">Hindi Ngayon</string>
+
+    <string name="tab_alarms">Mga Alarm</string>
+    <string name="tab_map">Mapa</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_settings">Mga Setting</string>
+    <string name="nav_about">Tungkol</string>
+    <string name="nav_rate_us">I-rate Kami</string>
+    <string name="nav_share_app">Ibahagi ang App</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <string name="permission_location_title">Kailangan ang Access sa Lokasyon</string>
+    <string name="permission_location_body">Kailangan ng StationAlarm ng access sa lokasyon na “Payagan sa lahat ng oras” para magising ka at tumunog ang alarm kapag malapit ka na sa destinasyon mo, kahit sarado ang app o naka-lock ang telepono mo.</string>
+    <string name="permission_location_steps">• I-tap ang “Mga Setting” sa ibaba\n• I-tap ang “Mga Pahintulot”\n• Piliin ang “Lokasyon”\n• Piliin ang “Payagan sa lahat ng oras”</string>
+    <string name="permission_notifications_title">I-enable ang Mga Notification</string>
+    <string name="permission_notifications_body">Kailangan ng StationAlarm ng pahintulot sa notification para maipakita ang mga alarm habang naka-lock ang telepono mo. Kung wala ito, maaaring tumunog nang tahimik ang alarm sa background at maaari mong malampasan ang iyong hintuan.</string>
+
+    <string name="gps_disabled_title">Naka-off ang GPS</string>
+    <string name="gps_disabled_body">Mangyaring payagan ang StationAlarm na i-on ang mga serbisyo ng lokasyon para sa tumpak na pagsubaybay.</string>
+    <string name="gps_disabled_turn_on">I-on ang GPS</string>
+
+    <string name="volume_low_title">Mahina ang volume ng alarm</string>
+    <string name="volume_low_body">Ang volume ng alarm mo ay mas mababa sa 50%. Itaas ito ngayon para tiyak na magising ka ng alarm.</string>
+    <string name="volume_low_increase">Itaas sa maximum</string>
+    <string name="volume_low_keep">Panatilihin ang kasalukuyan</string>
+
+    <string name="battery_sheet_title">Gawing maaasahan ang mga alarm</string>
+    <string name="battery_sheet_body">Katatakda mo lang ng alarm — tiyakin nating talagang magigising ka nito. Kung walang exemption sa pag-optimize ng baterya, maaaring patulugin ng Android ang StationAlarm at maaaring mahuli o hindi tumunog ang alarm mo.</string>
+    <string name="battery_sheet_open">Buksan ang mga setting</string>
+    <string name="battery_sheet_skip">Laktawan muna</string>
+    <string name="battery_sheet_dont_ask_again">Huwag nang magtanong ulit</string>
+
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">Subukan ang StationAlarm — isang app na alarm para sa tren/lugar batay sa lokasyon.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">Ibahagi ang StationAlarm</string>
+
+    <string name="home_search_placeholder">Maghanap ng istasyon para magdagdag ng alarm…</string>
+    <string name="home_clear">I-clear</string>
+    <string name="home_hint_type_more">Mag-type ng hindi bababa sa 2 character</string>
+    <string name="home_hint_no_stations">Walang nahanap na istasyon</string>
+    <string name="home_empty_title">Wala pang alarm</string>
+    <string name="home_empty_body">Maghanap ng istasyon sa itaas, o maglagay ng pin sa mapa.</string>
+    <string name="home_empty_open_map">Buksan ang mapa</string>
+    <string name="home_remove_title">Alisin ang alarm?</string>
+    <string name="home_remove_body_format">Ihihinto nito ang pagsubaybay sa %s.</string>
+
+    <string name="card_badge_alarm">Alarm</string>
+    <string name="card_badge_notify">Abiso</string>
+    <string name="card_badge_ringing">Tumutunog</string>
+    <string name="card_badge_paused">Naka-pause</string>
+    <string name="card_alerts_within_format">Mag-aalerto sa loob ng %s</string>
+    <string name="card_last_triggered_format">Huling na-trigger: %s</string>
+    <string name="card_paused_body">Naka-pause — i-toggle ang switch para ituloy</string>
+    <string name="card_locating">Hinahanap ang lokasyon…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">I-edit</string>
+    <string name="card_action_map">Mapa</string>
+    <string name="card_action_remove">Alisin ang alarm</string>
+    <string name="card_action_rename">Palitan ang pangalan ng alarm</string>
+    <string name="card_action_save_name">I-save ang pangalan</string>
+    <string name="card_action_cancel_rename">Kanselahin ang pagpapalit ng pangalan</string>
+
+    <string name="time_today_format">Ngayon %s</string>
+    <string name="time_yesterday_format">Kahapon %s</string>
+
+    <string name="alarm_config_name_label">Pangalan ng alarm</string>
+    <string name="alarm_config_default_name">Alarm</string>
+    <string name="alarm_config_section_distance">Distansya ng alerto</string>
+    <string name="alarm_config_ring_when_within">Tumunog kapag nasa loob ng</string>
+    <string name="alarm_config_reminder_label">Tala ng paalala (opsyonal)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">Ipakita ang paalala kapag tumunog ang alarm</string>
+    <string name="alarm_config_reminder_toggle_subtitle">Ipinapakita sa screen ng alarm at sa notification.</string>
+    <string name="alarm_config_section_alert_by">Mag-alerto sa pamamagitan ng</string>
+    <string name="alarm_config_channel_notify">Abiso</string>
+    <string name="alarm_config_channel_vibrate">Pag-vibrate</string>
+    <string name="alarm_config_channel_sound">Tunog</string>
+    <string name="alarm_config_set">Magtakda ng alarm</string>
+    <string name="alarm_config_update">I-update ang alarm</string>
+
+    <string name="map_search_placeholder">Maghanap ng lugar, landmark, address…</string>
+    <string name="map_search_clear">I-clear</string>
+    <string name="map_search_attribution">Paghahanap mula sa LocationIQ.com</string>
+    <string name="map_my_location">Aking lokasyon</string>
+    <string name="map_pin_dropped_default">Inilagay na Pin</string>
+    <string name="map_pin_loading_address">Nilo-load ang address…</string>
+    <string name="map_perimeter">Perimetro</string>
+    <string name="map_set_alarm">Magtakda ng Alarm</string>
+    <string name="map_view_focus_radius_format">Radius ng alerto: %s km</string>
+    <string name="map_hint_railway_station">India · Istasyon ng Tren</string>
+
+    <string name="alarm_screen_wake_up">Gumising na!</string>
+    <string name="alarm_screen_arrived_at">Dumating na sa</string>
+    <string name="alarm_screen_dismiss">Ihinto</string>
+    <string name="alarm_screen_press_button_hint">Pindutin ang anumang pisikal na button para ihinto</string>
+    <string name="alarm_screen_default_destination">Destinasyon</string>
+
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_distance_unit">Yunit ng Distansya</string>
+    <string name="settings_distance_km">Kilometro</string>
+    <string name="settings_distance_miles">Milya</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_system">Default ng system</string>
+    <string name="settings_theme_light">Maliwanag</string>
+    <string name="settings_theme_dark">Madilim</string>
+    <string name="settings_language">Wika</string>
+    <string name="settings_language_system">Default ng system</string>
+    <string name="settings_language_more_coming">Mas marami pang wika ang darating.</string>
+    <string name="settings_alarm_sound">Tunog ng Alarm</string>
+    <string name="settings_alarm_sound_current_format">Kasalukuyan: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ Hindi available ang tunog — piliin muli para maayos.</string>
+    <string name="settings_alarm_sound_change">Baguhin</string>
+    <string name="settings_alarm_sound_reselect">Piliin muli</string>
+    <string name="settings_alarm_sound_reset">I-reset</string>
+    <string name="settings_alarm_sound_test">Subukan ang alarm (3 seg)</string>
+    <string name="settings_alarm_sound_default_name">Default na alarm</string>
+    <string name="settings_alarm_sound_custom_name">Custom na tunog</string>
+    <string name="settings_sound_picker_title">Pumili ng Tunog ng Alarm</string>
+    <string name="settings_sound_picker_body">Pumili ng pinagmulan ng tunog ng alarm mo.</string>
+    <string name="settings_sound_picker_system">Mga ringtone ng system</string>
+    <string name="settings_sound_picker_file">Lokal na file</string>
+    <string name="settings_sound_picker_select_title">Piliin ang tunog ng alarm</string>
+    <string name="settings_audio_routing">Pagruruta ng Audio</string>
+    <string name="settings_ring_speaker_title">Patunugin ang speaker kahit may headphones</string>
+    <string name="settings_ring_speaker_subtitle">Panatilihing malakas ang speaker ng telepono kapag nakakonekta ang wired o Bluetooth na audio.</string>
+    <string name="settings_escalating_title">Magsimula nang mahina, hanggang sa buong volume</string>
+    <string name="settings_escalating_subtitle_format">Unti-unting lalakas sa loob ng %d seg para natural kang magising</string>
+    <string name="settings_ramp_duration_format">Tagal ng pagtaas: %d seg</string>
+    <string name="settings_ramp_15s">15 seg</string>
+    <string name="settings_ramp_60s">60 seg</string>
+    <string name="settings_alarm_duration">Tagal ng Alarm</string>
+    <string name="settings_alarm_duration_subtitle">Gaano katagal tutunog ang alarm bago awtomatikong huminto.</string>
+    <string name="settings_alarm_duration_format">Tutunog nang: %d min</string>
+    <string name="settings_alarm_duration_min">1 min</string>
+    <string name="settings_alarm_duration_max">15 min</string>
+    <string name="settings_background_running">Pagtakbo sa Background</string>
+    <string name="settings_battery_exemption">Exemption sa baterya</string>
+    <string name="settings_battery_exempt_yes">Walang paghihigpit — maaasahang tutunog ang mga alarm</string>
+    <string name="settings_battery_exempt_no">Pinaghihigpitan — maaaring hindi tumunog ang mga alarm</string>
+    <string name="settings_battery_open">Buksan</string>
+    <string name="settings_debug_logs">Mga Debug Log</string>
+    <string name="settings_debug_logs_subtitle">Ibahagi ang mga log para masuri ang mga isyu sa alarm.</string>
+    <string name="settings_debug_logs_app">Mga Log ng App</string>
+    <string name="settings_debug_logs_gps">Mga Log ng GPS</string>
+
+    <string name="about_title">Tungkol</string>
+    <string name="about_version_format">Bersyon %s</string>
+    <string name="about_privacy">Patakaran sa Privacy</string>
+    <string name="about_terms">Mga Tuntunin sa Paggamit</string>
+    <string name="about_licenses">Mga Lisensya ng Open Source</string>
+    <string name="about_made_with_love">Ginawa nang may ♥ para sa mga manlalakbay.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <string name="snackbar_alarm_set_format">Naitakda ang alarm para sa %s</string>
+    <string name="snackbar_alarm_updated_format">Na-update ang alarm para sa %s</string>
+    <string name="snackbar_no_recent_fix">Walang kamakailang lokasyon — subukang pumunta sa bukas na lugar.</string>
+    <string name="snackbar_couldnt_read_location">Hindi mabasa ang lokasyon mo.</string>
+
+    <string name="error_search_timed_out">Nag-time out ang paghahanap — tingnan ang koneksyon mo.</string>
+    <string name="error_no_internet">Walang koneksyon sa internet.</string>
+    <string name="error_too_many_requests">Masyadong maraming request — subukan ulit sa ilang sandali.</string>
+    <string name="error_search_down">Hindi gumagana ang serbisyo sa paghahanap — subukan ulit mamaya.</string>
+    <string name="error_search_unavailable_format">Hindi available ang paghahanap (%d).</string>
+    <string name="error_search_unavailable">Hindi available ang paghahanap.</string>
+
+    <string name="notif_channel_service">Serbisyo ng StationAlarm</string>
+    <string name="notif_channel_service_desc">Ipinapakita ang status ng pagsubaybay</string>
+    <string name="notif_channel_alerts">Mga Alerto ng StationAlarm</string>
+    <string name="notif_channel_alerts_desc">Mga alerto ng alarm na mataas ang priyoridad</string>
+    <string name="notif_foreground_title">StationAlarm</string>
+    <string name="notif_foreground_stop_all">Ihinto lahat</string>
+    <string name="notif_alert_title_format">Nakarating na sa Istasyon: %s</string>
+    <string name="notif_alert_body_default">Nakarating ka na sa destinasyon mo.</string>
+    <string name="notif_alert_body_reminder_format">Paalala: %s</string>
+    <string name="notif_alert_dismiss">Ihinto</string>
+    <string name="notif_watchdog_title">Hinahanap ang GPS…</string>
+    <string name="notif_watchdog_body_format">Patuloy na sumusubaybay — huling lokasyon %d min na ang nakalipas.</string>
+    <string name="notif_watchdog_default_body">Patuloy na sumusubaybay — magpapatuloy kapag nakuha muli ang lokasyon.</string>
+    <string name="notif_watchdog_location_off_title">Naka-off ang lokasyon</string>
+    <string name="notif_watchdog_location_off_body">I-tap para i-on ang lokasyon — naka-pause ang alarm hanggang noon.</string>
+    <string name="notif_audio_failure_title">Tahimik na tumunog ang alarm</string>
+    <string name="notif_audio_failure_body_format">May error sa audio system noong %s — vibration lang.</string>
+    <string name="notif_boot_restart_title">Kailangang mag-restart</string>
+    <string name="notif_boot_restart_body">Buksan ang StationAlarm para muling i-set up ang mga alarm mo.</string>
+    <string name="notif_nearest_format">Pinakamalapit na istasyon: %1$s — %2$s km</string>
+    <string name="notif_monitoring_count_format">Sinusubaybayan ang %d istasyon…</string>
+    <string name="notif_monitoring_default">Sinusubaybayan ang mga istasyon…</string>
+    <string name="notif_alarm_ringing_count_format">Tumutunog ang alarm — nakarating sa %d istasyon</string>
+
+    <string name="force_update_title">Kailangan ng update</string>
+    <string name="force_update_body">Kailangan ang mas bagong bersyon ng StationAlarm para manatiling maaasahan ang mga alarm. Mag-update para magpatuloy.</string>
+    <string name="force_update_button">I-update ngayon</string>
+    <string name="maintenance_default_body">Pansamantalang hindi available ang serbisyo. Inaayos na namin ito.</string>
+</resources>

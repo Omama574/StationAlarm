@@ -1,0 +1,221 @@
+<resources>
+    <!-- Assamese (as) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">বাতিল কৰক</string>
+    <string name="common_remove">আঁতৰাওক</string>
+    <string name="common_back">পিছলৈ</string>
+    <string name="common_open_settings">ছেটিংসমূহ খোলক</string>
+    <string name="common_not_now">এতিয়া নহয়</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">এলাৰ্ম</string>
+    <string name="tab_map">মানচিত্ৰ</string>
+    <string name="nav_menu">মেনু</string>
+    <string name="nav_settings">ছেটিংসমূহ</string>
+    <string name="nav_about">সম্পৰ্কে</string>
+    <string name="nav_rate_us">আমাক ৰেটিং দিয়ক</string>
+    <string name="nav_share_app">এপ শ্বেয়াৰ কৰক</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">অৱস্থানৰ এক্সেছ আৱশ্যক</string>
+    <string name="permission_location_body">এপ বন্ধ থাকিলেও বা ফোন লক থাকিলেও, আপুনি গন্তব্যস্থানৰ ওচৰ পালে আপোনাক জগাই এলাৰ্ম বজাবলৈ StationAlarm-ক ‘সদায় অনুমতি দিয়ক’ অৱস্থানৰ এক্সেছ লাগে।</string>
+    <string name="permission_location_steps">• তলৰ ‘ছেটিংসমূহ’ টেপ কৰক\n• ‘অনুমতিসমূহ’ টেপ কৰক\n• ‘অৱস্থান’ বাছনি কৰক\n• ‘সদায় অনুমতি দিয়ক’ বাছনি কৰক</string>
+    <string name="permission_notifications_title">জাননী অন কৰক</string>
+    <string name="permission_notifications_body">ফোন লক থকা অৱস্থাত এলাৰ্ম দেখুৱাবলৈ StationAlarm-ক জাননীৰ অনুমতি লাগে। ইয়াৰ অবিহনে এলাৰ্মটো বেকগ্ৰাউণ্ডত নীৰৱে বাজিব পাৰে আৰু আপুনি নমা ষ্টেচন ছুটি যাব পাৰে।</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS বন্ধ আছে</string>
+    <string name="gps_disabled_body">সঠিক ট্ৰেকিঙৰ বাবে অৱস্থান সেৱা অন কৰিবলৈ StationAlarm-ক অনুমতি দিয়ক।</string>
+    <string name="gps_disabled_turn_on">GPS অন কৰক</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">এলাৰ্মৰ ভলিউম কম</string>
+    <string name="volume_low_body">আপোনাৰ এলাৰ্মৰ ভলিউম 50%তকৈ কম। এলাৰ্মে আপোনাক নিশ্চিতভাৱে জগাব পৰাকৈ এতিয়াই বঢ়াওক।</string>
+    <string name="volume_low_increase">সৰ্বাধিক কৰক</string>
+    <string name="volume_low_keep">বৰ্তমানেই ৰাখক</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">এলাৰ্ম নিৰ্ভৰযোগ্য ৰাখক</string>
+    <string name="battery_sheet_body">আপুনি এইমাত্ৰ এটা এলাৰ্ম ছেট কৰিলে — ই সঁচাকৈয়ে আপোনাক জগাব বুলি নিশ্চিত কৰোঁ আহক। বেটাৰী অব্যাহতি নাথাকিলে Android-এ StationAlarm-ক শুৱাই থ’ব পাৰে আৰু আপোনাৰ এলাৰ্ম পলমকৈ বাজিব পাৰে বা একেবাৰেই নাবাজিব পাৰে।</string>
+    <string name="battery_sheet_open">ছেটিংসমূহ খোলক</string>
+    <string name="battery_sheet_skip">এতিয়া এৰি দিয়ক</string>
+    <string name="battery_sheet_dont_ask_again">পুনৰ নুসুধিব</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm চাওক — অৱস্থান-ভিত্তিক ৰেল/স্থানৰ এলাৰ্ম এপ।\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm শ্বেয়াৰ কৰক</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">এলাৰ্মৰ বাবে ষ্টেচন সন্ধান কৰক…</string>
+    <string name="home_clear">মচক</string>
+    <string name="home_hint_type_more">কমেও 2টা আখৰ লিখক</string>
+    <string name="home_hint_no_stations">কোনো ষ্টেচন পোৱা নগ’ল</string>
+    <string name="home_empty_title">এতিয়ালৈকে কোনো এলাৰ্ম নাই</string>
+    <string name="home_empty_body">ওপৰত এটা ষ্টেচন সন্ধান কৰক, বা মানচিত্ৰত এটা পিন দিয়ক।</string>
+    <string name="home_empty_open_map">মানচিত্ৰ খোলক</string>
+    <string name="home_remove_title">এলাৰ্ম আঁতৰাব নেকি?</string>
+    <string name="home_remove_body_format">ইয়াৰ ফলত %s নিৰীক্ষণ কৰা বন্ধ হ’ব।</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">এলাৰ্ম</string>
+    <string name="card_badge_notify">জাননী</string>
+    <string name="card_badge_ringing">বাজিছে</string>
+    <string name="card_badge_paused">বিৰতিত</string>
+    <string name="card_alerts_within_format">%s ৰ ভিতৰত সতৰ্ক কৰিব</string>
+    <string name="card_last_triggered_format">শেষবাৰ বাজিছিল: %s</string>
+    <string name="card_paused_body">বিৰতিত — পুনৰ আৰম্ভ কৰিবলৈ ছুইচ অন কৰক</string>
+    <string name="card_locating">অৱস্থান বিচাৰি আছে…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">সম্পাদনা কৰক</string>
+    <string name="card_action_map">মানচিত্ৰ</string>
+    <string name="card_action_remove">এলাৰ্ম আঁতৰাওক</string>
+    <string name="card_action_rename">এলাৰ্মৰ নাম সলনি কৰক</string>
+    <string name="card_action_save_name">নাম ছেভ কৰক</string>
+    <string name="card_action_cancel_rename">নাম সলনি বাতিল কৰক</string>
+
+    <!-- Today / Yesterday labels -->
+    <string name="time_today_format">আজি %s</string>
+    <string name="time_yesterday_format">কালি %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">এলাৰ্মৰ নাম</string>
+    <string name="alarm_config_default_name">এলাৰ্ম</string>
+    <string name="alarm_config_section_distance">সতৰ্কীকৰণৰ দূৰত্ব</string>
+    <string name="alarm_config_ring_when_within">এই দূৰত্বৰ ভিতৰত বজাওক</string>
+    <string name="alarm_config_reminder_label">সোঁৱৰাণী টোকা (ঐচ্ছিক)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">এলাৰ্ম বাজিলে সোঁৱৰাণী দেখুৱাওক</string>
+    <string name="alarm_config_reminder_toggle_subtitle">এলাৰ্ম স্ক্ৰীন আৰু জাননীত দেখুওৱা হ’ব।</string>
+    <string name="alarm_config_section_alert_by">এইদৰে সতৰ্ক কৰক</string>
+    <string name="alarm_config_channel_notify">জাননী</string>
+    <string name="alarm_config_channel_vibrate">কম্পন</string>
+    <string name="alarm_config_channel_sound">শব্দ</string>
+    <string name="alarm_config_set">এলাৰ্ম ছেট কৰক</string>
+    <string name="alarm_config_update">এলাৰ্ম আপডেট কৰক</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">স্থান, চিনাকি স্থান, ঠিকনা সন্ধান কৰক…</string>
+    <string name="map_search_clear">মচক</string>
+    <string name="map_search_attribution">LocationIQ.com-ৰ জৰিয়তে সন্ধান</string>
+    <string name="map_my_location">মোৰ অৱস্থান</string>
+    <string name="map_pin_dropped_default">দিয়া পিন</string>
+    <string name="map_pin_loading_address">ঠিকনা লোড হৈ আছে…</string>
+    <string name="map_perimeter">পৰিসীমা</string>
+    <string name="map_set_alarm">এলাৰ্ম ছেট কৰক</string>
+    <string name="map_view_focus_radius_format">সতৰ্কীকৰণ ব্যাসাৰ্ধ: %s কিমি</string>
+    <string name="map_hint_railway_station">ভাৰত · ৰেলৱে ষ্টেচন</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">উঠক!</string>
+    <string name="alarm_screen_arrived_at">আপুনি পালেহি</string>
+    <string name="alarm_screen_dismiss">বন্ধ কৰক</string>
+    <string name="alarm_screen_press_button_hint">বন্ধ কৰিবলৈ ফোনৰ যিকোনো বুটাম টিপক</string>
+    <string name="alarm_screen_default_destination">গন্তব্যস্থান</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ছেটিংসমূহ</string>
+    <string name="settings_distance_unit">দূৰত্বৰ একক</string>
+    <string name="settings_distance_km">কিলোমিটাৰ</string>
+    <string name="settings_distance_miles">মাইল</string>
+    <string name="settings_theme">থিম</string>
+    <string name="settings_theme_system">ছিষ্টেম ডিফল্ট</string>
+    <string name="settings_theme_light">লাইট</string>
+    <string name="settings_theme_dark">ডাৰ্ক</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_language_system">ছিষ্টেম ডিফল্ট</string>
+    <string name="settings_language_more_coming">আৰু অধিক ভাষা সোনকালে আহিব।</string>
+    <string name="settings_alarm_sound">এলাৰ্মৰ শব্দ</string>
+    <string name="settings_alarm_sound_current_format">বৰ্তমান: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ শব্দ উপলব্ধ নহয় — ঠিক কৰিবলৈ পুনৰ বাছনি কৰক।</string>
+    <string name="settings_alarm_sound_change">সলনি কৰক</string>
+    <string name="settings_alarm_sound_reselect">পুনৰ বাছনি কৰক</string>
+    <string name="settings_alarm_sound_reset">ৰিছেট কৰক</string>
+    <string name="settings_alarm_sound_test">এলাৰ্ম পৰীক্ষা কৰক (3 ছেকেণ্ড)</string>
+    <string name="settings_alarm_sound_default_name">ডিফল্ট এলাৰ্ম</string>
+    <string name="settings_alarm_sound_custom_name">কাষ্টম শব্দ</string>
+    <string name="settings_sound_picker_title">এলাৰ্মৰ শব্দ বাছনি কৰক</string>
+    <string name="settings_sound_picker_body">আপোনাৰ এলাৰ্মৰ শব্দৰ বাবে এটা উৎস বাছনি কৰক।</string>
+    <string name="settings_sound_picker_system">ছিষ্টেম ৰিংটোন</string>
+    <string name="settings_sound_picker_file">ফোনৰ ফাইল</string>
+    <string name="settings_sound_picker_select_title">এলাৰ্মৰ শব্দ বাছনি কৰক</string>
+    <string name="settings_audio_routing">অডিঅ’ আউটপুট</string>
+    <string name="settings_ring_speaker_title">হেডফ’ন থাকিলেও স্পীকাৰত বজাওক</string>
+    <string name="settings_ring_speaker_subtitle">তাঁৰযুক্ত বা ব্লুটুথ অডিঅ’ সংযুক্ত থাকিলেও ফোনৰ স্পীকাৰ ডাঙৰকৈ ৰাখক।</string>
+    <string name="settings_escalating_title">লাহে লাহে আৰম্ভ কৰি সম্পূৰ্ণ ভলিউমলৈ বঢ়াওক</string>
+    <string name="settings_escalating_subtitle_format">%d ছেকেণ্ডত লাহে লাহে বাঢ়ে, যাতে আপুনি স্বাভাৱিকভাৱে সাৰ পায়</string>
+    <string name="settings_ramp_duration_format">বাঢ়িবলৈ লোৱা সময়: %d ছেকেণ্ড</string>
+    <string name="settings_ramp_15s">15 ছেকেণ্ড</string>
+    <string name="settings_ramp_60s">60 ছেকেণ্ড</string>
+    <string name="settings_alarm_duration">এলাৰ্মৰ সময়সীমা</string>
+    <string name="settings_alarm_duration_subtitle">নিজে নিজে বন্ধ হোৱাৰ আগতে এলাৰ্ম কিমান সময় বাজিব।</string>
+    <string name="settings_alarm_duration_format">বাজিব: %d মিনিট</string>
+    <string name="settings_alarm_duration_min">1 মিনিট</string>
+    <string name="settings_alarm_duration_max">15 মিনিট</string>
+    <string name="settings_background_running">বেকগ্ৰাউণ্ডত চলা</string>
+    <string name="settings_battery_exemption">বেটাৰী অব্যাহতি</string>
+    <string name="settings_battery_exempt_yes">সীমাবদ্ধতাবিহীন — এলাৰ্ম নিৰ্ভৰযোগ্যভাৱে বাজিব</string>
+    <string name="settings_battery_exempt_no">সীমাবদ্ধ — এলাৰ্ম বাদ পৰিব পাৰে</string>
+    <string name="settings_battery_open">খোলক</string>
+    <string name="settings_debug_logs">ডিবাগ লগ</string>
+    <string name="settings_debug_logs_subtitle">এলাৰ্মৰ সমস্যা নিৰ্ণয় কৰিবলৈ লগ শ্বেয়াৰ কৰক।</string>
+    <string name="settings_debug_logs_app">এপ লগ</string>
+    <string name="settings_debug_logs_gps">GPS লগ</string>
+
+    <!-- About screen -->
+    <string name="about_title">সম্পৰ্কে</string>
+    <string name="about_version_format">সংস্কৰণ %s</string>
+    <string name="about_privacy">গোপনীয়তা নীতি</string>
+    <string name="about_terms">ব্যৱহাৰৰ চৰ্তাৱলী</string>
+    <string name="about_licenses">ওপেন ছ’ৰ্চ লাইচেন্স</string>
+    <string name="about_made_with_love">যাত্ৰীসকলৰ বাবে মৰমেৰে ♥ নিৰ্মিত।</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">%s ৰ বাবে এলাৰ্ম ছেট কৰা হ’ল</string>
+    <string name="snackbar_alarm_updated_format">%s ৰ বাবে এলাৰ্ম আপডেট কৰা হ’ল</string>
+    <string name="snackbar_no_recent_fix">শেহতীয়া অৱস্থান পোৱা নগ’ল — মুকলি ঠাইলৈ গৈ চাওক।</string>
+    <string name="snackbar_couldnt_read_location">আপোনাৰ অৱস্থান জানিব পৰা নগ’ল।</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">সন্ধানৰ সময় শেষ হ’ল — আপোনাৰ সংযোগ পৰীক্ষা কৰক।</string>
+    <string name="error_no_internet">ইণ্টাৰনেট সংযোগ নাই।</string>
+    <string name="error_too_many_requests">অত বেছি অনুৰোধ — অলপ পিছত পুনৰ চেষ্টা কৰক।</string>
+    <string name="error_search_down">সন্ধান সেৱা বন্ধ আছে — অলপ পিছত পুনৰ চেষ্টা কৰক।</string>
+    <string name="error_search_unavailable_format">সন্ধান উপলব্ধ নহয় (%d)।</string>
+    <string name="error_search_unavailable">সন্ধান উপলব্ধ নহয়।</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Station Alarm সেৱা</string>
+    <string name="notif_channel_service_desc">ট্ৰেকিঙৰ স্থিতি দেখুৱায়</string>
+    <string name="notif_channel_alerts">Station Alarm সতৰ্কবাণী</string>
+    <string name="notif_channel_alerts_desc">উচ্চ অগ্ৰাধিকাৰৰ এলাৰ্ম সতৰ্কবাণী</string>
+    <string name="notif_foreground_title">Station Alarm</string>
+    <string name="notif_foreground_stop_all">সকলো বন্ধ কৰক</string>
+    <string name="notif_alert_title_format">ষ্টেচন পালেহি: %s</string>
+    <string name="notif_alert_body_default">আপুনি আপোনাৰ গন্তব্যস্থান পালেহি।</string>
+    <string name="notif_alert_body_reminder_format">সোঁৱৰাণী: %s</string>
+    <string name="notif_alert_dismiss">বন্ধ কৰক</string>
+    <string name="notif_watchdog_title">GPS বিচাৰি আছে…</string>
+    <string name="notif_watchdog_body_format">ট্ৰেকিং চলি আছে — শেষৰ অৱস্থান %d মিনিট আগতে পোৱা হৈছিল।</string>
+    <string name="notif_watchdog_default_body">ট্ৰেকিং চলি আছে — অৱস্থান পোৱাৰ লগে লগে পুনৰ আৰম্ভ হ’ব।</string>
+    <string name="notif_watchdog_location_off_title">অৱস্থান বন্ধ আছে</string>
+    <string name="notif_watchdog_location_off_body">অৱস্থান অন কৰিবলৈ টেপ কৰক — তেতিয়ালৈকে এলাৰ্ম বিৰতিত থাকিব।</string>
+    <string name="notif_audio_failure_title">এলাৰ্ম নীৰৱে বাজিল</string>
+    <string name="notif_audio_failure_body_format">%s সময়ত অডিঅ’ ছিষ্টেমত ত্ৰুটি — কেৱল কম্পন।</string>
+    <string name="notif_boot_restart_title">ৰিষ্টাৰ্ট আৱশ্যক</string>
+    <string name="notif_boot_restart_body">আপোনাৰ এলাৰ্মবোৰ পুনৰ সক্ৰিয় কৰিবলৈ StationAlarm খোলক।</string>
+    <string name="notif_nearest_format">ওচৰৰ ষ্টেচন: %1$s — %2$s কিমি</string>
+    <string name="notif_monitoring_count_format">%dটা ষ্টেচন নিৰীক্ষণ কৰি আছে…</string>
+    <string name="notif_monitoring_default">ষ্টেচন নিৰীক্ষণ কৰি আছে…</string>
+    <string name="notif_alarm_ringing_count_format">এলাৰ্ম বাজি আছে — %dটা ষ্টেচন পালেহি</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">আপডেট আৱশ্যক</string>
+    <string name="force_update_body">এলাৰ্মবোৰ নিৰ্ভৰযোগ্যভাৱে কাম কৰি থাকিবলৈ StationAlarm-ৰ নতুন সংস্কৰণ লাগিব। অব্যাহত ৰাখিবলৈ অনুগ্ৰহ কৰি আপডেট কৰক।</string>
+    <string name="force_update_button">এতিয়া আপডেট কৰক</string>
+    <string name="maintenance_default_body">সেৱা সাময়িকভাৱে উপলব্ধ নহয়। আমি ইয়াক ঠিক কৰি আছোঁ।</string>
+</resources>

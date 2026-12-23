@@ -12,7 +12,7 @@ It solves a critical anxiety for travelers: sleeping through their destination. 
 *   **Smart Battery Gearbox:** Dynamically shifts GPS polling intervals based on your distance to the destination (from 10-minute polling at >100km away down to 5 seconds near the station) to achieve near-zero battery drain on 15+ hour journeys.
 *   **Indestructible Background Tracking:** Employs extreme redundancy to ensure the app stays alive. If killed by an aggressive OS battery saver, crossing hardware geofences will physically resurrect the app.
 *   **Safety-First Audio Routing:** Dual-route audio plays alarms through both the device speaker and connected headphones/Bluetooth devices simultaneously. Automatically rebuilds routes if Bluetooth disconnects mid-alarm. Features escalating volume (5% to 100%) and customizable alarm durations.
-*   **Comprehensive Localization:** Fully localized into 21 languages with a seamless in-app locale picker for a global audience.
+*   **Comprehensive Localization:** English plus 68 translations (69 languages, including right-to-left Arabic, Hebrew, Persian and Urdu), an in-app language picker and Android 13+ per-app language support. A CI test keeps every language complete and well-formed. See [docs/LOCALIZATION.md](docs/LOCALIZATION.md) for the language list, the review status of each translation and how to add a language.
 *   **Premium "Glass" UI:** Built with 100% Jetpack Compose Material 3 featuring real-time distance updates, dynamic animated proximity bars, and live GPS telemetry on top of `osmdroid` offline-capable maps.
 
 ---

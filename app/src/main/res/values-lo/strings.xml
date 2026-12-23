@@ -1,0 +1,221 @@
+<resources>
+    <!-- Lao (lo) — machine translation, pending native-speaker review -->
+
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">ຍົກເລີກ</string>
+    <string name="common_remove">ລຶບອອກ</string>
+    <string name="common_back">ກັບຄືນ</string>
+    <string name="common_open_settings">ເປີດການຕັ້ງຄ່າ</string>
+    <string name="common_not_now">ບໍ່ແມ່ນຕອນນີ້</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">ໂມງປຸກ</string>
+    <string name="tab_map">ແຜນທີ່</string>
+    <string name="nav_menu">ເມນູ</string>
+    <string name="nav_settings">ການຕັ້ງຄ່າ</string>
+    <string name="nav_about">ກ່ຽວກັບ</string>
+    <string name="nav_rate_us">ໃຫ້ຄະແນນພວກເຮົາ</string>
+    <string name="nav_share_app">ແບ່ງປັນແອັບ</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">ຕ້ອງການສິດເຂົ້າເຖິງສະຖານທີ່</string>
+    <string name="permission_location_body">StationAlarm ຕ້ອງການສິດເຂົ້າເຖິງສະຖານທີ່ແບບ “ອະນຸຍາດຕະຫຼອດເວລາ” ເພື່ອປຸກທ່ານ ແລະ ໃຫ້ໂມງປຸກດັງເມື່ອທ່ານໃກ້ຮອດຈຸດໝາຍປາຍທາງ ເຖິງແມ່ນວ່າແອັບຈະປິດຢູ່ ຫຼື ໂທລະສັບຖືກລັອກຢູ່ກໍຕາມ.</string>
+    <string name="permission_location_steps">• ແຕະ “ການຕັ້ງຄ່າ” ຂ້າງລຸ່ມນີ້\n• ແຕະ “ການອະນຸຍາດ”\n• ເລືອກ “ສະຖານທີ່”\n• ເລືອກ “ອະນຸຍາດຕະຫຼອດເວລາ”</string>
+    <string name="permission_notifications_title">ເປີດໃຊ້ການແຈ້ງເຕືອນ</string>
+    <string name="permission_notifications_body">StationAlarm ຕ້ອງການສິດການແຈ້ງເຕືອນເພື່ອສະແດງໂມງປຸກເມື່ອໂທລະສັບຖືກລັອກ. ຖ້າບໍ່ມີສິດນີ້ ໂມງປຸກອາດເຮັດວຽກຢູ່ພື້ນຫຼັງແບບບໍ່ມີສຽງ ແລະ ທ່ານອາດພາດຈຸດຈອດທີ່ທ່ານຈະລົງ.</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS ຖືກປິດຢູ່</string>
+    <string name="gps_disabled_body">ກະລຸນາອະນຸຍາດໃຫ້ StationAlarm ເປີດບໍລິການສະຖານທີ່ ເພື່ອການຕິດຕາມທີ່ຖືກຕ້ອງ.</string>
+    <string name="gps_disabled_turn_on">ເປີດ GPS</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">ສຽງໂມງປຸກຕ່ຳ</string>
+    <string name="volume_low_body">ສຽງໂມງປຸກຂອງທ່ານຕ່ຳກວ່າ 50%. ເພີ່ມສຽງດຽວນີ້ ເພື່ອໃຫ້ໂມງປຸກປຸກທ່ານຕື່ນໄດ້ແນ່ນອນ.</string>
+    <string name="volume_low_increase">ເພີ່ມເປັນສູງສຸດ</string>
+    <string name="volume_low_keep">ຮັກສາຄືເກົ່າ</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">ເຮັດໃຫ້ໂມງປຸກເຮັດວຽກໄດ້ແນ່ນອນ</string>
+    <string name="battery_sheet_body">ທ່ານຫາກໍຕັ້ງໂມງປຸກແລ້ວ — ມາກວດໃຫ້ແນ່ໃຈວ່າມັນຈະປຸກທ່ານຕື່ນແທ້. ຖ້າບໍ່ໄດ້ຕັ້ງແບັດເຕີຣີເປັນ “ບໍ່ຈຳກັດ” Android ອາດສັ່ງໃຫ້ StationAlarm ຢຸດເຮັດວຽກ ແລະ ໂມງປຸກອາດດັງຊ້າ ຫຼື ບໍ່ດັງເລີຍ.</string>
+    <string name="battery_sheet_open">ເປີດການຕັ້ງຄ່າ</string>
+    <string name="battery_sheet_skip">ຂ້າມກ່ອນ</string>
+    <string name="battery_sheet_dont_ask_again">ຢ່າຖາມອີກ</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">ລອງໃຊ້ StationAlarm — ແອັບໂມງປຸກຕາມສະຖານທີ່ສຳລັບລົດໄຟ ຫຼື ສະຖານທີ່ຕ່າງໆ.\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">ແບ່ງປັນ StationAlarm</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">ຄົ້ນຫາສະຖານີເພື່ອເພີ່ມໂມງປຸກ…</string>
+    <string name="home_clear">ລ້າງ</string>
+    <string name="home_hint_type_more">ພິມຢ່າງໜ້ອຍ 2 ຕົວອັກສອນ</string>
+    <string name="home_hint_no_stations">ບໍ່ພົບສະຖານີ</string>
+    <string name="home_empty_title">ຍັງບໍ່ມີໂມງປຸກ</string>
+    <string name="home_empty_body">ຄົ້ນຫາສະຖານີຢູ່ດ້ານເທິງ ຫຼື ປັກໝຸດໃນແຜນທີ່.</string>
+    <string name="home_empty_open_map">ເປີດແຜນທີ່</string>
+    <string name="home_remove_title">ລຶບໂມງປຸກນີ້ບໍ?</string>
+    <string name="home_remove_body_format">ຈະຢຸດການຕິດຕາມ %s.</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">ໂມງປຸກ</string>
+    <string name="card_badge_notify">ແຈ້ງເຕືອນ</string>
+    <string name="card_badge_ringing">ກຳລັງດັງ</string>
+    <string name="card_badge_paused">ຢຸດຊົ່ວຄາວ</string>
+    <string name="card_alerts_within_format">ເຕືອນໃນໄລຍະ %s</string>
+    <string name="card_last_triggered_format">ເຕືອນຄັ້ງຫຼ້າສຸດ: %s</string>
+    <string name="card_paused_body">ຢຸດຊົ່ວຄາວ — ເປີດສະວິດເພື່ອສືບຕໍ່</string>
+    <string name="card_locating">ກຳລັງຊອກຫາຕຳແໜ່ງ…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">ແກ້ໄຂ</string>
+    <string name="card_action_map">ແຜນທີ່</string>
+    <string name="card_action_remove">ລຶບໂມງປຸກ</string>
+    <string name="card_action_rename">ປ່ຽນຊື່ໂມງປຸກ</string>
+    <string name="card_action_save_name">ບັນທຶກຊື່</string>
+    <string name="card_action_cancel_rename">ຍົກເລີກການປ່ຽນຊື່</string>
+
+    <string name="time_today_format">ມື້ນີ້ %s</string>
+    <string name="time_yesterday_format">ມື້ວານນີ້ %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">ຊື່ໂມງປຸກ</string>
+    <string name="alarm_config_default_name">ໂມງປຸກ</string>
+    <string name="alarm_config_section_distance">ໄລຍະຫ່າງການແຈ້ງເຕືອນ</string>
+    <string name="alarm_config_ring_when_within">ໃຫ້ດັງເມື່ອຢູ່ໃນໄລຍະ</string>
+    <string name="alarm_config_reminder_label">ບັນທຶກເຕືອນຄວາມຈຳ (ບໍ່ບັງຄັບ)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">ສະແດງບັນທຶກເຕືອນເມື່ອໂມງປຸກດັງ</string>
+    <string name="alarm_config_reminder_toggle_subtitle">ສະແດງໃນໜ້າຈໍໂມງປຸກ ແລະ ການແຈ້ງເຕືອນ.</string>
+    <string name="alarm_config_section_alert_by">ແຈ້ງເຕືອນດ້ວຍ</string>
+    <string name="alarm_config_channel_notify">ແຈ້ງເຕືອນ</string>
+    <string name="alarm_config_channel_vibrate">ສັ່ນ</string>
+    <string name="alarm_config_channel_sound">ສຽງ</string>
+    <string name="alarm_config_set">ຕັ້ງໂມງປຸກ</string>
+    <string name="alarm_config_update">ອັບເດດໂມງປຸກ</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">ຄົ້ນຫາສະຖານທີ່, ຈຸດສຳຄັນ, ທີ່ຢູ່…</string>
+    <string name="map_search_clear">ລ້າງ</string>
+    <string name="map_search_attribution">ຄົ້ນຫາໂດຍ LocationIQ.com</string>
+    <string name="map_my_location">ຕຳແໜ່ງຂອງຂ້ອຍ</string>
+    <string name="map_pin_dropped_default">ໝຸດທີ່ປັກໄວ້</string>
+    <string name="map_pin_loading_address">ກຳລັງໂຫຼດທີ່ຢູ່...</string>
+    <string name="map_perimeter">ຂອບເຂດ</string>
+    <string name="map_set_alarm">ຕັ້ງໂມງປຸກ</string>
+    <string name="map_view_focus_radius_format">ລັດສະໝີການແຈ້ງເຕືອນ: %s ກມ</string>
+    <string name="map_hint_railway_station">ອິນເດຍ · ສະຖານີລົດໄຟ</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">ຕື່ນໄດ້ແລ້ວ!</string>
+    <string name="alarm_screen_arrived_at">ມາຮອດແລ້ວ</string>
+    <string name="alarm_screen_dismiss">ປິດ</string>
+    <string name="alarm_screen_press_button_hint">ກົດປຸ່ມໃດກໍໄດ້ທີ່ຕົວເຄື່ອງເພື່ອປິດ</string>
+    <string name="alarm_screen_default_destination">ຈຸດໝາຍປາຍທາງ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ການຕັ້ງຄ່າ</string>
+    <string name="settings_distance_unit">ຫົວໜ່ວຍໄລຍະທາງ</string>
+    <string name="settings_distance_km">ກິໂລແມັດ</string>
+    <string name="settings_distance_miles">ໄມລ໌</string>
+    <string name="settings_theme">ຮູບແບບສີສັນ</string>
+    <string name="settings_theme_system">ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ</string>
+    <string name="settings_theme_light">ສະຫວ່າງ</string>
+    <string name="settings_theme_dark">ມືດ</string>
+    <string name="settings_language">ພາສາ</string>
+    <string name="settings_language_system">ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ</string>
+    <string name="settings_language_more_coming">ຈະມີພາສາເພີ່ມເຕີມໃນໄວໆນີ້.</string>
+    <string name="settings_alarm_sound">ສຽງໂມງປຸກ</string>
+    <string name="settings_alarm_sound_current_format">ປັດຈຸບັນ: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ ບໍ່ສາມາດໃຊ້ສຽງໄດ້ — ເລືອກໃໝ່ເພື່ອແກ້ໄຂ.</string>
+    <string name="settings_alarm_sound_change">ປ່ຽນ</string>
+    <string name="settings_alarm_sound_reselect">ເລືອກໃໝ່</string>
+    <string name="settings_alarm_sound_reset">ຕັ້ງຄືນໃໝ່</string>
+    <string name="settings_alarm_sound_test">ທົດສອບໂມງປຸກ (3 ວິ)</string>
+    <string name="settings_alarm_sound_default_name">ໂມງປຸກເລີ່ມຕົ້ນ</string>
+    <string name="settings_alarm_sound_custom_name">ສຽງກຳນົດເອງ</string>
+    <string name="settings_sound_picker_title">ເລືອກສຽງໂມງປຸກ</string>
+    <string name="settings_sound_picker_body">ເລືອກແຫຼ່ງທີ່ມາຂອງສຽງໂມງປຸກຂອງທ່ານ.</string>
+    <string name="settings_sound_picker_system">ສຽງຣິງໂທນຂອງລະບົບ</string>
+    <string name="settings_sound_picker_file">ໄຟລ໌ໃນເຄື່ອງ</string>
+    <string name="settings_sound_picker_select_title">ເລືອກສຽງໂມງປຸກ</string>
+    <string name="settings_audio_routing">ການສົ່ງສຽງອອກ</string>
+    <string name="settings_ring_speaker_title">ໃຫ້ລຳໂພງດັງ ເຖິງແມ່ນຕໍ່ຫູຟັງຢູ່</string>
+    <string name="settings_ring_speaker_subtitle">ຮັກສາສຽງລຳໂພງຂອງໂທລະສັບໃຫ້ດັງ ເມື່ອເຊື່ອມຕໍ່ສຽງແບບມີສາຍ ຫຼື Bluetooth.</string>
+    <string name="settings_escalating_title">ເລີ່ມຄ່ອຍໆ ແລ້ວດັງຂຶ້ນເຕັມທີ່</string>
+    <string name="settings_escalating_subtitle_format">ຄ່ອຍໆເພີ່ມສຽງຂຶ້ນໃນ %d ວິ ເພື່ອໃຫ້ທ່ານຕື່ນຢ່າງເປັນທຳມະຊາດ</string>
+    <string name="settings_ramp_duration_format">ໄລຍະເວລາເພີ່ມສຽງ: %d ວິ</string>
+    <string name="settings_ramp_15s">15 ວິ</string>
+    <string name="settings_ramp_60s">60 ວິ</string>
+    <string name="settings_alarm_duration">ໄລຍະເວລາໂມງປຸກ</string>
+    <string name="settings_alarm_duration_subtitle">ໂມງປຸກດັງດົນເທົ່າໃດກ່ອນຢຸດອັດຕະໂນມັດ.</string>
+    <string name="settings_alarm_duration_format">ດັງເປັນເວລາ: %d ນາທີ</string>
+    <string name="settings_alarm_duration_min">1 ນາທີ</string>
+    <string name="settings_alarm_duration_max">15 ນາທີ</string>
+    <string name="settings_background_running">ການເຮັດວຽກຢູ່ພື້ນຫຼັງ</string>
+    <string name="settings_battery_exemption">ການຍົກເວັ້ນແບັດເຕີຣີ</string>
+    <string name="settings_battery_exempt_yes">ບໍ່ຈຳກັດ — ໂມງປຸກຈະດັງໄດ້ແນ່ນອນ</string>
+    <string name="settings_battery_exempt_no">ຈຳກັດ — ໂມງປຸກອາດບໍ່ດັງ</string>
+    <string name="settings_battery_open">ເປີດ</string>
+    <string name="settings_debug_logs">ບັນທຶກການແກ້ໄຂບັນຫາ</string>
+    <string name="settings_debug_logs_subtitle">ແບ່ງປັນບັນທຶກເພື່ອກວດຫາບັນຫາຂອງໂມງປຸກ.</string>
+    <string name="settings_debug_logs_app">ບັນທຶກແອັບ</string>
+    <string name="settings_debug_logs_gps">ບັນທຶກ GPS</string>
+
+    <!-- About screen -->
+    <string name="about_title">ກ່ຽວກັບ</string>
+    <string name="about_version_format">ເວີຊັນ %s</string>
+    <string name="about_privacy">ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</string>
+    <string name="about_terms">ເງື່ອນໄຂການນຳໃຊ້</string>
+    <string name="about_licenses">ໃບອະນຸຍາດໂອເພນຊອດ</string>
+    <string name="about_made_with_love">ສ້າງດ້ວຍ ♥ ເພື່ອນັກເດີນທາງ.</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">ຕັ້ງໂມງປຸກສຳລັບ %s ແລ້ວ</string>
+    <string name="snackbar_alarm_updated_format">ອັບເດດໂມງປຸກສຳລັບ %s ແລ້ວ</string>
+    <string name="snackbar_no_recent_fix">ບໍ່ມີຕຳແໜ່ງຫຼ້າສຸດ — ລອງຍ້າຍໄປບ່ອນເປີດໂລ່ງ.</string>
+    <string name="snackbar_couldnt_read_location">ບໍ່ສາມາດອ່ານຕຳແໜ່ງຂອງທ່ານໄດ້.</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">ການຄົ້ນຫາໝົດເວລາ — ກວດສອບການເຊື່ອມຕໍ່ຂອງທ່ານ.</string>
+    <string name="error_no_internet">ບໍ່ມີການເຊື່ອມຕໍ່ອິນເຕີເນັດ.</string>
+    <string name="error_too_many_requests">ມີການຮ້ອງຂໍຫຼາຍເກີນໄປ — ລອງໃໝ່ອີກຄັ້ງໃນອີກບຶດໜຶ່ງ.</string>
+    <string name="error_search_down">ບໍລິການຄົ້ນຫາບໍ່ເຮັດວຽກ — ລອງໃໝ່ອີກຄັ້ງໃນໄວໆນີ້.</string>
+    <string name="error_search_unavailable_format">ບໍ່ສາມາດຄົ້ນຫາໄດ້ (%d).</string>
+    <string name="error_search_unavailable">ບໍ່ສາມາດຄົ້ນຫາໄດ້.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">ບໍລິການໂມງປຸກສະຖານີ</string>
+    <string name="notif_channel_service_desc">ສະແດງສະຖານະການຕິດຕາມ</string>
+    <string name="notif_channel_alerts">ການແຈ້ງເຕືອນໂມງປຸກສະຖານີ</string>
+    <string name="notif_channel_alerts_desc">ການແຈ້ງເຕືອນໂມງປຸກທີ່ມີຄວາມສຳຄັນສູງ</string>
+    <string name="notif_foreground_title">ໂມງປຸກສະຖານີ</string>
+    <string name="notif_foreground_stop_all">ຢຸດທັງໝົດ</string>
+    <string name="notif_alert_title_format">ຮອດສະຖານີແລ້ວ: %s</string>
+    <string name="notif_alert_body_default">ທ່ານມາຮອດຈຸດໝາຍປາຍທາງແລ້ວ.</string>
+    <string name="notif_alert_body_reminder_format">ບັນທຶກເຕືອນ: %s</string>
+    <string name="notif_alert_dismiss">ປິດ</string>
+    <string name="notif_watchdog_title">ກຳລັງຄົ້ນຫາ GPS…</string>
+    <string name="notif_watchdog_body_format">ຍັງຕິດຕາມຢູ່ — ໄດ້ຕຳແໜ່ງຫຼ້າສຸດເມື່ອ %d ນາທີກ່ອນ.</string>
+    <string name="notif_watchdog_default_body">ຍັງຕິດຕາມຢູ່ — ຈະເຮັດວຽກຕໍ່ເມື່ອໄດ້ຕຳແໜ່ງອີກ.</string>
+    <string name="notif_watchdog_location_off_title">ສະຖານທີ່ຖືກປິດຢູ່</string>
+    <string name="notif_watchdog_location_off_body">ແຕະເພື່ອເປີດສະຖານທີ່ — ໂມງປຸກຢຸດຊົ່ວຄາວຈົນກວ່າຈະເປີດ.</string>
+    <string name="notif_audio_failure_title">ໂມງປຸກດັງໂດຍບໍ່ມີສຽງ</string>
+    <string name="notif_audio_failure_body_format">ລະບົບສຽງຜິດພາດເວລາ %s — ມີແຕ່ການສັ່ນ.</string>
+    <string name="notif_boot_restart_title">ຕ້ອງເລີ່ມໃໝ່</string>
+    <string name="notif_boot_restart_body">ເປີດ StationAlarm ເພື່ອຕັ້ງໂມງປຸກຂອງທ່ານໃໝ່.</string>
+    <string name="notif_nearest_format">ສະຖານີທີ່ໃກ້ທີ່ສຸດ: %1$s — %2$s ກມ</string>
+    <string name="notif_monitoring_count_format">ກຳລັງຕິດຕາມ %d ສະຖານີ...</string>
+    <string name="notif_monitoring_default">ກຳລັງຕິດຕາມສະຖານີ...</string>
+    <string name="notif_alarm_ringing_count_format">ໂມງປຸກກຳລັງດັງ — ຮອດ %d ສະຖານີແລ້ວ</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">ຕ້ອງອັບເດດ</string>
+    <string name="force_update_body">ຕ້ອງໃຊ້ StationAlarm ເວີຊັນໃໝ່ກວ່າ ເພື່ອໃຫ້ໂມງປຸກເຮັດວຽກໄດ້ຢ່າງໜ້າເຊື່ອຖື. ກະລຸນາອັບເດດເພື່ອສືບຕໍ່.</string>
+    <string name="force_update_button">ອັບເດດດຽວນີ້</string>
+    <string name="maintenance_default_body">ບໍລິການບໍ່ສາມາດໃຊ້ໄດ້ຊົ່ວຄາວ. ພວກເຮົາກຳລັງແກ້ໄຂຢູ່.</string>
+</resources>

@@ -1,0 +1,221 @@
+<resources>
+    <!-- Punjabi (pa) — machine translation, pending native-speaker review -->
+    <string name="app_name">StationAlarm</string>
+
+    <!-- Common -->
+    <string name="common_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="common_remove">ਹਟਾਓ</string>
+    <string name="common_back">ਪਿੱਛੇ</string>
+    <string name="common_open_settings">ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
+    <string name="common_not_now">ਹੁਣੇ ਨਹੀਂ</string>
+
+    <!-- Tabs / navigation -->
+    <string name="tab_alarms">ਅਲਾਰਮ</string>
+    <string name="tab_map">ਨਕਸ਼ਾ</string>
+    <string name="nav_menu">ਮੀਨੂ</string>
+    <string name="nav_settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="nav_about">ਬਾਰੇ</string>
+    <string name="nav_rate_us">ਸਾਨੂੰ ਰੇਟ ਕਰੋ</string>
+    <string name="nav_share_app">ਐਪ ਸਾਂਝੀ ਕਰੋ</string>
+    <string name="nav_drawer_app_version_format">v%s</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_location_title">ਟਿਕਾਣੇ ਦੀ ਪਹੁੰਚ ਲੋੜੀਂਦੀ ਹੈ</string>
+    <string name="permission_location_body">ਐਪ ਬੰਦ ਹੋਵੇ ਜਾਂ ਫ਼ੋਨ ਲਾਕ ਹੋਵੇ, ਫਿਰ ਵੀ ਤੁਹਾਡੀ ਮੰਜ਼ਿਲ ਦੇ ਨੇੜੇ ਪਹੁੰਚਦੇ ਹੀ ਤੁਹਾਨੂੰ ਜਗਾਉਣ ਅਤੇ ਅਲਾਰਮ ਵਜਾਉਣ ਲਈ StationAlarm ਨੂੰ ‘ਹਰ ਸਮੇਂ ਇਜਾਜ਼ਤ ਦਿਓ’ ਵਾਲੀ ਟਿਕਾਣਾ ਪਹੁੰਚ ਚਾਹੀਦੀ ਹੈ।</string>
+    <string name="permission_location_steps">• ਹੇਠਾਂ ਦਿੱਤੀ ‘ਸੈਟਿੰਗਾਂ’ ਨੂੰ ਟੈਪ ਕਰੋ\n• ‘ਇਜਾਜ਼ਤਾਂ’ ਨੂੰ ਟੈਪ ਕਰੋ\n• ‘ਟਿਕਾਣਾ’ ਚੁਣੋ\n• ‘ਹਰ ਸਮੇਂ ਇਜਾਜ਼ਤ ਦਿਓ’ ਚੁਣੋ</string>
+    <string name="permission_notifications_title">ਸੂਚਨਾਵਾਂ ਚਾਲੂ ਕਰੋ</string>
+    <string name="permission_notifications_body">ਫ਼ੋਨ ਲਾਕ ਹੋਣ ਦੌਰਾਨ ਅਲਾਰਮ ਦਿਖਾਉਣ ਲਈ StationAlarm ਨੂੰ ਸੂਚਨਾ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ। ਇਸ ਤੋਂ ਬਿਨਾਂ ਅਲਾਰਮ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੁੱਪਚਾਪ ਵੱਜ ਸਕਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡਾ ਉਤਰਨ ਵਾਲਾ ਸਟੇਸ਼ਨ ਨਿਕਲ ਸਕਦਾ ਹੈ।</string>
+
+    <!-- GPS dialog -->
+    <string name="gps_disabled_title">GPS ਬੰਦ ਹੈ</string>
+    <string name="gps_disabled_body">ਸਹੀ ਟਰੈਕਿੰਗ ਲਈ StationAlarm ਨੂੰ ਟਿਕਾਣਾ ਸੇਵਾਵਾਂ ਚਾਲੂ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
+    <string name="gps_disabled_turn_on">GPS ਚਾਲੂ ਕਰੋ</string>
+
+    <!-- Volume warning -->
+    <string name="volume_low_title">ਅਲਾਰਮ ਵੌਲਿਊਮ ਘੱਟ ਹੈ</string>
+    <string name="volume_low_body">ਤੁਹਾਡਾ ਅਲਾਰਮ ਵੌਲਿਊਮ 50% ਤੋਂ ਘੱਟ ਹੈ। ਇਸਨੂੰ ਹੁਣੇ ਵਧਾਓ ਤਾਂ ਜੋ ਅਲਾਰਮ ਤੁਹਾਨੂੰ ਜ਼ਰੂਰ ਜਗਾਏ।</string>
+    <string name="volume_low_increase">ਵੱਧ ਤੋਂ ਵੱਧ ਕਰੋ</string>
+    <string name="volume_low_keep">ਮੌਜੂਦਾ ਰਹਿਣ ਦਿਓ</string>
+
+    <!-- Battery optimization sheet -->
+    <string name="battery_sheet_title">ਅਲਾਰਮ ਭਰੋਸੇਯੋਗ ਰੱਖੋ</string>
+    <string name="battery_sheet_body">ਤੁਸੀਂ ਹੁਣੇ ਅਲਾਰਮ ਸੈੱਟ ਕੀਤਾ ਹੈ — ਆਓ ਯਕੀਨੀ ਬਣਾਈਏ ਕਿ ਇਹ ਸੱਚਮੁੱਚ ਤੁਹਾਨੂੰ ਜਗਾਏ। ਬੈਟਰੀ ਛੋਟ ਤੋਂ ਬਿਨਾਂ, Android StationAlarm ਨੂੰ ਸਲੀਪ ਮੋਡ ਵਿੱਚ ਪਾ ਸਕਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡਾ ਅਲਾਰਮ ਦੇਰ ਨਾਲ ਵੱਜ ਸਕਦਾ ਹੈ ਜਾਂ ਬਿਲਕੁਲ ਨਾ ਵੱਜੇ।</string>
+    <string name="battery_sheet_open">ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
+    <string name="battery_sheet_skip">ਹੁਣੇ ਛੱਡੋ</string>
+    <string name="battery_sheet_dont_ask_again">ਦੁਬਾਰਾ ਨਾ ਪੁੱਛੋ</string>
+
+    <!-- Share app -->
+    <string name="share_app_subject">StationAlarm</string>
+    <string name="share_app_text_format">StationAlarm ਦੇਖੋ — ਟਿਕਾਣਾ-ਆਧਾਰਿਤ ਰੇਲ/ਥਾਂ ਅਲਾਰਮ ਐਪ।\nhttps://play.google.com/store/apps/details?id=%s</string>
+    <string name="share_app_chooser_title">StationAlarm ਸਾਂਝਾ ਕਰੋ</string>
+
+    <!-- Home / Alarms tab -->
+    <string name="home_search_placeholder">ਅਲਾਰਮ ਲਈ ਸਟੇਸ਼ਨ ਖੋਜੋ…</string>
+    <string name="home_clear">ਕਲੀਅਰ ਕਰੋ</string>
+    <string name="home_hint_type_more">ਘੱਟੋ-ਘੱਟ 2 ਅੱਖਰ ਟਾਈਪ ਕਰੋ</string>
+    <string name="home_hint_no_stations">ਕੋਈ ਸਟੇਸ਼ਨ ਨਹੀਂ ਮਿਲਿਆ</string>
+    <string name="home_empty_title">ਹਾਲੇ ਕੋਈ ਅਲਾਰਮ ਨਹੀਂ</string>
+    <string name="home_empty_body">ਉੱਪਰ ਸਟੇਸ਼ਨ ਖੋਜੋ, ਜਾਂ ਨਕਸ਼ੇ ਉੱਤੇ ਪਿੰਨ ਲਗਾਓ।</string>
+    <string name="home_empty_open_map">ਨਕਸ਼ਾ ਖੋਲ੍ਹੋ</string>
+    <string name="home_remove_title">ਅਲਾਰਮ ਹਟਾਉਣਾ ਹੈ?</string>
+    <string name="home_remove_body_format">ਇਸ ਨਾਲ %s ਦੀ ਨਿਗਰਾਨੀ ਬੰਦ ਹੋ ਜਾਵੇਗੀ।</string>
+
+    <!-- Station card -->
+    <string name="card_badge_alarm">ਅਲਾਰਮ</string>
+    <string name="card_badge_notify">ਸੂਚਨਾ</string>
+    <string name="card_badge_ringing">ਵੱਜ ਰਿਹਾ ਹੈ</string>
+    <string name="card_badge_paused">ਰੋਕਿਆ ਹੋਇਆ</string>
+    <string name="card_alerts_within_format">%s ਦੇ ਅੰਦਰ ਚੇਤਾਵਨੀ</string>
+    <string name="card_last_triggered_format">ਆਖ਼ਰੀ ਵਾਰ ਵੱਜਿਆ: %s</string>
+    <string name="card_paused_body">ਰੋਕਿਆ ਹੋਇਆ — ਮੁੜ ਚਾਲੂ ਕਰਨ ਲਈ ਸਵਿੱਚ ਚਾਲੂ ਕਰੋ</string>
+    <string name="card_locating">ਟਿਕਾਣਾ ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="card_reminder_format">“%s”</string>
+    <string name="card_action_edit">ਸੰਪਾਦਨ ਕਰੋ</string>
+    <string name="card_action_map">ਨਕਸ਼ਾ</string>
+    <string name="card_action_remove">ਅਲਾਰਮ ਹਟਾਓ</string>
+    <string name="card_action_rename">ਅਲਾਰਮ ਦਾ ਨਾਮ ਬਦਲੋ</string>
+    <string name="card_action_save_name">ਨਾਮ ਸੁਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="card_action_cancel_rename">ਨਾਮ ਬਦਲਣਾ ਰੱਦ ਕਰੋ</string>
+
+    <!-- Today / Yesterday labels -->
+    <string name="time_today_format">ਅੱਜ %s</string>
+    <string name="time_yesterday_format">ਕੱਲ੍ਹ %s</string>
+
+    <!-- Alarm config bottom sheet -->
+    <string name="alarm_config_name_label">ਅਲਾਰਮ ਦਾ ਨਾਮ</string>
+    <string name="alarm_config_default_name">ਅਲਾਰਮ</string>
+    <string name="alarm_config_section_distance">ਚੇਤਾਵਨੀ ਦੂਰੀ</string>
+    <string name="alarm_config_ring_when_within">ਇਸ ਦੂਰੀ ਦੇ ਅੰਦਰ ਵਜਾਓ</string>
+    <string name="alarm_config_reminder_label">ਰਿਮਾਈਂਡਰ ਨੋਟ (ਵਿਕਲਪਿਕ)</string>
+    <string name="alarm_config_reminder_counter_format">%1$d / %2$d</string>
+    <string name="alarm_config_reminder_toggle_title">ਅਲਾਰਮ ਵੱਜਣ ਵੇਲੇ ਰਿਮਾਈਂਡਰ ਦਿਖਾਓ</string>
+    <string name="alarm_config_reminder_toggle_subtitle">ਅਲਾਰਮ ਸਕ੍ਰੀਨ ਅਤੇ ਸੂਚਨਾ ਵਿੱਚ ਦਿਖਾਇਆ ਜਾਵੇਗਾ।</string>
+    <string name="alarm_config_section_alert_by">ਇਸ ਤਰੀਕੇ ਨਾਲ ਸੁਚੇਤ ਕਰੋ</string>
+    <string name="alarm_config_channel_notify">ਸੂਚਨਾ</string>
+    <string name="alarm_config_channel_vibrate">ਵਾਈਬ੍ਰੇਟ</string>
+    <string name="alarm_config_channel_sound">ਆਵਾਜ਼</string>
+    <string name="alarm_config_set">ਅਲਾਰਮ ਸੈੱਟ ਕਰੋ</string>
+    <string name="alarm_config_update">ਅਲਾਰਮ ਅੱਪਡੇਟ ਕਰੋ</string>
+
+    <!-- Map search -->
+    <string name="map_search_placeholder">ਥਾਂ, ਲੈਂਡਮਾਰਕ, ਪਤਾ ਖੋਜੋ…</string>
+    <string name="map_search_clear">ਕਲੀਅਰ ਕਰੋ</string>
+    <string name="map_search_attribution">LocationIQ.com ਵੱਲੋਂ ਖੋਜ</string>
+    <string name="map_my_location">ਮੇਰਾ ਟਿਕਾਣਾ</string>
+    <string name="map_pin_dropped_default">ਲਗਾਇਆ ਪਿੰਨ</string>
+    <string name="map_pin_loading_address">ਪਤਾ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…</string>
+    <string name="map_perimeter">ਘੇਰਾ</string>
+    <string name="map_set_alarm">ਅਲਾਰਮ ਸੈੱਟ ਕਰੋ</string>
+    <string name="map_view_focus_radius_format">ਚੇਤਾਵਨੀ ਦਾ ਘੇਰਾ: %s ਕਿ.ਮੀ.</string>
+    <string name="map_hint_railway_station">ਭਾਰਤ · ਰੇਲਵੇ ਸਟੇਸ਼ਨ</string>
+
+    <!-- Alarm screen -->
+    <string name="alarm_screen_wake_up">ਉੱਠੋ!</string>
+    <string name="alarm_screen_arrived_at">ਤੁਸੀਂ ਪਹੁੰਚ ਗਏ ਹੋ</string>
+    <string name="alarm_screen_dismiss">ਬੰਦ ਕਰੋ</string>
+    <string name="alarm_screen_press_button_hint">ਬੰਦ ਕਰਨ ਲਈ ਫ਼ੋਨ ਦਾ ਕੋਈ ਵੀ ਬਟਨ ਦਬਾਓ</string>
+    <string name="alarm_screen_default_destination">ਮੰਜ਼ਿਲ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ਸੈਟਿੰਗਾਂ</string>
+    <string name="settings_distance_unit">ਦੂਰੀ ਦੀ ਇਕਾਈ</string>
+    <string name="settings_distance_km">ਕਿਲੋਮੀਟਰ</string>
+    <string name="settings_distance_miles">ਮੀਲ</string>
+    <string name="settings_theme">ਥੀਮ</string>
+    <string name="settings_theme_system">ਸਿਸਟਮ ਡਿਫੌਲਟ</string>
+    <string name="settings_theme_light">ਲਾਈਟ</string>
+    <string name="settings_theme_dark">ਡਾਰਕ</string>
+    <string name="settings_language">ਭਾਸ਼ਾ</string>
+    <string name="settings_language_system">ਸਿਸਟਮ ਡਿਫੌਲਟ</string>
+    <string name="settings_language_more_coming">ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਜਲਦੀ ਆ ਰਹੀਆਂ ਹਨ।</string>
+    <string name="settings_alarm_sound">ਅਲਾਰਮ ਦੀ ਆਵਾਜ਼</string>
+    <string name="settings_alarm_sound_current_format">ਮੌਜੂਦਾ: %s</string>
+    <string name="settings_alarm_sound_unavailable">⚠ ਆਵਾਜ਼ ਉਪਲਬਧ ਨਹੀਂ — ਠੀਕ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਚੁਣੋ।</string>
+    <string name="settings_alarm_sound_change">ਬਦਲੋ</string>
+    <string name="settings_alarm_sound_reselect">ਦੁਬਾਰਾ ਚੁਣੋ</string>
+    <string name="settings_alarm_sound_reset">ਰੀਸੈੱਟ ਕਰੋ</string>
+    <string name="settings_alarm_sound_test">ਅਲਾਰਮ ਟੈਸਟ ਕਰੋ (3 ਸਕਿੰਟ)</string>
+    <string name="settings_alarm_sound_default_name">ਡਿਫੌਲਟ ਅਲਾਰਮ</string>
+    <string name="settings_alarm_sound_custom_name">ਕਸਟਮ ਆਵਾਜ਼</string>
+    <string name="settings_sound_picker_title">ਅਲਾਰਮ ਦੀ ਆਵਾਜ਼ ਚੁਣੋ</string>
+    <string name="settings_sound_picker_body">ਆਪਣੀ ਅਲਾਰਮ ਆਵਾਜ਼ ਲਈ ਸਰੋਤ ਚੁਣੋ।</string>
+    <string name="settings_sound_picker_system">ਸਿਸਟਮ ਰਿੰਗਟੋਨ</string>
+    <string name="settings_sound_picker_file">ਫ਼ੋਨ ਦੀ ਫ਼ਾਈਲ</string>
+    <string name="settings_sound_picker_select_title">ਅਲਾਰਮ ਦੀ ਆਵਾਜ਼ ਚੁਣੋ</string>
+    <string name="settings_audio_routing">ਆਡੀਓ ਆਊਟਪੁੱਟ</string>
+    <string name="settings_ring_speaker_title">ਹੈੱਡਫ਼ੋਨ ਨਾਲ ਵੀ ਸਪੀਕਰ ਵਿੱਚ ਵਜਾਓ</string>
+    <string name="settings_ring_speaker_subtitle">ਵਾਇਰਡ ਜਾਂ ਬਲੂਟੁੱਥ ਆਡੀਓ ਜੁੜੀ ਹੋਣ ਦੌਰਾਨ ਵੀ ਫ਼ੋਨ ਦਾ ਸਪੀਕਰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਰੱਖੋ।</string>
+    <string name="settings_escalating_title">ਹੌਲੀ ਸ਼ੁਰੂ ਕਰੋ, ਪੂਰੀ ਆਵਾਜ਼ ਤੱਕ ਵਧਾਓ</string>
+    <string name="settings_escalating_subtitle_format">%d ਸਕਿੰਟਾਂ ਵਿੱਚ ਹੌਲੀ-ਹੌਲੀ ਵਧਦੀ ਹੈ ਤਾਂ ਜੋ ਤੁਸੀਂ ਆਰਾਮ ਨਾਲ ਜਾਗੋ</string>
+    <string name="settings_ramp_duration_format">ਵਧਣ ਦਾ ਸਮਾਂ: %d ਸਕਿੰਟ</string>
+    <string name="settings_ramp_15s">15 ਸਕਿੰਟ</string>
+    <string name="settings_ramp_60s">60 ਸਕਿੰਟ</string>
+    <string name="settings_alarm_duration">ਅਲਾਰਮ ਦੀ ਮਿਆਦ</string>
+    <string name="settings_alarm_duration_subtitle">ਆਪਣੇ-ਆਪ ਬੰਦ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਅਲਾਰਮ ਕਿੰਨੀ ਦੇਰ ਵੱਜੇਗਾ।</string>
+    <string name="settings_alarm_duration_format">ਵੱਜਣ ਦੀ ਮਿਆਦ: %d ਮਿੰਟ</string>
+    <string name="settings_alarm_duration_min">1 ਮਿੰਟ</string>
+    <string name="settings_alarm_duration_max">15 ਮਿੰਟ</string>
+    <string name="settings_background_running">ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੱਲਣਾ</string>
+    <string name="settings_battery_exemption">ਬੈਟਰੀ ਛੋਟ</string>
+    <string name="settings_battery_exempt_yes">ਬਿਨਾਂ ਪਾਬੰਦੀ — ਅਲਾਰਮ ਭਰੋਸੇ ਨਾਲ ਵੱਜਣਗੇ</string>
+    <string name="settings_battery_exempt_no">ਪਾਬੰਦੀ ਲੱਗੀ ਹੈ — ਅਲਾਰਮ ਖੁੰਝ ਸਕਦੇ ਹਨ</string>
+    <string name="settings_battery_open">ਖੋਲ੍ਹੋ</string>
+    <string name="settings_debug_logs">ਡੀਬੱਗ ਲੌਗ</string>
+    <string name="settings_debug_logs_subtitle">ਅਲਾਰਮ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ ਦੀ ਜਾਂਚ ਲਈ ਲੌਗ ਸਾਂਝੇ ਕਰੋ।</string>
+    <string name="settings_debug_logs_app">ਐਪ ਲੌਗ</string>
+    <string name="settings_debug_logs_gps">GPS ਲੌਗ</string>
+
+    <!-- About screen -->
+    <string name="about_title">ਬਾਰੇ</string>
+    <string name="about_version_format">ਵਰਜਨ %s</string>
+    <string name="about_privacy">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</string>
+    <string name="about_terms">ਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ</string>
+    <string name="about_licenses">ਓਪਨ ਸੋਰਸ ਲਾਇਸੰਸ</string>
+    <string name="about_made_with_love">ਮੁਸਾਫ਼ਰਾਂ ਲਈ ਪਿਆਰ ਨਾਲ ♥ ਬਣਾਇਆ ਗਿਆ।</string>
+    <string name="about_copyright_format">© %d StationAlarm</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_alarm_set_format">%s ਲਈ ਅਲਾਰਮ ਸੈੱਟ ਕੀਤਾ ਗਿਆ</string>
+    <string name="snackbar_alarm_updated_format">%s ਲਈ ਅਲਾਰਮ ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ</string>
+    <string name="snackbar_no_recent_fix">ਹਾਲੀਆ ਟਿਕਾਣਾ ਨਹੀਂ ਮਿਲਿਆ — ਖੁੱਲ੍ਹੀ ਥਾਂ ਵੱਲ ਜਾ ਕੇ ਦੇਖੋ।</string>
+    <string name="snackbar_couldnt_read_location">ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਪਤਾ ਨਹੀਂ ਲੱਗ ਸਕਿਆ।</string>
+
+    <!-- Network error copy -->
+    <string name="error_search_timed_out">ਖੋਜ ਦਾ ਸਮਾਂ ਸਮਾਪਤ ਹੋ ਗਿਆ — ਆਪਣਾ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ।</string>
+    <string name="error_no_internet">ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਨਹੀਂ ਹੈ।</string>
+    <string name="error_too_many_requests">ਬਹੁਤ ਜ਼ਿਆਦਾ ਬੇਨਤੀਆਂ — ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="error_search_down">ਖੋਜ ਸੇਵਾ ਬੰਦ ਹੈ — ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="error_search_unavailable_format">ਖੋਜ ਉਪਲਬਧ ਨਹੀਂ (%d)।</string>
+    <string name="error_search_unavailable">ਖੋਜ ਉਪਲਬਧ ਨਹੀਂ।</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service">Station Alarm ਸੇਵਾ</string>
+    <string name="notif_channel_service_desc">ਟਰੈਕਿੰਗ ਦੀ ਸਥਿਤੀ ਦਿਖਾਉਂਦੀ ਹੈ</string>
+    <string name="notif_channel_alerts">Station Alarm ਚੇਤਾਵਨੀਆਂ</string>
+    <string name="notif_channel_alerts_desc">ਉੱਚ ਤਰਜੀਹ ਵਾਲੀਆਂ ਅਲਾਰਮ ਚੇਤਾਵਨੀਆਂ</string>
+    <string name="notif_foreground_title">Station Alarm</string>
+    <string name="notif_foreground_stop_all">ਸਭ ਬੰਦ ਕਰੋ</string>
+    <string name="notif_alert_title_format">ਸਟੇਸ਼ਨ ਆ ਗਿਆ: %s</string>
+    <string name="notif_alert_body_default">ਤੁਸੀਂ ਆਪਣੀ ਮੰਜ਼ਿਲ ਤੱਕ ਪਹੁੰਚ ਗਏ ਹੋ।</string>
+    <string name="notif_alert_body_reminder_format">ਰਿਮਾਈਂਡਰ: %s</string>
+    <string name="notif_alert_dismiss">ਬੰਦ ਕਰੋ</string>
+    <string name="notif_watchdog_title">GPS ਲੱਭਿਆ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="notif_watchdog_body_format">ਟਰੈਕਿੰਗ ਜਾਰੀ ਹੈ — ਆਖ਼ਰੀ ਟਿਕਾਣਾ %d ਮਿੰਟ ਪਹਿਲਾਂ ਮਿਲਿਆ ਸੀ।</string>
+    <string name="notif_watchdog_default_body">ਟਰੈਕਿੰਗ ਜਾਰੀ ਹੈ — ਟਿਕਾਣਾ ਮਿਲਦੇ ਹੀ ਮੁੜ ਸ਼ੁਰੂ ਹੋ ਜਾਵੇਗੀ।</string>
+    <string name="notif_watchdog_location_off_title">ਟਿਕਾਣਾ ਬੰਦ ਹੈ</string>
+    <string name="notif_watchdog_location_off_body">ਟਿਕਾਣਾ ਚਾਲੂ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ — ਉਦੋਂ ਤੱਕ ਅਲਾਰਮ ਰੁਕਿਆ ਰਹੇਗਾ।</string>
+    <string name="notif_audio_failure_title">ਅਲਾਰਮ ਚੁੱਪਚਾਪ ਵੱਜਿਆ</string>
+    <string name="notif_audio_failure_body_format">%s ਵਜੇ ਆਡੀਓ ਸਿਸਟਮ ਵਿੱਚ ਗੜਬੜ — ਸਿਰਫ਼ ਵਾਈਬ੍ਰੇਸ਼ਨ।</string>
+    <string name="notif_boot_restart_title">ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ</string>
+    <string name="notif_boot_restart_body">ਆਪਣੇ ਅਲਾਰਮ ਮੁੜ ਚਾਲੂ ਕਰਨ ਲਈ StationAlarm ਖੋਲ੍ਹੋ।</string>
+    <string name="notif_nearest_format">ਸਭ ਤੋਂ ਨੇੜਲਾ ਸਟੇਸ਼ਨ: %1$s — %2$s ਕਿ.ਮੀ.</string>
+    <string name="notif_monitoring_count_format">%d ਸਟੇਸ਼ਨਾਂ ਦੀ ਨਿਗਰਾਨੀ ਹੋ ਰਹੀ ਹੈ…</string>
+    <string name="notif_monitoring_default">ਸਟੇਸ਼ਨਾਂ ਦੀ ਨਿਗਰਾਨੀ ਹੋ ਰਹੀ ਹੈ…</string>
+    <string name="notif_alarm_ringing_count_format">ਅਲਾਰਮ ਵੱਜ ਰਿਹਾ ਹੈ — ਪਹੁੰਚੇ ਸਟੇਸ਼ਨ: %d</string>
+
+    <!-- Remote-config-driven banners / dialogs -->
+    <string name="force_update_title">ਅੱਪਡੇਟ ਜ਼ਰੂਰੀ ਹੈ</string>
+    <string name="force_update_body">ਅਲਾਰਮ ਭਰੋਸੇ ਨਾਲ ਚੱਲਦੇ ਰਹਿਣ ਲਈ StationAlarm ਦਾ ਨਵਾਂ ਵਰਜਨ ਜ਼ਰੂਰੀ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਅੱਪਡੇਟ ਕਰੋ।</string>
+    <string name="force_update_button">ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ</string>
+    <string name="maintenance_default_body">ਸੇਵਾ ਕੁਝ ਸਮੇਂ ਲਈ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਅਸੀਂ ਇਸਨੂੰ ਠੀਕ ਕਰ ਰਹੇ ਹਾਂ।</string>
+</resources>
