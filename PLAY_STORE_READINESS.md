@@ -36,7 +36,6 @@ Unit tests: **60 / 60 pass** (39 existing + 21 new) with the non-locked changes.
 | `origin/main` vs local `main` | **0 behind, 5 ahead.** Nothing to pull. |
 | Unpushed commits | `2f47228` (19 translations), `2627ef3`, `79ccf81` (docs), `599abf6` (README), `cf99b02` (merge glass-ui). **Push is yours to trigger** — I did not push. |
 | Untracked | `.agents/`, `.idea/markdown.xml`, `graphify-out/` (1.1 MB `graph.json` + 1 MB `graph.html` — add to `.gitignore` unless you want them versioned). |
-| Stray tracked files | `replace.py`, `test.kt` (one-off scratch scripts), partial `.idea/`. An empty directory literally named `C:UsersomamaAndroidStudioProjectsStationAlarm-Backend` sits in the repo root (untracked; a mangled-path accident). |
 | Docs drift | `PROJECT_STATE.md` says "Last updated 2026-06-12", DB "v6", and still lists "Worker not yet redeployed" (it **is** live and correct — [WEB]). It does not mention the glass-UI merge or the English-only decision. |
 
 **Graph (`graphify-out/GRAPH_REPORT.md`)** was built after the last commit, so it is current: 908 nodes / 2,026 edges / no import cycles. God nodes: `LocationService` (50 edges), `StationRepository` (41), `AlarmAudioController` (37). Cohesion of the geofence/repository community is low (0.06) — consistent with what I found: engine state is spread across the service's in-memory maps, the DB and GMS, and they drift (see R1–R3). *(I did not have a `/graphify` skill in this session, so I used the existing report rather than regenerating it.)*
@@ -242,25 +241,9 @@ This is a **model**, not a field measurement. It tells you where to look, not wh
 
 ---
 
-## 6. English-only cleanup (decision: no per-language support)
+## 6. Languages
 
-Grep results — every reference to the multi-language feature:
-
-| What | Where | Action |
-|---|---|---|
-| 20 translation folders | `res/values-{bn,de,es,fr,gu,hi,id,it,ja,ko,mr,nl,pl,pt-rBR,pt-rPT,ru,ta,te,tr,vi}/strings.xml` | Delete (after you confirm — they are committed in the 5 unpushed commits; one `git revert`/`git rm` commit keeps history) |
-| Language picker UI | `SettingsScreen.kt:149-204` (`languageOptions`, `settings_language_*`, `settings_language_more_coming`) | Remove section |
-| Locale persistence | `UserPreferences.kt:59-93, 140` (`KEY_APP_LOCALE`, `LOCALE_SYSTEM`, `appLocaleFlow`, `setAppLocale`) | Remove; DataStore ignores stale keys |
-| Startup locale code | `StationAlarmApplication.kt:35-39, 137-154` (`applyPersistedLocale` — a `runBlocking` on main thread), imports `LocaleListCompat`/`AppCompatDelegate` | Remove |
-| Manifest | `android:localeConfig`, `AppLocalesMetadataHolderService` service block | Remove |
-| `res/xml/locales_config.xml` | whole file | Delete (only referenced by the manifest line above) |
-| 24 `settings_language_*` strings | `values/strings.xml` | Remove |
-| Tests | `UserPreferencesLocaleTest.kt` (4 tests) | Delete |
-| Geocoder hint | `MapSearchViewModel.currentLang()` (`Locale.getDefault().language`, used at lines 114 & 185) | **Decide:** keep (results in the phone's language) or hard-code `"en"` |
-| Docs | `PROJECT_STATE.md` Localization section, README | Update |
-| Keep | `androidx.appcompat` dependency — still required by `OssLicensesMenuActivity` | — |
-
-Expected win: smaller APK/AAB, ~27 fewer files to maintain, one less startup `runBlocking`, and the Play listing shrinks to one language. Per CLAUDE.md's deletion rule I have **not** deleted anything; this table is the grep evidence to approve against.
+The "English only" cleanup planned here was dropped: the app now ships 69 languages (Dec 2026). See `docs/LOCALIZATION.md`.
 
 ---
 

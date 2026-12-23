@@ -397,11 +397,15 @@ Unit tests added: `StationIdsTest` (7), `GeoMathTest` (6), `StationIndexTest` (8
 
 ---
 
-## 8. Proposed changes to behaviour-locked files — **not applied, need your approval**
+## 8. Changes to behaviour-locked files — **applied, except L3**
+
+> **Status (Dec 2026):** L1, L2 and L4–L12 are in the code. **L3 is not**: it would make an interrupted alarm ring again after a
+> restart, which overturns the earlier "never re-ring" decision, so it still needs the owner's call. The patch file was removed
+> once applied; it is in the git history (`docs/proposed-patches/`). The text below is the original proposal.
 
 CLAUDE.md freezes `LocationService`, `AlarmAudioController`, `ServiceWakeLocks`, `ServiceNotifications`, `GeofenceManager`
 and `GeofenceBroadcastReceiver` against behavioural change without explicit approval, so none of this is in the repository's
-code. It is one reviewable patch: [`docs/proposed-patches/locked-file-fixes.patch`](proposed-patches/locked-file-fixes.patch)
+code. It is one reviewable patch: `docs/proposed-patches/locked-file-fixes.patch`
 (931 lines; 6 production files, 4 new small helper classes, 4 new test files).
 
 **What I did to verify it (and what I did not):** it applies to this repo (`git apply --check`), compiles, and **88 / 88 unit

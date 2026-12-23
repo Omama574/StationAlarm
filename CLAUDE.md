@@ -61,9 +61,8 @@ Station selected → StationConfigBottomSheet → StationRepository.addActiveSta
 
 ### Geofence request IDs
 - Format: `geofence_<stationId>_<layer>`. Layers are `level1`…`level8` plus `alert` (9 per station, max 10 active stations — `GeofenceManager.MAX_ACTIVE_STATIONS`).
-- `GeofenceBroadcastReceiver` splits on `_` (`limit = 3`), so a station ID must never contain `_`. Every ID that does not come from the offline railway list goes through `StationIds.sanitize` (keeps only `A-Za-z0-9-`).
+- `GeofenceIds.parse` reads the ID from the end, so a station ID containing `_` (saved before `StationIds.sanitize` existed) still works. New IDs that do not come from the offline railway list go through `StationIds.sanitize` (keeps only `A-Za-z0-9-`).
 - The `alert` layer calls `markAlertingSync` and starts the service with `ACTION_ALERT_GEOFENCE_TRIGGERED`; every other layer only wakes the service (`ACTION_GEOFENCE_TRIGGERED`) so it restarts GPS polling.
-- Rows saved before `StationIds.sanitize` existed can still hold an `_` in the ID. The receiver mis-parses those, so only GPS polling can ring them.
 
 ---
 
@@ -94,7 +93,8 @@ Station selected → StationConfigBottomSheet → StationRepository.addActiveSta
 
 - **Stack**: JUnit4 + Robolectric 4.11.1 + `kotlinx-coroutines-test`. No mockk/mockito — use hand-written fakes (see `repository/FakeGms.java` and the `*TestSupport.kt` files).
 - **Robolectric tests** use `@Config(sdk = [33], application = android.app.Application::class)`, otherwise `StationAlarmApplication.onCreate` (Firebase, `reconcileOrphans`, Remote Config) runs in the background and races the test. Copy that when adding a new one.
-- **`@Ignore` means a confirmed product bug.** Every `@Ignore` under `app/src/test` marks a bug that was reproduced by a real failure (find them with `grep -rn "@Ignore" app/src/test`). Do not delete these tests to "fix" a build. When you fix the bug, remove the `@Ignore` and confirm the test passes.
+- **`TripSimulationTest`** rides whole journeys (30-200 km/h, late rings, late GPS, app killed after every wake-up) through the real ring plan and alarm decision. Run it after any change to `DynamicRings`, the polling gears or the alarm decision.
+- **`@Ignore` means a confirmed product bug.** (None at the moment.) Every `@Ignore` under `app/src/test` marks a bug that was reproduced by a real failure (find them with `grep -rn "@Ignore" app/src/test`). Do not delete these tests to "fix" a build. When you fix the bug, remove the `@Ignore` and confirm the test passes.
 - **Run a subset**: `./gradlew testDebugUnitTest --tests "<fully.qualified.Class>"`. **Force a rerun**: add `--rerun`. The XML reports in `app/build/test-results/testDebugUnitTest/` are the source of truth for counts.
 - On Windows, do not run `cleanTestDebugUnitTest` from a shell whose working directory is inside `app/build/` — Gradle cannot delete the directory.
 - Do not run tests in parallel Gradle builds on this machine; it has little free RAM and a shared `app/build`.
@@ -107,7 +107,7 @@ Station selected → StationConfigBottomSheet → StationRepository.addActiveSta
 ## Reliability & Safety — CRITICAL
 1. **Foreground Service Stability**: `LocationService` must never be stopped unless all monitoring and alerting stations are removed from the database.
 2. **Battery Optimization**: The app deliberately does not declare `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` (see `PLAY_STORE_READINESS.md`); `BatteryOptimizationHelper` deep-links to the App info page instead. Never write code that assumes the OS will keep the process alive without a foreground notification and a partial wake lock.
-3. **Wake Lock Discipline**: Always use `ServiceWakeLocks` to manage `PARTIAL_WAKE_LOCK`. The alarm must hold a wake lock until the user dismisses it. Current behaviour differs in two ways: an undismissed alarm is auto-dismissed after the ring duration (default 180 s, range 60–900 s), and the alarm wake lock itself has a hard 10-minute timeout (see the `@Ignore`d tests in `ServiceWakeLocksTest`).
+3. **Wake Lock Discipline**: Always use `ServiceWakeLocks` to manage `PARTIAL_WAKE_LOCK`. The alarm must hold a wake lock until the user dismisses it. An undismissed alarm is auto-dismissed after the ring duration (default 180 s, range 60–900 s); the lock's timeout sits just above that maximum.
 4. **Main Thread Safety**: `LocationService` and `AlarmAudioController` perform heavy I/O (DataStore, MediaPlayer, DB). Always use `serviceScope` or `Dispatchers.IO` to avoid ANRs.
 
 ## Logging Standards
