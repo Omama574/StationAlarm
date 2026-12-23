@@ -106,7 +106,7 @@
     <string name="map_pin_loading_address">ਪਤਾ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="map_perimeter">ਘੇਰਾ</string>
     <string name="map_set_alarm">ਅਲਾਰਮ ਸੈੱਟ ਕਰੋ</string>
-    <string name="map_view_focus_radius_format">ਚੇਤਾਵਨੀ ਦਾ ਘੇਰਾ: %s ਕਿ.ਮੀ.</string>
+    <string name="map_view_focus_radius_format">ਚੇਤਾਵਨੀ ਦਾ ਘੇਰਾ: %s</string>
     <string name="map_hint_railway_station">ਭਾਰਤ · ਰੇਲਵੇ ਸਟੇਸ਼ਨ</string>
 
     <!-- Alarm screen -->
@@ -208,7 +208,7 @@
     <string name="notif_audio_failure_body_format">%s ਵਜੇ ਆਡੀਓ ਸਿਸਟਮ ਵਿੱਚ ਗੜਬੜ — ਸਿਰਫ਼ ਵਾਈਬ੍ਰੇਸ਼ਨ।</string>
     <string name="notif_boot_restart_title">ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ</string>
     <string name="notif_boot_restart_body">ਆਪਣੇ ਅਲਾਰਮ ਮੁੜ ਚਾਲੂ ਕਰਨ ਲਈ StationAlarm ਖੋਲ੍ਹੋ।</string>
-    <string name="notif_nearest_format">ਸਭ ਤੋਂ ਨੇੜਲਾ ਸਟੇਸ਼ਨ: %1$s — %2$s ਕਿ.ਮੀ.</string>
+    <string name="notif_nearest_format">ਸਭ ਤੋਂ ਨੇੜਲਾ ਸਟੇਸ਼ਨ: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d ਸਟੇਸ਼ਨਾਂ ਦੀ ਨਿਗਰਾਨੀ ਹੋ ਰਹੀ ਹੈ…</string>
     <string name="notif_monitoring_default">ਸਟੇਸ਼ਨਾਂ ਦੀ ਨਿਗਰਾਨੀ ਹੋ ਰਹੀ ਹੈ…</string>
     <string name="notif_alarm_ringing_count_format">ਅਲਾਰਮ ਵੱਜ ਰਿਹਾ ਹੈ — ਪਹੁੰਚੇ ਸਟੇਸ਼ਨ: %d</string>

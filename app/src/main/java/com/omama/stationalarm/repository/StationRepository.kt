@@ -169,14 +169,7 @@ object StationRepository {
         return GeofenceManager.addGeofencesForStation(
             context = appContext,
             stationId = station.stationId,
-            radiusLevel8M = rings[7],
-            radiusLevel7M = rings[6],
-            radiusLevel6M = rings[5],
-            radiusLevel5M = rings[4],
-            radiusLevel4M = rings[3],
-            radiusLevel3M = rings[2],
-            radiusLevel2M = rings[1],
-            radiusLevel1M = rings[0],
+            levelRadiiM = rings,
             alertDistanceM = alertM
         )
     }
@@ -277,14 +270,7 @@ object StationRepository {
      *  Fire-and-forget variant kept for non-coroutine callers; the receiver path
      *  uses [markAlertingSync] to avoid racing with a near-simultaneous dismissal. */
     fun markAlerting(stationId: String) {
-        repositoryScope.launch {
-            lockFor(stationId).withLock {
-                database.activeStationDao().markAlertingFromMonitoring(stationId)
-                database.activeStationDao().setLastTriggeredAt(stationId, System.currentTimeMillis())
-                GeofenceManager.removeGeofencesForStation(appContext, stationId)
-                Logger.breadcrumb("STATUS_CHANGE", stationId, "ALERTING")
-            }
-        }
+        repositoryScope.launch { markAlertingSync(stationId) }
     }
 
     /** Awaitable version of [markAlerting]. The GeofenceBroadcastReceiver is
@@ -294,10 +280,10 @@ object StationRepository {
      *  overlap and produce inconsistent state. */
     suspend fun markAlertingSync(stationId: String) {
         lockFor(stationId).withLock {
-            database.activeStationDao().markAlertingFromMonitoring(stationId)
-            database.activeStationDao().setLastTriggeredAt(stationId, System.currentTimeMillis())
+            val alerted = database.activeStationDao().markAlertingFromMonitoring(stationId) > 0
+            if (alerted) database.activeStationDao().setLastTriggeredAt(stationId, System.currentTimeMillis())
             GeofenceManager.removeGeofencesForStation(appContext, stationId)
-            Logger.breadcrumb("STATUS_CHANGE", stationId, "ALERTING")
+            if (alerted) Logger.breadcrumb("STATUS_CHANGE", stationId, "ALERTING")
         }
     }
 
@@ -467,7 +453,8 @@ object StationRepository {
                 GeofenceManager.removeGeofencesForStation(appContext, stationId)
                 val updated = database.activeStationDao().getStationById(stationId)?.toDomainModel()
                     ?: return@withLock
-                val result = registerRings(updated)
+                // A paused alarm keeps its new settings but must not get live geofences; re-arming registers them.
+                val result = if (updated.status == "MONITORING") registerRings(updated) else Result.success(Unit)
                 result.onFailure { e ->
                     _errorEvents.emit(e.message ?: "Failed to update alarm.")
                     Logger.error("STATION_UPDATE_GEOFENCE_FAILED", e, stationId)

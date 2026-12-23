@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Carregant l’adreça...</string>
     <string name="map_perimeter">Perímetre</string>
     <string name="map_set_alarm">Configurar l’alarma</string>
-    <string name="map_view_focus_radius_format">Radi d’avís: %s km</string>
+    <string name="map_view_focus_radius_format">Radi d’avís: %s</string>
     <string name="map_hint_railway_station">Índia · Estació de tren</string>
 
     <string name="alarm_screen_wake_up">Desperti’s!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Error del sistema d’àudio (%s) — només vibració.</string>
     <string name="notif_boot_restart_title">Cal reiniciar</string>
     <string name="notif_boot_restart_body">Obri StationAlarm per tornar a activar les alarmes.</string>
-    <string name="notif_nearest_format">Estació més propera: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Estació més propera: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Estacions supervisades: %d...</string>
     <string name="notif_monitoring_default">Supervisant estacions...</string>
     <string name="notif_alarm_ringing_count_format">Alarma sonant — estacions assolides: %d</string>

@@ -111,6 +111,11 @@ android {
             // via the merged AAR resources. Without this, getString() inside
             // ViewModels under test throws Resources$NotFoundException.
             isIncludeAndroidResources = true
+            // Robolectric keeps every sandbox and resource table in memory; one 512 MB JVM for the whole suite runs out.
+            all {
+                it.maxHeapSize = "768m"
+                it.setForkEvery(20)
+            }
         }
     }
 }

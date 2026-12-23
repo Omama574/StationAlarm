@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Adresse wird geladen...</string>
     <string name="map_perimeter">Umkreis</string>
     <string name="map_set_alarm">Alarm stellen</string>
-    <string name="map_view_focus_radius_format">Alarmradius: %s km</string>
+    <string name="map_view_focus_radius_format">Alarmradius: %s</string>
     <string name="map_hint_railway_station">Indien · Bahnhof</string>
 
     <string name="alarm_screen_wake_up">Aufwachen!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Audio-Systemfehler bei %s — nur Vibration.</string>
     <string name="notif_boot_restart_title">Neustart erforderlich</string>
     <string name="notif_boot_restart_body">StationAlarm öffnen, um Alarme neu zu aktivieren.</string>
-    <string name="notif_nearest_format">Nächster Bahnhof: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Nächster Bahnhof: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d Bahnhof/Bahnhöfe werden überwacht...</string>
     <string name="notif_monitoring_default">Bahnhöfe werden überwacht...</string>
     <string name="notif_alarm_ringing_count_format">Alarm läutet — %d Bahnhof/Bahnhöfe erreicht</string>

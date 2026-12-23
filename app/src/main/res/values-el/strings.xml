@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Φόρτωση διεύθυνσης…</string>
     <string name="map_perimeter">Περίμετρος</string>
     <string name="map_set_alarm">Ορισμός ξυπνητηριού</string>
-    <string name="map_view_focus_radius_format">Ακτίνα ειδοποίησης: %s χλμ.</string>
+    <string name="map_view_focus_radius_format">Ακτίνα ειδοποίησης: %s</string>
     <string name="map_hint_railway_station">Ινδία · Σιδηροδρομικός σταθμός</string>
 
     <string name="alarm_screen_wake_up">Ξυπνήστε!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Σφάλμα συστήματος ήχου στις %s — μόνο δόνηση.</string>
     <string name="notif_boot_restart_title">Απαιτείται επανεκκίνηση</string>
     <string name="notif_boot_restart_body">Ανοίξτε το StationAlarm για να ενεργοποιήσετε ξανά τα ξυπνητήριά σας.</string>
-    <string name="notif_nearest_format">Πλησιέστερος σταθμός: %1$s — %2$s χλμ.</string>
+    <string name="notif_nearest_format">Πλησιέστερος σταθμός: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Παρακολούθηση σταθμών: %d…</string>
     <string name="notif_monitoring_default">Παρακολούθηση σταθμών…</string>
     <string name="notif_alarm_ringing_count_format">Το ξυπνητήρι χτυπά — σταθμοί που φτάσατε: %d</string>

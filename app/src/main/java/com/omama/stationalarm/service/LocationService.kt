@@ -1,5 +1,6 @@
 package com.omama.stationalarm.service
 
+import android.app.Notification
 import android.app.Service
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -12,8 +13,11 @@ import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
 import android.os.PowerManager
+import android.os.SystemClock
 import androidx.core.app.ActivityCompat
 import com.google.android.gms.location.*
+import com.omama.stationalarm.service.gps.AlarmMath
+import com.omama.stationalarm.service.gps.FixFreshness
 import com.omama.stationalarm.service.gps.FixQualityGate
 import com.omama.stationalarm.service.gps.FlpClientGuardian
 import com.omama.stationalarm.service.gps.GpsReliabilityCoordinator
@@ -26,12 +30,18 @@ import com.omama.stationalarm.data.UserPreferences
 import com.omama.stationalarm.repository.StationRepository
 import com.omama.stationalarm.util.Analytics
 import com.omama.stationalarm.util.BatteryOptimizationHelper
+import com.omama.stationalarm.util.DistanceUnit
 import com.omama.stationalarm.util.Logger
+import com.omama.stationalarm.util.formatDistance
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import java.util.concurrent.ConcurrentHashMap
 
@@ -71,6 +81,9 @@ class LocationService : Service() {
     private val needsInitialEvaluation = ConcurrentHashMap.newKeySet<String>()
     private val waitingForExit = ConcurrentHashMap.newKeySet<String>()
 
+    // Rejects stale / out-of-order fixes before they can drive an alarm decision (see FixFreshness).
+    private val fixGuard = FixFreshness()
+
     // GPS reliability layers (Phase 2). Guardian wraps the FLP client;
     // Coordinator manages cold-start, coarse fallback, and GNSS monitoring.
     private lateinit var flpGuardian: FlpClientGuardian
@@ -92,6 +105,9 @@ class LocationService : Service() {
     // Flipped to false when all monitoring stops (alarm-only mode) so the GPS
     // indicator disappears from the status bar while the alarm is ringing.
     private var locationForegroundActive = true
+    // Set when the OS refused a foreground-type switch; stops updateForegroundNotification() retrying (and
+    // logging) on every update. Cleared by the next forced start.
+    private var typeSwitchRefused = false
 
     private lateinit var audio: AlarmAudioController
     private lateinit var wakeLocks: ServiceWakeLocks
@@ -110,6 +126,11 @@ class LocationService : Service() {
     @Volatile private var cachedAlarmDurationSecs: Int? = null
 
     private var lastLocationTimeMs = 0L
+    // Last fix delivered by the Fused Location Provider specifically. lastLocationTimeMs is also refreshed by the
+    // coarse fallback, which hides an FLP stall from the watchdog; this one is not.
+    @Volatile private var lastFlpFixTimeMs = 0L
+    // Whether location services were off at the previous watchdog tick (to detect them coming back on).
+    private var locationWasOff = false
     // Last reported accuracy in metres; used as a Crashlytics custom key when
     // an alarm fires so a Doze/MIUI sleep-induced bad fix can be diagnosed.
     @Volatile private var lastKnownAccuracyM: Float = -1f
@@ -126,6 +147,27 @@ class LocationService : Service() {
     private val watchdogRunnable = object : Runnable {
         override fun run() {
             if (isPolling && monitoringStations.isNotEmpty()) {
+                // The GPS wake lock has a 4 h timeout and was only re-taken when polling restarted. Overnight trips
+                // are longer, so top it up here (acquireGps() is a no-op while it is still held).
+                wakeLocks.acquireGps()
+
+                // Play Services drops every geofence when location services are switched off
+                // (GEOFENCE_NOT_AVAILABLE) and nothing re-registered them. Notice the "back on" edge and do it.
+                val locationOff = !isGpsProviderEnabled()
+                if (locationWasOff && !locationOff) {
+                    Logger.breadcrumb("LOCATION_BACK_ON", extra = "re-registering geofences")
+                    StationRepository.reRegisterAllGeofences()
+                }
+                locationWasOff = locationOff
+
+                // The coarse fallback refreshes lastLocationTimeMs, so handleWatchdogTick() can no longer see that FLP
+                // itself has gone quiet and the guardian would never repair it. Judge FLP on its own timestamp.
+                val flpStallMs = System.currentTimeMillis() - lastFlpFixTimeMs
+                if (gpsCoordinator.isCoarseArmed && flpStallMs > maxOf(60_000L, currentPollingIntervalMs * 3)) {
+                    Logger.log("WATCHDOG_FLP_STALL_MASKED", extra = "flpStall=${flpStallMs / 1000}s")
+                    kickSilentRecovery()
+                }
+
                 handleWatchdogTick()
             }
             watchdogHandler.postDelayed(this, 30_000L)
@@ -152,6 +194,7 @@ class LocationService : Service() {
             onClientRecreated = { /* fusedLocationClient getter auto-delegates */ },
             onRecoveryFix = { loc ->
                 lastLocationTimeMs = System.currentTimeMillis()
+                lastFlpFixTimeMs = lastLocationTimeMs
                 clearWatchdogState("guardian one-shot fix")
                 processLocationUpdate(loc)
             },
@@ -195,6 +238,7 @@ class LocationService : Service() {
         return object : LocationCallback() {
             override fun onLocationResult(locationResult: LocationResult) {
                 lastLocationTimeMs = System.currentTimeMillis()
+                lastFlpFixTimeMs = lastLocationTimeMs
                 flpGuardian.onFixReceived()
                 clearWatchdogState("fix arrived, clearing watchdog state")
 
@@ -289,7 +333,7 @@ class LocationService : Service() {
             // Required by Android: must call startForeground() within 5s of
             // startForegroundService. The notification disappears with stopSelf()
             // after the 3s test if no real alarms are armed.
-            updateForegroundNotification(forceStartForeground = true)
+            updateForegroundNotification(forceStartForeground = true, preferLocationType = false)
             handleTestAlarm()
             return START_NOT_STICKY
         }
@@ -325,6 +369,7 @@ class LocationService : Service() {
         if (!isPolling && monitoringStations.isNotEmpty()) {
             startLocationUpdates()
             lastLocationTimeMs = System.currentTimeMillis()
+            lastFlpFixTimeMs = lastLocationTimeMs
             watchdogHandler.postDelayed(watchdogRunnable, 30_000L)
         }
 
@@ -411,6 +456,14 @@ class LocationService : Service() {
                     for (id in removedFromMonitoring) monitoringStations.remove(id)
                     Logger.log("SYNC_MONITORING_PRUNED", extra = "Removed ${removedFromMonitoring.size}")
                 }
+                // Stations already tracked keep their live distance but must pick up edited settings. This loop
+                // used to handle only new and removed IDs, so an edited radius was ignored by the GPS evaluator
+                // until the service restarted (the geofences used the new one — the two disagreed).
+                for (row in dbMonitoring) {
+                    monitoringStations.computeIfPresent(row.stationId) { _, old ->
+                        row.copy(currentDistanceKm = old.currentDistanceKm)
+                    }
+                }
                 val currentMonitoringIds = monitoringStations.keys
                 val newMonitoring = dbMonitoring.filter { it.stationId !in currentMonitoringIds }
                 if (newMonitoring.isNotEmpty()) {
@@ -447,11 +500,12 @@ class LocationService : Service() {
                     if (!isPolling) {
                         startLocationUpdates()
                         lastLocationTimeMs = System.currentTimeMillis()
+                        lastFlpFixTimeMs = lastLocationTimeMs
                         watchdogHandler.postDelayed(watchdogRunnable, 30_000L)
                     }
                     if (newMonitoring.isNotEmpty()) {
                         getLastKnownLocation { loc ->
-                            if (loc != null) {
+                            if (loc != null && fixGuard.isFresh(SystemClock.elapsedRealtimeNanos(), loc.elapsedRealtimeNanos)) {
                                 for (s in newMonitoring) {
                                     val station = s.getStation() ?: continue
                                     s.currentDistanceKm = calculateDistance(loc.latitude, loc.longitude, station.lat, station.lon)
@@ -489,6 +543,13 @@ class LocationService : Service() {
     // ============================
 
     private fun processLocationUpdate(location: Location) {
+        // A cached lastLocation can be hours old and can arrive AFTER a fresh fix; if it lies inside the radius it
+        // would ring the alarm. Drop stale and out-of-order fixes before they reach the decision below.
+        val freshness = fixGuard.check(SystemClock.elapsedRealtimeNanos(), location.elapsedRealtimeNanos)
+        if (freshness != FixFreshness.Verdict.OK) {
+            Logger.log("FIX_REJECTED", extra = freshness.name)
+            return
+        }
         lastKnownAccuracyM = location.accuracy
         serviceScope.launch(Dispatchers.Default) {
             if (monitoringStations.isEmpty()) return@launch
@@ -523,11 +584,13 @@ class LocationService : Service() {
                         gateDecision.effectiveAccuracyMeters / 1000.0
                     }
                 }
-                val effectiveDistance = distance - accuracyKm
+                val effectiveDistance = AlarmMath.effectiveDistanceKm(distance, accuracyKm, active.alertDistanceKm)
 
                 if (needsInitialEvaluation.contains(active.stationId)) {
                     needsInitialEvaluation.remove(active.stationId)
-                    if (effectiveDistance <= active.alertDistanceKm) {
+                    // Only a fix that is SURELY inside (the far edge of its accuracy circle too) may silence the
+                    // alarm; an ambiguous one near the boundary must not.
+                    if (AlarmMath.isSurelyInside(distance, accuracyKm, active.alertDistanceKm)) {
                         waitingForExit.add(active.stationId)
                         Logger.log("WAITING_FOR_EXIT", active.stationId, "Re-armed while inside radius")
                     }
@@ -651,32 +714,17 @@ class LocationService : Service() {
             // execution: wake lock is already held, DB still ALERTING, alarm
             // never starts — a silent failure. Defaults match DataStore's
             // fresh-install defaults, so behaviour is identical to a new user.
-            val customUriStr = cachedAlarmSoundUri ?: try {
-                UserPreferences.alarmSoundUriFlow.first().also { cachedAlarmSoundUri = it }
-            } catch (e: Exception) {
-                Logger.error("PREF_READ_FAILED", e, extra = "alarmSoundUri")
-                ""
+            val customUriStr = cachedAlarmSoundUri ?: readPref("alarmSoundUri", UserPreferences.alarmSoundUriFlow, "") { cachedAlarmSoundUri = it }
+            // openInputStream() on a cloud-backed document (e.g. Drive) can block for seconds, and fireAlert runs on
+            // the main dispatcher. Probe on IO and give up after 2 s (-> default alarm sound) so a stalled provider
+            // can neither freeze the main thread nor hold the alarm back.
+            val customUri: android.net.Uri? = if (customUriStr.isBlank()) null else withTimeoutOrNull(2_000L) {
+                serviceScope.async(Dispatchers.IO) { resolveValidatedAlarmUri(customUriStr) }.await()
             }
-            val customUri: android.net.Uri? = resolveValidatedAlarmUri(customUriStr)
             val stationLabel = active.getStation()?.name ?: active.stationId
-            val ringSpeaker = cachedRingSpeakerWithHeadphones ?: try {
-                UserPreferences.ringSpeakerWithHeadphonesFlow.first().also { cachedRingSpeakerWithHeadphones = it }
-            } catch (e: Exception) {
-                Logger.error("PREF_READ_FAILED", e, extra = "ringSpeaker")
-                true
-            }
-            val escalating = cachedEscalatingAlarm ?: try {
-                UserPreferences.escalatingAlarmFlow.first().also { cachedEscalatingAlarm = it }
-            } catch (e: Exception) {
-                Logger.error("PREF_READ_FAILED", e, extra = "escalating")
-                true
-            }
-            val rampSecs = cachedRampSecs ?: try {
-                UserPreferences.escalatingAlarmRampSecsFlow.first().also { cachedRampSecs = it }
-            } catch (e: Exception) {
-                Logger.error("PREF_READ_FAILED", e, extra = "rampSecs")
-                UserPreferences.DEFAULT_RAMP_SECS
-            }
+            val ringSpeaker = cachedRingSpeakerWithHeadphones ?: readPref("ringSpeaker", UserPreferences.ringSpeakerWithHeadphonesFlow, true) { cachedRingSpeakerWithHeadphones = it }
+            val escalating = cachedEscalatingAlarm ?: readPref("escalating", UserPreferences.escalatingAlarmFlow, true) { cachedEscalatingAlarm = it }
+            val rampSecs = cachedRampSecs ?: readPref("rampSecs", UserPreferences.escalatingAlarmRampSecsFlow, UserPreferences.DEFAULT_RAMP_SECS) { cachedRampSecs = it }
             audio.playAlarmSound(customUri, ringSpeaker, escalating, rampSecs.takeIf { escalating } ?: 0) {
                 // Both custom and default URIs failed — escalate so the user
                 // doesn't think the alarm silently failed. The full-screen
@@ -694,13 +742,12 @@ class LocationService : Service() {
             audio.startVibrator()
         }
 
-        if (startedNewAlarm) {
-            val durationSecs = cachedAlarmDurationSecs ?: try {
-                UserPreferences.alarmDurationSecsFlow.first().also { cachedAlarmDurationSecs = it }
-            } catch (e: Exception) {
-                Logger.error("PREF_READ_FAILED", e, extra = "alarmDurationSecs")
-                UserPreferences.DEFAULT_ALARM_DURATION_SECS
-            }
+        // (Re)start the countdown for every alert that rings or vibrates. It used to start only for the first
+        // alarm, so a second station that fired while the first was still ringing inherited the first one's
+        // deadline and was auto-dismissed (PAUSED) after whatever ring time was left. A silent alert
+        // (no sound, no vibration) does not extend someone else's ring.
+        if (startedNewAlarm || ((active.sound || active.vibrate) && (audio.isAlarmRinging || audio.isVibrating))) {
+            val durationSecs = cachedAlarmDurationSecs ?: readPref("alarmDurationSecs", UserPreferences.alarmDurationSecsFlow, UserPreferences.DEFAULT_ALARM_DURATION_SECS) { cachedAlarmDurationSecs = it }
             val durationMs = durationSecs * 1000L
             audio.startTimeout(serviceScope, durationMs) {
                 Logger.breadcrumb("ALARM_TIMEOUT", extra = "Auto-dismissing after ${durationSecs}s")
@@ -726,6 +773,14 @@ class LocationService : Service() {
         // Replace the foreground "monitoring" notification for this station
         // with a proper alarm notification
         notifications.showAlert(active)
+    }
+
+    /** Reads a preference and caches it. An unreadable prefs file must never stop an alarm, hence [default]. */
+    private suspend fun <T> readPref(name: String, flow: Flow<T>, default: T, cache: (T) -> Unit): T = try {
+        flow.first().also(cache)
+    } catch (e: Exception) {
+        Logger.error("PREF_READ_FAILED", e, extra = name)
+        default
     }
 
     /**
@@ -775,6 +830,12 @@ class LocationService : Service() {
      */
     private fun handleTestAlarm() {
         serviceScope.launch {
+            // The test ends with audio.stopAll(), which would also silence (and cancel the countdown of) a REAL
+            // alarm that happens to be ringing. A test must never touch a real alarm.
+            if (alertingStationIds.isNotEmpty() || audio.isAlarmRinging) {
+                Logger.log("TEST_ALARM_SKIPPED", extra = "real alarm active")
+                return@launch
+            }
             val uriStr = cachedAlarmSoundUri ?: try {
                 UserPreferences.alarmSoundUriFlow.first()
             } catch (_: Exception) { "" }
@@ -826,14 +887,16 @@ class LocationService : Service() {
     //    NOTIFICATION ENGINE
     // ============================
 
-    private fun updateForegroundNotification(forceStartForeground: Boolean = false) {
+    private fun updateForegroundNotification(
+        forceStartForeground: Boolean = false,
+        preferLocationType: Boolean = true
+    ) {
         val text = when {
             monitoringStations.isNotEmpty() -> {
                 val nearest = monitoringStations.values.minByOrNull { it.currentDistanceKm ?: Double.MAX_VALUE }
                 val dist = nearest?.currentDistanceKm
                 if (dist != null) {
-                    val distStr = "%.1f".format(dist)
-                    getString(R.string.notif_nearest_format, nearest.getStation()?.name ?: "...", distStr)
+                    getString(R.string.notif_nearest_format, nearest.getStation()?.name ?: "...", formatDistance(dist, distanceUnit()))
                 } else {
                     getString(R.string.notif_monitoring_count_format, monitoringStations.size)
                 }
@@ -845,23 +908,81 @@ class LocationService : Service() {
         }
         val notif = notifications.buildForeground(text)
 
-        val newIsLocationActive = monitoringStations.isNotEmpty()
-        val typeChanged = locationForegroundActive != newIsLocationActive
-        locationForegroundActive = newIsLocationActive
+        // On a cold start (boot, geofence broadcast, app open) this runs before syncWithDatabase() has loaded any
+        // station, so monitoringStations is still empty. Choosing MEDIA_PLAYBACK in that moment is wrong and fatal on
+        // Android 15+ when the start came from BOOT_COMPLETED ("FGS type mediaPlayback not allowed to start from
+        // BOOT_COMPLETED"). A forced start therefore prefers LOCATION; MEDIA_PLAYBACK is only for an alarm that is
+        // ringing with nothing left to track. LOCATION also needs a location permission on Android 14+, otherwise
+        // startForeground() throws SecurityException.
+        val wantsLocation = monitoringStations.isNotEmpty() ||
+            (forceStartForeground && preferLocationType && alertingStationIds.isEmpty())
+        val newIsLocationActive = wantsLocation && hasLocationPermission()
+        if (forceStartForeground) typeSwitchRefused = false
+        val typeChanged = !typeSwitchRefused && locationForegroundActive != newIsLocationActive
 
         if (forceStartForeground || typeChanged) {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                val fgType = if (locationForegroundActive)
-                    ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
-                else
-                    ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK
-                startForeground(ServiceNotifications.FOREGROUND_NOTIFICATION_ID, notif, fgType)
-            } else {
-                startForeground(ServiceNotifications.FOREGROUND_NOTIFICATION_ID, notif)
+            if (!startForegroundSafely(notif, newIsLocationActive)) {
+                if (forceStartForeground) {
+                    // Not allowed to be a foreground service at all. Stop cleanly: staying alive without
+                    // startForeground() makes the OS kill the process (ForegroundServiceDidNotStartInTimeException).
+                    Logger.error("FGS_START_REFUSED_STOPPING", IllegalStateException("no foreground type accepted"))
+                    stopSelf()
+                } else {
+                    // A later type switch was refused: keep the current foreground state and just refresh the text.
+                    typeSwitchRefused = true
+                    notifications.notifyForeground(notif)
+                }
+            } else if (!forceStartForeground && locationForegroundActive != newIsLocationActive) {
+                // The OS accepted only the other type (e.g. it refused MEDIA_PLAYBACK and we stayed on LOCATION).
+                // Do not retry — and log — the refused switch on every later update.
+                typeSwitchRefused = true
             }
         } else {
             notifications.notifyForeground(notif)
         }
+    }
+
+    /** The user's display unit. DataStore serves this from memory; only called once a distance is known. */
+    private fun distanceUnit(): DistanceUnit = try {
+        DistanceUnit.fromPrefString(runBlocking { UserPreferences.distanceUnitFlow.first() })
+    } catch (_: Exception) {
+        DistanceUnit.KM
+    }
+
+    private fun hasLocationPermission(): Boolean =
+        ActivityCompat.checkSelfPermission(this, android.Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED ||
+            ActivityCompat.checkSelfPermission(this, android.Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+
+    /**
+     * Calls startForeground() with the wanted type and, if the platform refuses it, with the other one.
+     * Returns false only when neither is accepted. Catches SecurityException (missing permission) and
+     * ForegroundServiceStartNotAllowedException (API 31+) so a platform refusal can never crash the service —
+     * especially not at the moment an alarm is due.
+     */
+    private fun startForegroundSafely(notif: Notification, locationType: Boolean): Boolean {
+        val id = ServiceNotifications.FOREGROUND_NOTIFICATION_ID
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
+            return try {
+                startForeground(id, notif)
+                locationForegroundActive = locationType
+                true
+            } catch (e: Exception) {
+                Logger.error("FGS_START_FAILED", e)
+                false
+            }
+        }
+        val location = ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
+        val media = ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK
+        for (type in if (locationType) intArrayOf(location, media) else intArrayOf(media, location)) {
+            try {
+                startForeground(id, notif, type)
+                locationForegroundActive = (type == location)
+                return true
+            } catch (e: Exception) {
+                Logger.error("FGS_START_FAILED", e, extra = "type=$type")
+            }
+        }
+        return false
     }
 
     // ============================
@@ -869,9 +990,8 @@ class LocationService : Service() {
     // ============================
 
     private fun adjustPollingInterval() {
-        if (monitoringStations.isEmpty()) return
-
-        val minDistance = monitoringStations.values.minOfOrNull { it.currentDistanceKm ?: Double.MAX_VALUE } ?: return
+        // No known distance yet: keep the current (fast) gear and the coarse fallback until a fix arrives.
+        val minDistance = monitoringStations.values.mapNotNull { it.currentDistanceKm }.minOrNull() ?: return
 
         val newInterval = when {
             minDistance <= 5.0 -> 10_000L       // <= 5 km -> 10s (Fast-track)
@@ -915,6 +1035,9 @@ class LocationService : Service() {
             return
         }
 
+        // If this is the very first poll (no fix yet), start the cold-start hunt before the request is built.
+        if (lastLocationTimeMs == 0L) gpsCoordinator.startColdStartHunt()
+
         // During cold-start, poll aggressively at 5s HIGH_ACCURACY regardless
         // of distance gear — we need a real position to determine which gear.
         val effectivePriority = if (gpsCoordinator.isColdStartActive)
@@ -937,7 +1060,8 @@ class LocationService : Service() {
         // Configure the guardian so it can replay request+callback after nuclear reset
         flpGuardian.configure(
             request = request,
-            callbackFactory = { createLocationCallback() },
+            // Keep the fresh callback: a later restart must not re-register the one the dead client held.
+            callbackFactory = { createLocationCallback().also { locationCallback = it } },
             callback = locationCallback
         )
         flpGuardian.startLocationUpdates()
@@ -949,11 +1073,6 @@ class LocationService : Service() {
 
         // Start GNSS satellite monitoring for telemetry
         gpsCoordinator.startGnssMonitoring()
-
-        // If this is the very first poll (no fix yet), start cold-start hunt
-        if (lastLocationTimeMs == 0L && !gpsCoordinator.isColdStartActive) {
-            gpsCoordinator.startColdStartHunt()
-        }
     }
 
     private fun restartLocationUpdates() {
@@ -1113,7 +1232,7 @@ class LocationService : Service() {
         // Only true system doze — prolonged stillness + screen off. Screen-off
         // alone is common on a train ride, so we do NOT suppress on that.
         val pm = getSystemService(Context.POWER_SERVICE) as? PowerManager ?: return false
-        return Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && pm.isDeviceIdleMode
+        return pm.isDeviceIdleMode
     }
 
     // ── Analytics banding helpers ─────────────────────────────────────────

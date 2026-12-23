@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">주소 로딩 중...</string>
     <string name="map_perimeter">반경</string>
     <string name="map_set_alarm">알람 설정</string>
-    <string name="map_view_focus_radius_format">경고 반경: %s km</string>
+    <string name="map_view_focus_radius_format">경고 반경: %s</string>
     <string name="map_hint_railway_station">인도 · 철도역</string>
 
     <string name="alarm_screen_wake_up">일어나세요!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">%s 오디오 오류 — 진동만 작동.</string>
     <string name="notif_boot_restart_title">재시작 필요</string>
     <string name="notif_boot_restart_body">StationAlarm을 열어 알람을 다시 활성화하세요.</string>
-    <string name="notif_nearest_format">가장 가까운 역: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">가장 가까운 역: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">역 %d개 모니터링 중...</string>
     <string name="notif_monitoring_default">역 모니터링 중...</string>
     <string name="notif_alarm_ringing_count_format">알람 울리는 중 — %d개 역 도달</string>

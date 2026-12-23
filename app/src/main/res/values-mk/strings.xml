@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Се вчитува адресата…</string>
     <string name="map_perimeter">Периметар</string>
     <string name="map_set_alarm">Постави аларм</string>
-    <string name="map_view_focus_radius_format">Радиус на предупредување: %s км</string>
+    <string name="map_view_focus_radius_format">Радиус на предупредување: %s</string>
     <string name="map_hint_railway_station">Индија · Железничка станица</string>
 
     <string name="alarm_screen_wake_up">Разбудете се!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Грешка во аудио системот во %s — само вибрации.</string>
     <string name="notif_boot_restart_title">Потребно е рестартирање</string>
     <string name="notif_boot_restart_body">Отворете го StationAlarm за повторно да ги активирате алармите.</string>
-    <string name="notif_nearest_format">Најблиска станица: %1$s — %2$s км</string>
+    <string name="notif_nearest_format">Најблиска станица: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Следени станици: %d…</string>
     <string name="notif_monitoring_default">Следење на станици…</string>
     <string name="notif_alarm_ringing_count_format">Алармот заѕвонува — достигнати станици: %d</string>

@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">正在載入地址…</string>
     <string name="map_perimeter">範圍</string>
     <string name="map_set_alarm">設定鬧鐘</string>
-    <string name="map_view_focus_radius_format">提醒半徑：%s 公里</string>
+    <string name="map_view_focus_radius_format">提醒半徑：%s</string>
     <string name="map_hint_railway_station">印度 · 火車站</string>
 
     <string name="alarm_screen_wake_up">快醒醒！</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">音訊系統於 %s 發生錯誤 — 僅震動。</string>
     <string name="notif_boot_restart_title">需要重新啟動</string>
     <string name="notif_boot_restart_body">請開啟 StationAlarm，重新啟用您的鬧鐘。</string>
-    <string name="notif_nearest_format">最近的車站：%1$s — %2$s 公里</string>
+    <string name="notif_nearest_format">最近的車站：%1$s — %2$s</string>
     <string name="notif_monitoring_count_format">正在監控 %d 個車站…</string>
     <string name="notif_monitoring_default">正在監控車站…</string>
     <string name="notif_alarm_ringing_count_format">鬧鐘響起 — 已抵達 %d 個車站</string>

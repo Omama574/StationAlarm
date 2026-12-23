@@ -28,34 +28,39 @@ internal class ServiceNotifications(private val context: Context) {
         const val AUDIO_FAILURE_NOTIFICATION_ID = 12346
         const val EXTRA_STATION_NAME = "stationName"
         const val CHANNEL_ID = "location_channel"
-        const val ALARM_CHANNEL_ID = "alarm_channel"
+        // v2: the original channel had the default notification sound and cannot be changed after creation.
+        const val ALARM_CHANNEL_ID = "alarm_channel_v2"
+        private const val LEGACY_ALARM_CHANNEL_ID = "alarm_channel"
     }
 
     private val manager: NotificationManager
         get() = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
 
     fun createChannels() {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            val channel = NotificationChannel(
-                CHANNEL_ID,
-                context.getString(R.string.notif_channel_service),
-                NotificationManager.IMPORTANCE_LOW
-            ).apply { description = context.getString(R.string.notif_channel_service_desc) }
-            val alarmChannel = NotificationChannel(
-                ALARM_CHANNEL_ID,
-                context.getString(R.string.notif_channel_alerts),
-                NotificationManager.IMPORTANCE_HIGH
-            ).apply {
-                description = context.getString(R.string.notif_channel_alerts_desc)
-                // Without this, Do Not Disturb suppresses the full-screen alert
-                // intent that's the only way the user sees the alarm screen on
-                // a locked device. CATEGORY_ALARM alone isn't enough on stock
-                // Pixels and most OEM ROMs.
-                setBypassDnd(true)
-            }
-            manager.createNotificationChannel(channel)
-            manager.createNotificationChannel(alarmChannel)
+        val channel = NotificationChannel(
+            CHANNEL_ID,
+            context.getString(R.string.notif_channel_service),
+            NotificationManager.IMPORTANCE_LOW
+        ).apply { description = context.getString(R.string.notif_channel_service_desc) }
+        val alarmChannel = NotificationChannel(
+            ALARM_CHANNEL_ID,
+            context.getString(R.string.notif_channel_alerts),
+            NotificationManager.IMPORTANCE_HIGH
+        ).apply {
+            description = context.getString(R.string.notif_channel_alerts_desc)
+            // Without this, Do Not Disturb suppresses the full-screen alert
+            // intent that's the only way the user sees the alarm screen on
+            // a locked device. CATEGORY_ALARM alone isn't enough on stock
+            // Pixels and most OEM ROMs.
+            setBypassDnd(true)
+            // The alarm plays its own audio and vibration (and honours the per-alarm Sound / Vibrate
+            // switches). A default channel sound would add a second beep on top of it and ignore "Sound off".
+            setSound(null, null)
+            enableVibration(false)
         }
+        manager.deleteNotificationChannel(LEGACY_ALARM_CHANNEL_ID)
+        manager.createNotificationChannel(channel)
+        manager.createNotificationChannel(alarmChannel)
     }
 
     fun buildForeground(text: String): Notification {

@@ -158,10 +158,11 @@ class LocationServiceAlertDecisionTest {
 
     @Test
     fun poorAccuracy_whoseCircleReachesTheRadius_alertsEarly() {
-        // 4.0 km away, radius 3.0 km, 1.5 km accuracy: the user could already be at 2.5 km -> conservative alarm.
-        // (A demoted fix is not discarded: the buffer arithmetic still decides, per the LocationService comment.)
+        // Radius 3.0 km, 1.5 km accuracy: a poor fix may ring the alarm early, but by at most a quarter of the radius.
         val s = armed(radiusKm = 3.0)
         rig.process(rig.fixAtKm(4.0, accuracyM = 1500f))
+        assertQuiet(s)
+        rig.process(rig.fixAtKm(3.7, accuracyM = 1500f))
         assertAlerting(s)
     }
 
@@ -220,19 +221,16 @@ class LocationServiceAlertDecisionTest {
     }
 
     @Test
-    fun initialEvaluation_usesTheAccuracyBuffer_soABlurryFirstFixCanParkTheStationInWaitMode() {
-        val s = armed(radiusKm = 3.0, waitForInitialEvaluation = true)
+    fun initialEvaluation_onlyAFixThatIsSurelyInsideSilencesTheAlarm() {
+        val blurry = armed(radiusKm = 3.0, waitForInitialEvaluation = true)
+        rig.process(rig.fixAtKm(3.5, accuracyM = 800f)) // may or may not be inside: must not be silenced
+        assertFalse(rig.waitingForExit.contains(blurry.stationId))
+        assertAlerting(blurry)
 
-        rig.process(rig.fixAtKm(3.5, accuracyM = 800f)) // buffered 2.7 km: "inside"
-        assertTrue(rig.waitingForExit.contains(s.stationId))
-        assertQuiet(s)
-
-        rig.process(rig.fixAtKm(3.5, accuracyM = 10f)) // buffered 3.49 km: outside -> wait flag cleared
-        assertFalse(rig.waitingForExit.contains(s.stationId))
-        assertQuiet(s)
-
-        rig.process(rig.fixAtKm(2.0, accuracyM = 10f))
-        assertAlerting(s)
+        val inside = armed(radiusKm = 3.0, waitForInitialEvaluation = true)
+        rig.process(rig.fixAtKm(2.0, accuracyM = 800f)) // 2.8 km at worst: surely inside
+        assertTrue(rig.waitingForExit.contains(inside.stationId))
+        assertQuiet(inside)
     }
 
     @Test

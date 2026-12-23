@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Загрузка адреса...</string>
     <string name="map_perimeter">Периметр</string>
     <string name="map_set_alarm">Установить будильник</string>
-    <string name="map_view_focus_radius_format">Радиус оповещения: %s км</string>
+    <string name="map_view_focus_radius_format">Радиус оповещения: %s</string>
     <string name="map_hint_railway_station">Индия · Железнодорожная станция</string>
 
     <string name="alarm_screen_wake_up">Просыпайтесь!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Ошибка звуковой системы в %s — только вибрация.</string>
     <string name="notif_boot_restart_title">Требуется перезапуск</string>
     <string name="notif_boot_restart_body">Откройте StationAlarm для повторного включения будильников.</string>
-    <string name="notif_nearest_format">Ближайшая станция: %1$s — %2$s км</string>
+    <string name="notif_nearest_format">Ближайшая станция: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Отслеживание %d станц(ии/ий)...</string>
     <string name="notif_monitoring_default">Отслеживание станций...</string>
     <string name="notif_alarm_ringing_count_format">Будильник звонит — достигнуто %d станц(ия/ии)</string>

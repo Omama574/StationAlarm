@@ -105,7 +105,7 @@
     <string name="map_pin_loading_address">చిరునామా లోడవుతోంది...</string>
     <string name="map_perimeter">పరిధి</string>
     <string name="map_set_alarm">అలారం సెట్ చేయి</string>
-    <string name="map_view_focus_radius_format">అలర్ట్ రేడియస్: %s కి.మీ</string>
+    <string name="map_view_focus_radius_format">అలర్ట్ రేడియస్: %s</string>
     <string name="map_hint_railway_station">భారతదేశం · రైల్వే స్టేషన్</string>
 
     <!-- Alarm screen -->
@@ -207,7 +207,7 @@
     <string name="notif_audio_failure_body_format">%s వద్ద ఆడియో సిస్టమ్ ఎర్రర్ — వైబ్రేషన్ మాత్రమే.</string>
     <string name="notif_boot_restart_title">రీస్టార్ట్ అవసరం</string>
     <string name="notif_boot_restart_body">మీ అలారాలను మళ్ళీ యాక్టివేట్ చేయడానికి StationAlarm తెరువు.</string>
-    <string name="notif_nearest_format">సమీపంలోని స్టేషన్: %1$s — %2$s కి.మీ</string>
+    <string name="notif_nearest_format">సమీపంలోని స్టేషన్: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d స్టేషన్(లు) మానిటర్ చేస్తోంది...</string>
     <string name="notif_monitoring_default">స్టేషన్లు మానిటర్ చేస్తోంది...</string>
     <string name="notif_alarm_ringing_count_format">అలారం రింగ్ అవుతోంది — %d స్టేషన్(లు) చేరుకున్నాయి</string>

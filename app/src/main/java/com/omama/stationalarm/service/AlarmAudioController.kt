@@ -46,6 +46,8 @@ internal class AlarmAudioController(private val context: Context) {
     private var ringSpeakerWithHeadphones: Boolean = true
     private var routedAudioAttributes: AudioAttributes? = null
     private var terminalFailureCallback: (() -> Unit)? = null
+    /** The user's alarm volume from before this ring raised it to maximum; given back when the ring ends. */
+    private var volumeBeforeRing: Int? = null
 
     // Volume ramp state — fields written on main thread only (playAlarmSound / stopAlarmSound).
     // currentRampVolume is read from setOnPreparedListener (also main thread via MediaPlayer default).
@@ -123,22 +125,13 @@ internal class AlarmAudioController(private val context: Context) {
             .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
             .build()
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            val request = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE)
-                .setAudioAttributes(audioAttributes)
-                .setAcceptsDelayedFocusGain(true)
-                .setOnAudioFocusChangeListener(audioFocusChangeListener)
-                .build()
-            audioFocusRequest = request
-            audioManager.requestAudioFocus(request)
-        } else {
-            @Suppress("DEPRECATION")
-            audioManager.requestAudioFocus(
-                audioFocusChangeListener,
-                AudioManager.STREAM_ALARM,
-                AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE
-            )
-        }
+        val request = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE)
+            .setAudioAttributes(audioAttributes)
+            .setAcceptsDelayedFocusGain(true)
+            .setOnAudioFocusChangeListener(audioFocusChangeListener)
+            .build()
+        audioFocusRequest = request
+        audioManager.requestAudioFocus(request)
 
         isAlarmRinging = true
 
@@ -195,27 +188,42 @@ internal class AlarmAudioController(private val context: Context) {
     }
 
     fun stopAlarmSound() {
-        if (isAlarmRinging) {
-            mainHandler.removeCallbacks(volumeRampRunnable)
-            currentRampVolume = 1.0f
-            releaseRoutePlayers()
-            isAlarmRinging = false
+        if (isAlarmRinging) endRing(context.getSystemService(Context.AUDIO_SERVICE) as AudioManager)
+    }
 
-            val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
-            unregisterAudioDeviceCallback(audioManager)
-            abandonAudioFocus(audioManager)
-            activeAlarmUri = null
-            defaultAlarmUri = null
-            routedAudioAttributes = null
-            externalOutputDevice = null
-            terminalFailureCallback = null
+    private fun endRing(audioManager: AudioManager) {
+        mainHandler.removeCallbacks(volumeRampRunnable)
+        currentRampVolume = 1.0f
+        releaseRoutePlayers()
+        isAlarmRinging = false
+        unregisterAudioDeviceCallback(audioManager)
+        abandonAudioFocus(audioManager)
+        restoreVolume(audioManager)
+        activeAlarmUri = null
+        defaultAlarmUri = null
+        routedAudioAttributes = null
+        externalOutputDevice = null
+        terminalFailureCallback = null
+    }
+
+    /** Undoes our own change only: a volume the user picked while the alarm was ringing stays. */
+    private fun restoreVolume(audioManager: AudioManager) {
+        val before = volumeBeforeRing ?: return
+        volumeBeforeRing = null
+        if (audioManager.getStreamVolume(AudioManager.STREAM_ALARM) != audioManager.getStreamMaxVolume(AudioManager.STREAM_ALARM)) return
+        try {
+            audioManager.setStreamVolume(AudioManager.STREAM_ALARM, before, 0)
+        } catch (e: SecurityException) {
+            Log.w(tag, "Could not restore the alarm volume", e)
         }
     }
 
     private fun rebuildRoutes(audioManager: AudioManager) {
         val uri = activeAlarmUri ?: return
         val attributes = routedAudioAttributes ?: return
-        val externalDevice = findExternalOutputDevice(audioManager)
+        // Routing a player to a specific device (setPreferredDevice) is API 28+. Below that there is one default
+        // route, so only the speaker/default player is used.
+        val externalDevice = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) findExternalOutputDevice(audioManager) else null
         val shouldUseSpeaker = ringSpeakerWithHeadphones || externalDevice == null
 
         if (shouldUseSpeaker) {
@@ -263,11 +271,13 @@ internal class AlarmAudioController(private val context: Context) {
         preferredDevice: AudioDeviceInfo?,
         route: AlarmRoute
     ): MediaPlayer? {
+        val mp = MediaPlayer()
         return try {
-            val mp = MediaPlayer()
             mp.setDataSource(context, uri)
             mp.setAudioAttributes(audioAttributes)
-            if (preferredDevice != null) {
+            // MediaPlayer.setPreferredDevice needs API 28. Calling it on API 26/27 throws NoSuchMethodError, which
+            // the surrounding catch (Exception) does not catch — the service would die when the alarm is due.
+            if (preferredDevice != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
                 if (!mp.setPreferredDevice(preferredDevice)) {
                     Log.w(tag, "Preferred audio route was rejected: route=$route type=${preferredDevice.type}")
                     mp.release()
@@ -278,7 +288,13 @@ internal class AlarmAudioController(private val context: Context) {
             mp.setOnPreparedListener {
                 mp.setVolume(currentRampVolume, currentRampVolume)
                 val maxVolume = audioManager.getStreamMaxVolume(AudioManager.STREAM_ALARM)
-                audioManager.setStreamVolume(AudioManager.STREAM_ALARM, maxVolume, 0)
+                if (volumeBeforeRing == null) volumeBeforeRing = audioManager.getStreamVolume(AudioManager.STREAM_ALARM)
+                try {
+                    audioManager.setStreamVolume(AudioManager.STREAM_ALARM, maxVolume, 0)
+                } catch (e: SecurityException) {
+                    // Some ROMs refuse volume changes while Do Not Disturb policy is active. Ring at the current volume.
+                    Log.w(tag, "Could not raise the alarm volume", e)
+                }
                 mp.start()
             }
             mp.setOnErrorListener { _, what, extra ->
@@ -291,6 +307,7 @@ internal class AlarmAudioController(private val context: Context) {
             mp
         } catch (e: Exception) {
             Log.w(tag, "Failed to start $route alarm route for uri=$uri", e)
+            mp.release()
             null
         }
     }
@@ -348,18 +365,8 @@ internal class AlarmAudioController(private val context: Context) {
     private fun finishTerminalFailure(audioManager: AudioManager, reason: String) {
         if (!isAlarmRinging) return
         Log.e(tag, reason)
-        mainHandler.removeCallbacks(volumeRampRunnable)
-        currentRampVolume = 1.0f
-        releaseRoutePlayers()
-        unregisterAudioDeviceCallback(audioManager)
-        abandonAudioFocus(audioManager)
-        isAlarmRinging = false
-        activeAlarmUri = null
-        defaultAlarmUri = null
-        routedAudioAttributes = null
-        externalOutputDevice = null
         val callback = terminalFailureCallback
-        terminalFailureCallback = null
+        endRing(audioManager)
         callback?.invoke()
     }
 
@@ -399,13 +406,8 @@ internal class AlarmAudioController(private val context: Context) {
     }
 
     private fun abandonAudioFocus(audioManager: AudioManager) {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            audioFocusRequest?.let { audioManager.abandonAudioFocusRequest(it) }
-            audioFocusRequest = null
-        } else {
-            @Suppress("DEPRECATION")
-            audioManager.abandonAudioFocus(audioFocusChangeListener)
-        }
+        audioFocusRequest?.let { audioManager.abandonAudioFocusRequest(it) }
+        audioFocusRequest = null
     }
 
     private fun releaseRoutePlayers() {
@@ -481,13 +483,12 @@ internal class AlarmAudioController(private val context: Context) {
     fun startVibrator() {
         if (isVibrating) return
         isVibrating = true
-        val vibrator = vibrator()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            vibrator.vibrate(VibrationEffect.createWaveform(longArrayOf(0, 1000, 1000), 1))
-        } else {
-            @Suppress("DEPRECATION")
-            vibrator.vibrate(longArrayOf(0, 1000, 1000), 1)
-        }
+        // Marked as an alarm, otherwise Do Not Disturb may swallow it (this overload works on every supported API).
+        @Suppress("DEPRECATION")
+        vibrator().vibrate(
+            VibrationEffect.createWaveform(longArrayOf(0, 1000, 1000), 1),
+            AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ALARM).build()
+        )
     }
 
     fun stopVibrator() {

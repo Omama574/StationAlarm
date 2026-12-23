@@ -10,7 +10,6 @@ import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -97,7 +96,6 @@ class LocationServiceForegroundNotificationTest {
         assertEquals("Alarm ringing — 1 station(s) reached", text(n!!))
     }
 
-    @Ignore("BUG (UX): LocationService.kt:835-836 formats the nearest distance as \"%.1f\" kilometres and R.string.notif_nearest_format hard-codes \" km\", so the ongoing notification ignores the user's miles preference that every Compose screen honours via formatDistance()/LocalDistanceUnit")
     @Test
     fun theForegroundNotificationShouldHonourTheMilesPreference() {
         // DistanceUnit says "only the display layer converts" and every Compose screen uses formatDistance() with

@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Įkeliamas adresas...</string>
     <string name="map_perimeter">Zona</string>
     <string name="map_set_alarm">Nustatyti žadintuvą</string>
-    <string name="map_view_focus_radius_format">Įspėjimo spindulys: %s km</string>
+    <string name="map_view_focus_radius_format">Įspėjimo spindulys: %s</string>
     <string name="map_hint_railway_station">Indija · Geležinkelio stotis</string>
 
     <string name="alarm_screen_wake_up">Kelkitės!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Garso sistemos klaida (%s) — tik vibracija.</string>
     <string name="notif_boot_restart_title">Reikia paleisti iš naujo</string>
     <string name="notif_boot_restart_body">Atidarykite „StationAlarm“, kad vėl įjungtumėte žadintuvus.</string>
-    <string name="notif_nearest_format">Artimiausia stotis: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Artimiausia stotis: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Stebima stočių: %d...</string>
     <string name="notif_monitoring_default">Stebimos stotys...</string>
     <string name="notif_alarm_ringing_count_format">Žadintuvas skamba — pasiektų stočių: %d</string>

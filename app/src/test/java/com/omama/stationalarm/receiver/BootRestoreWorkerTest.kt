@@ -19,7 +19,6 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -203,13 +202,6 @@ class BootRestoreWorkerTest {
         assertEquals("Open StationAlarm to re-arm your alarms.", notification.extras.getCharSequence("android.text").toString())
     }
 
-    @Ignore(
-        "BUG: BootRestoreWorker.kt:104 posts the 'Restart needed' escalation on ServiceNotifications.CHANNEL_ID " +
-            "('location_channel', IMPORTANCE_LOW) even though it asks for PRIORITY_HIGH. On Android 8+ the channel's " +
-            "importance wins, so the one message that tells the user their alarms are NOT armed after a reboot is " +
-            "posted silently with no heads-up. Expected: a channel with importance >= IMPORTANCE_DEFAULT " +
-            "(e.g. alarm_channel). Actual: IMPORTANCE_LOW."
-    )
     @Test
     fun theRestartNeededNotice_isPostedOnAChannelThatCanActuallyAlertTheUser() = runTest {
         repo.insert(repo.station("my-stop", status = "MONITORING"))

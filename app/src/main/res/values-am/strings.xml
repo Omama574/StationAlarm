@@ -106,7 +106,7 @@
     <string name="map_pin_loading_address">አድራሻ በመጫን ላይ...</string>
     <string name="map_perimeter">ወሰን</string>
     <string name="map_set_alarm">ማንቂያ አዘጋጅ</string>
-    <string name="map_view_focus_radius_format">የማንቂያ ራዲየስ: %s ኪ.ሜ</string>
+    <string name="map_view_focus_radius_format">የማንቂያ ራዲየስ: %s</string>
     <string name="map_hint_railway_station">ህንድ · የባቡር ጣቢያ</string>
 
     <!-- Alarm screen -->
@@ -208,7 +208,7 @@
     <string name="notif_audio_failure_body_format">%s ላይ የድምፅ ስርዓት ስህተት — ንዝረት ብቻ።</string>
     <string name="notif_boot_restart_title">ዳግም መጀመር ያስፈልጋል</string>
     <string name="notif_boot_restart_body">ማንቂያዎችዎን እንደገና ለማዘጋጀት StationAlarmን ይክፈቱ።</string>
-    <string name="notif_nearest_format">በጣም ቅርብ ጣቢያ: %1$s — %2$s ኪ.ሜ</string>
+    <string name="notif_nearest_format">በጣም ቅርብ ጣቢያ: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d ጣቢያዎችን በመከታተል ላይ...</string>
     <string name="notif_monitoring_default">ጣቢያዎችን በመከታተል ላይ...</string>
     <string name="notif_alarm_ringing_count_format">ማንቂያ እየደወለ ነው — %d ጣቢያዎች ደርሰዋል</string>

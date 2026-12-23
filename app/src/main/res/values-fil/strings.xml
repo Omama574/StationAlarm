@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Nilo-load ang address…</string>
     <string name="map_perimeter">Perimetro</string>
     <string name="map_set_alarm">Magtakda ng Alarm</string>
-    <string name="map_view_focus_radius_format">Radius ng alerto: %s km</string>
+    <string name="map_view_focus_radius_format">Radius ng alerto: %s</string>
     <string name="map_hint_railway_station">India · Istasyon ng Tren</string>
 
     <string name="alarm_screen_wake_up">Gumising na!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">May error sa audio system noong %s — vibration lang.</string>
     <string name="notif_boot_restart_title">Kailangang mag-restart</string>
     <string name="notif_boot_restart_body">Buksan ang StationAlarm para muling i-set up ang mga alarm mo.</string>
-    <string name="notif_nearest_format">Pinakamalapit na istasyon: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Pinakamalapit na istasyon: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Sinusubaybayan ang %d istasyon…</string>
     <string name="notif_monitoring_default">Sinusubaybayan ang mga istasyon…</string>
     <string name="notif_alarm_ringing_count_format">Tumutunog ang alarm — nakarating sa %d istasyon</string>

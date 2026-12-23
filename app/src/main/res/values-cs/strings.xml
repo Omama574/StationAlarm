@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Načítání adresy…</string>
     <string name="map_perimeter">Okruh</string>
     <string name="map_set_alarm">Nastavit budík</string>
-    <string name="map_view_focus_radius_format">Poloměr upozornění: %s km</string>
+    <string name="map_view_focus_radius_format">Poloměr upozornění: %s</string>
     <string name="map_hint_railway_station">Indie · Železniční stanice</string>
 
     <string name="alarm_screen_wake_up">Vstávejte!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Chyba zvukového systému v %s — pouze vibrace.</string>
     <string name="notif_boot_restart_title">Nutné opětovné spuštění</string>
     <string name="notif_boot_restart_body">Otevřete StationAlarm a znovu zapněte své budíky.</string>
-    <string name="notif_nearest_format">Nejbližší stanice: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Nejbližší stanice: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Sledované stanice: %d…</string>
     <string name="notif_monitoring_default">Sledování stanic…</string>
     <string name="notif_alarm_ringing_count_format">Budík zvoní — dosaženo stanic: %d</string>

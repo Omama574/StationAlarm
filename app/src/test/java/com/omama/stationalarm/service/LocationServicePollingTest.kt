@@ -8,7 +8,6 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -133,7 +132,6 @@ class LocationServicePollingTest {
         assertGear("empty set", 123_456L, balanced)
     }
 
-    @Ignore("BUG: LocationService.kt:874 maps an unknown distance (currentDistanceKm == null) to Double.MAX_VALUE, so adjustPollingInterval() picks the 10 min / BALANCED gear (876-890). onColdStartComplete (171-179) calls it when the 90 s cold-start hunt ends without any fix, so a no-fix cold start drops to BALANCED 10 min polling and the watchdog then tolerates 30 min of silence (tier 1 = 3 x interval)")
     @Test
     fun unknownDistance_mustNotSelectTheSlowestGear() {
         // Right after a cold start (no last-known location, no fix yet) every station's currentDistanceKm is
@@ -150,7 +148,6 @@ class LocationServicePollingTest {
         assertGear("gear after adjusting with an unknown distance", 10_000L, high)
     }
 
-    @Ignore("BUG: same root cause as above (LocationService.kt:874): the unknown distance counts as >= 60 s gear, so lines 903-905 disarm the 30 s emergency coarse fallback exactly when no fix has been received at all (e.g. when the 90 s cold-start hunt that armed it ends)")
     @Test
     fun unknownDistance_mustNotDisarmTheEmergencyCoarseFallback() {
         // Same root cause: the "gear >= 1 min => disarm the 30 s coarse fallback" rule fires for an
@@ -377,7 +374,6 @@ class LocationServicePollingTest {
         assertEquals(300_000L, rig.fakeFlp.registrations.last().request.intervalMillis)
     }
 
-    @Ignore("BUG: LocationService.kt:925-928 picks the request interval from gpsCoordinator.isColdStartActive, but the hunt is only started at 954-956, after the first request was built and registered, so the documented 5 s aggressive first-fix request is never used for the first registration (only after a later restart)")
     @Test
     fun theFirstRegistrationDuringColdStart_shouldAlreadyBeTheFiveSecondRequest() {
         // Documented: "Cold-Start Hunter: aggressive first-fix mode ... sets polling to 5 s" and the comment in

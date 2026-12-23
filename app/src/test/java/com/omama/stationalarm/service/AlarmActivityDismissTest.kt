@@ -14,7 +14,6 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Robolectric
@@ -64,6 +63,21 @@ class AlarmActivityDismissTest {
         val activity = launch()
 
         assertTrue(activity.window.attributes.flags and WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON != 0)
+    }
+
+    @Test
+    fun aSecondAlarmWhileTheFirstIsOnScreen_isShownAfterTheFirstIsDismissed() {
+        val activity = launch("stop-a")
+        fun alarm(id: String) = Intent(app, AlarmActivity::class.java).putExtra("stationId", id)
+        controller!!.newIntent(alarm("stop-a")) // tapping the notification of the alarm already on screen
+        controller!!.newIntent(alarm("stop-b"))
+        assertNull(shadowOf(activity).nextStartedActivity)
+
+        press(activity, KeyEvent.KEYCODE_VOLUME_DOWN)
+
+        assertEquals("stop-a", shadowOf(app).nextStartedService.getStringExtra("stationId"))
+        assertEquals("stop-b", shadowOf(activity).nextStartedActivity.getStringExtra("stationId"))
+        assertNull(shadowOf(activity).nextStartedActivity)
     }
 
     @Test
@@ -123,12 +137,6 @@ class AlarmActivityDismissTest {
         assertFalse(activity.isFinishing)
     }
 
-    @Ignore(
-        "BUG: AlarmActivity.kt:105-112 + strings.xml alarm_screen_press_button_hint. The alarm screen tells the " +
-            "user 'Press any physical button to dismiss', but onKeyDown only handles VOLUME_UP / VOLUME_DOWN / " +
-            "VOLUME_MUTE. Expected: other hardware buttons (headset hook, media keys, camera) dismiss too, as the " +
-            "text promises. Actual: they are ignored. Low severity (UX mismatch)."
-    )
     @Test
     fun anyOtherHardwareButtonDismissesToo_asTheOnScreenHintPromises() {
         val activity = launch("my-stop")
@@ -139,13 +147,6 @@ class AlarmActivityDismissTest {
         assertTrue(activity.isFinishing)
     }
 
-    @Ignore(
-        "BUG: AlarmActivity.kt:91-94 sets `dismissed = true` BEFORE checking stationId. Opened without a " +
-            "stationId extra (never produced by ServiceNotifications today, so latent) the first press " +
-            "swallows the dismissal: nothing is sent, the screen does not close, and every later press is " +
-            "ignored by the `dismissed` guard, so the user is stuck on the alarm screen. " +
-            "Expected: the screen still closes. Actual: it stays open."
-    )
     @Test
     fun withoutAStationId_theScreenStillCloses() {
         val activity = launch(stationId = null)

@@ -41,8 +41,6 @@ object AppRemoteConfig {
     const val DEFAULT_MAINTENANCE_MESSAGE: String = ""
     const val DEFAULT_FEATURE_FLAGS: String = "{}"
 
-    /** Fallback shown when maintenance_mode is true but maintenance_message is empty. */
-    const val FALLBACK_MAINTENANCE_BODY = "Service temporarily unavailable. We're working on it."
 
     private val _minSupportedAppVersion = MutableStateFlow(DEFAULT_MIN_SUPPORTED_VERSION)
     val minSupportedAppVersionFlow: StateFlow<Long> = _minSupportedAppVersion.asStateFlow()

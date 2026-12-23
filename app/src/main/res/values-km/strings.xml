@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">កំពុងផ្ទុកអាសយដ្ឋាន…</string>
     <string name="map_perimeter">បរិមាត្រ</string>
     <string name="map_set_alarm">កំណត់ម៉ោងរោទិ៍</string>
-    <string name="map_view_focus_radius_format">កាំជូនដំណឹង៖ %s គ.ម</string>
+    <string name="map_view_focus_radius_format">កាំជូនដំណឹង៖ %s</string>
     <string name="map_hint_railway_station">ឥណ្ឌា · ស្ថានីរថភ្លើង</string>
 
     <string name="alarm_screen_wake_up">ភ្ញាក់ឡើង!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">កំហុសប្រព័ន្ធសំឡេងនៅ %s — ញ័រតែប៉ុណ្ណោះ។</string>
     <string name="notif_boot_restart_title">ត្រូវការចាប់ផ្តើមឡើងវិញ</string>
     <string name="notif_boot_restart_body">បើក StationAlarm ដើម្បីកំណត់ម៉ោងរោទិ៍របស់អ្នកឡើងវិញ។</string>
-    <string name="notif_nearest_format">ស្ថានីជិតបំផុត៖ %1$s — %2$s គ.ម</string>
+    <string name="notif_nearest_format">ស្ថានីជិតបំផុត៖ %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">កំពុងតាមដាន %d ស្ថានី…</string>
     <string name="notif_monitoring_default">កំពុងតាមដានស្ថានី…</string>
     <string name="notif_alarm_ringing_count_format">ម៉ោងរោទិ៍កំពុងរោទិ៍ — បានដល់ %d ស្ថានី</string>

@@ -58,14 +58,7 @@ class GeofenceManagerTest {
     ): Result<Unit> = GeofenceManager.addGeofencesForStation(
         context = app,
         stationId = stationId,
-        radiusLevel8M = 203_000f,
-        radiusLevel7M = 153_000f,
-        radiusLevel6M = 103_000f,
-        radiusLevel5M = 63_000f,
-        radiusLevel4M = 43_000f,
-        radiusLevel3M = 33_000f,
-        radiusLevel2M = 8_000f,
-        radiusLevel1M = 3_000f,
+        levelRadiiM = listOf(3_000f, 8_000f, 33_000f, 43_000f, 63_000f, 103_000f, 153_000f, 203_000f),
         alertDistanceM = alertM
     )
 

@@ -100,7 +100,7 @@ Station selected → StationConfigBottomSheet → radius/sound/vibrate config
 ## Localization
 
 - **Strings:** every user-facing literal lives in `res/values/strings.xml` (~238 entries grouped by screen).
-- **Per-app locale:** `data/UserPreferences.appLocaleFlow` stores `"system"` (default) or a BCP 47 tag. `StationAlarmApplication.applyPersistedLocale()` reads it at process start and calls `AppCompatDelegate.setApplicationLocales(...)` BEFORE any Activity is created.
+- **Per-app locale:** `util/AppLocaleController` uses the platform `LocaleManager` (Android 13+), which stores the choice. Older phones follow the system language. See `docs/LOCALIZATION.md`.
 - **Picker:** Settings → Language section. Lists **22 options**: System default + 21 languages. `SettingsScreen.kt` `languageOptions` list drives the UI; `locales_config.xml` drives the Android 13+ system picker.
 - **Shipped locales (21):**
 
@@ -129,7 +129,7 @@ Station selected → StationConfigBottomSheet → radius/sound/vibrate config
 | `gu` | Gujarati | `values-gu/` |
 
 - **Invariant rule:** every `values-xx/strings.xml` must include all `settings_language_*` keys (all 22 options) so a user in any locale sees the full language picker — they should never need to revert to English to switch.
-- **System integration:** Android 13+ shows the per-app picker in system Settings → Apps → StationAlarm → Language (enabled via `android:localeConfig` and `AppLocalesMetadataHolderService`).
+- **System integration:** Android 13+ shows the per-app picker in system Settings → Apps → StationAlarm → Language (enabled via `android:localeConfig`).
 - **Geocoding language hint:** `MapSearchViewModel.currentLang()` reads `Locale.getDefault().language` (post-override) and ships it as `lang=` on every `/search` and `/reverse` call. Worker translates per-provider (LocationIQ uses `Accept-Language` header).
 - **Adding a new language:** create `values-xx/strings.xml` (copy base English, translate all strings), add `<locale android:name="xx"/>` to `res/xml/locales_config.xml`, add `"xx" to stringResource(R.string.settings_language_xx)` to `SettingsScreen.kt` `languageOptions`, add `settings_language_xx` key to **every existing** `values-*/strings.xml` (including all 21 above).
 
@@ -211,7 +211,7 @@ Full audit of the repo against Play publication, followed by a line-by-line stat
 - `docs/DESIGN_AND_UX_REVIEW.md` — design decisions to make and UX proposals.
 
 **Decisions recorded**
-- **English only.** Per-language support is not being implemented. The 20 `values-xx` folders, the language picker, `UserPreferences` locale keys, `applyPersistedLocale()` and the manifest `localeConfig` are still in the tree; the removal plan with grep evidence is in the trace doc (appendix) — nothing deleted yet.
+- **69 languages** (Dec 2026; replaces the earlier "English only" decision). See `docs/LOCALIZATION.md`.
 - The offline station dataset's quality/aliases are out of scope.
 - Locked files were **not** touched. Proposed behaviour changes (L1–L12) await approval; see trace doc §8.
 
@@ -262,7 +262,7 @@ End-to-end refactor in three layers so the app no longer cares which geocoder is
 - UI truncation fix: `SearchResultRow` + `BottomControlBar` subtitle line bumped from `maxLines=1` to `maxLines=2` so the full geocoded address is readable.
 - 8 new pure-Gson tests in `GeocodingResponseParseTest` cover empty results, blank address, NaN/zero/out-of-range coordinate filtering.
 
-**Phase 2 + 3 — Localization (commit `88cc1d9`):**
+**Phase 2 + 3 — Localization (commit `88cc1d9`; the locale code below was replaced in Dec 2026 by `AppLocaleController`):**
 - ~180 user-facing strings extracted from 12 Kotlin files into `res/values/strings.xml`. Logger event tags, Crashlytics keys, Analytics event names deliberately stay as inline strings — they're machine identifiers, not user copy.
 - `UserPreferences.KEY_APP_LOCALE` + `appLocaleFlow` + `setAppLocale(localeTag)`. Sentinel `"system"` means "follow device locale"; any other value is a BCP 47 tag.
 - `StationAlarmApplication.applyPersistedLocale()` runs in `onCreate()` BEFORE any Activity is created. Reads the locale via `runBlocking { ... .first() }` (one-time disk read, ~10ms) and hands it to `AppCompatDelegate.setApplicationLocales(...)`.

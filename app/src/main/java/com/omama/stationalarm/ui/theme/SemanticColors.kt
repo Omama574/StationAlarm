@@ -11,5 +11,3 @@ val ColorScheme.proximityFar: Color get() = tertiaryContainer
 val ColorScheme.proximityNear: Color get() = tertiary
 val ColorScheme.proximityImminent: Color get() = error
 
-val ColorScheme.statusActive: Color get() = primary
-val ColorScheme.statusInactive: Color get() = outline

@@ -16,7 +16,6 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -212,7 +211,6 @@ class MapSearchViewModelMapScenarioTest {
         }
     }
 
-    @Ignore("BUG: MapSearchViewModel.kt:271 onRadiusChanged(NaN) stores NaN because Double.coerceIn() passes NaN through (low severity: the slider only produces finite values).")
     @Test
     fun radius_nanIsNotStored() = vmTest {
         vm.onRadiusChanged(12.0)

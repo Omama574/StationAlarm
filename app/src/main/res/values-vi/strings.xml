@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Đang tải địa chỉ...</string>
     <string name="map_perimeter">Bán kính</string>
     <string name="map_set_alarm">Đặt Báo Thức</string>
-    <string name="map_view_focus_radius_format">Bán kính cảnh báo: %s km</string>
+    <string name="map_view_focus_radius_format">Bán kính cảnh báo: %s</string>
     <string name="map_hint_railway_station">Ấn Độ · Ga tàu hoả</string>
 
     <string name="alarm_screen_wake_up">Dậy thôi!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Lỗi hệ thống âm thanh lúc %s — chỉ rung.</string>
     <string name="notif_boot_restart_title">Cần khởi động lại</string>
     <string name="notif_boot_restart_body">Mở StationAlarm để kích hoạt lại báo thức.</string>
-    <string name="notif_nearest_format">Ga gần nhất: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Ga gần nhất: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Đang theo dõi %d ga...</string>
     <string name="notif_monitoring_default">Đang theo dõi các ga...</string>
     <string name="notif_alarm_ringing_count_format">Báo thức đang kêu — đã đến %d ga</string>

@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Ünvan yüklənir...</string>
     <string name="map_perimeter">Zona</string>
     <string name="map_set_alarm">Siqnal qur</string>
-    <string name="map_view_focus_radius_format">Xəbərdarlıq radiusu: %s km</string>
+    <string name="map_view_focus_radius_format">Xəbərdarlıq radiusu: %s</string>
     <string name="map_hint_railway_station">Hindistan · Dəmir yolu stansiyası</string>
 
     <string name="alarm_screen_wake_up">Oyanın!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Audio sistemi xətası (%s) — yalnız vibrasiya.</string>
     <string name="notif_boot_restart_title">Yenidən başlatma lazımdır</string>
     <string name="notif_boot_restart_body">Siqnallarınızı yenidən aktiv etmək üçün StationAlarm tətbiqini açın.</string>
-    <string name="notif_nearest_format">Ən yaxın stansiya: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Ən yaxın stansiya: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">İzlənən stansiyaların sayı: %d...</string>
     <string name="notif_monitoring_default">Stansiyalar izlənir...</string>
     <string name="notif_alarm_ringing_count_format">Siqnal çalır — çatılan stansiyaların sayı: %d</string>

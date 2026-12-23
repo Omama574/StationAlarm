@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Cargando dirección...</string>
     <string name="map_perimeter">Perímetro</string>
     <string name="map_set_alarm">Establecer alarma</string>
-    <string name="map_view_focus_radius_format">Radio de alerta: %s km</string>
+    <string name="map_view_focus_radius_format">Radio de alerta: %s</string>
     <string name="map_hint_railway_station">India · Estación de tren</string>
 
     <string name="alarm_screen_wake_up">¡Despierta!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Error de audio en %s — solo vibración.</string>
     <string name="notif_boot_restart_title">Reinicio necesario</string>
     <string name="notif_boot_restart_body">Abre StationAlarm para reactivar tus alarmas.</string>
-    <string name="notif_nearest_format">Estación más cercana: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Estación más cercana: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Monitoreando %d estación(es)...</string>
     <string name="notif_monitoring_default">Monitoreando estaciones...</string>
     <string name="notif_alarm_ringing_count_format">Alarma sonando — %d estación(es) alcanzada(s)</string>

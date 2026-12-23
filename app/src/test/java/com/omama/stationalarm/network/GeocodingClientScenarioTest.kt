@@ -9,7 +9,6 @@ import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Assert.fail
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import retrofit2.HttpException
 import java.io.IOException
@@ -183,7 +182,6 @@ class GeocodingClientScenarioTest {
         assertFalse(default.contains("locationiq", ignoreCase = true))
     }
 
-    @Ignore("BUG: setWorkerUrl(\"\") is not ignored: RetrofitClient.kt:43-49 setWorkerUrl() stores any string and nulls the cached service, so Retrofit.baseUrl() throws IllegalArgumentException on every later geocodingService access (search and reverse geocode dead until the next valid Remote Config value). StationAlarmApplication.kt:103 only guards isNotBlank().")
     @Test
     fun blankUrl_isIgnoredAndTheWorkingBackendKeepsServing() {
         // The only production caller guards isNotBlank(), but setWorkerUrl is public: "" must not wipe the URL.
@@ -192,7 +190,6 @@ class GeocodingClientScenarioTest {
         assertEquals(1, server.requests.size)
     }
 
-    @Ignore("BUG: a scheme-less Remote Config URL is accepted: RetrofitClient.kt:43-49 setWorkerUrl() stores any string and nulls the cached service, so Retrofit.baseUrl() throws IllegalArgumentException on every later geocodingService access (search and reverse geocode dead until the next valid Remote Config value). StationAlarmApplication.kt:103 only guards isNotBlank().")
     @Test
     fun invalidUrl_isRejectedAndTheWorkingBackendKeepsServing() {
         GeocodingClient.setWorkerUrl("stationalarm-geo.example.dev") // typo: scheme missing
@@ -200,7 +197,6 @@ class GeocodingClientScenarioTest {
         assertEquals(1, server.requests.size)
     }
 
-    @Ignore("BUG: surrounding whitespace is not trimmed (becomes \"Invalid URL port\"): RetrofitClient.kt:43-49 setWorkerUrl() stores any string and nulls the cached service, so Retrofit.baseUrl() throws IllegalArgumentException on every later geocodingService access (search and reverse geocode dead until the next valid Remote Config value). StationAlarmApplication.kt:103 only guards isNotBlank().")
     @Test
     fun urlWithSurroundingWhitespace_isTrimmed() {
         GeocodingClient.setWorkerUrl("  " + server.baseUrl + "  ")

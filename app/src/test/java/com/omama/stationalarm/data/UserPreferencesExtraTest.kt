@@ -58,7 +58,6 @@ class UserPreferencesExtraTest {
         assertTrue(now(UserPreferences.escalatingAlarmFlow))
         assertEquals(30, now(UserPreferences.escalatingAlarmRampSecsFlow))
         assertEquals(180, now(UserPreferences.alarmDurationSecsFlow))
-        assertEquals("system", now(UserPreferences.appLocaleFlow))
         assertFalse(now(UserPreferences.batteryOptDismissedFlow))
     }
 
@@ -69,7 +68,6 @@ class UserPreferencesExtraTest {
         assertEquals(UserPreferences.THEME_DARK, "dark")
         assertEquals(UserPreferences.UNIT_KM, "km")
         assertEquals(UserPreferences.UNIT_MILES, "miles")
-        assertEquals(UserPreferences.LOCALE_SYSTEM, "system")
         assertEquals(30, UserPreferences.DEFAULT_RAMP_SECS)
         assertEquals(60, UserPreferences.MIN_ALARM_DURATION_SECS)
         assertEquals(900, UserPreferences.MAX_ALARM_DURATION_SECS)
@@ -168,10 +166,9 @@ class UserPreferencesExtraTest {
         UserPreferences.setEscalatingAlarm(false)
         UserPreferences.setEscalatingAlarmRampSecs(45)
         UserPreferences.setAlarmDurationSecs(300)
-        UserPreferences.setAppLocale("hi")
         UserPreferences.setBatteryOptDismissed(true)
 
-        UserPreferences.setThemeMode("light")           // change one, check the other eight
+        UserPreferences.setThemeMode("light")           // change one, check the other seven
         assertEquals("light", UserPreferences.themeModeFlow.first())
         assertEquals("miles", UserPreferences.distanceUnitFlow.first())
         assertEquals("content://x/1", UserPreferences.alarmSoundUriFlow.first())
@@ -179,7 +176,6 @@ class UserPreferencesExtraTest {
         assertFalse(UserPreferences.escalatingAlarmFlow.first())
         assertEquals(45, UserPreferences.escalatingAlarmRampSecsFlow.first())
         assertEquals(300, UserPreferences.alarmDurationSecsFlow.first())
-        assertEquals("hi", UserPreferences.appLocaleFlow.first())
         assertTrue(UserPreferences.batteryOptDismissedFlow.first())
     }
 
@@ -191,14 +187,12 @@ class UserPreferencesExtraTest {
             async(Dispatchers.Default) { UserPreferences.setRingSpeakerWithHeadphones(false) },
             async(Dispatchers.Default) { UserPreferences.setEscalatingAlarmRampSecs(60) },
             async(Dispatchers.Default) { UserPreferences.setAlarmDurationSecs(600) },
-            async(Dispatchers.Default) { UserPreferences.setAppLocale("fr") },
         ).awaitAll()
         assertEquals("dark", UserPreferences.themeModeFlow.first())
         assertEquals("miles", UserPreferences.distanceUnitFlow.first())
         assertFalse(UserPreferences.ringSpeakerWithHeadphonesFlow.first())
         assertEquals(60, UserPreferences.escalatingAlarmRampSecsFlow.first())
         assertEquals(600, UserPreferences.alarmDurationSecsFlow.first())
-        assertEquals("fr", UserPreferences.appLocaleFlow.first())
     }
 
     @Test
@@ -235,7 +229,6 @@ class UserPreferencesExtraTest {
             UserPreferences.setEscalatingAlarm(false)
             UserPreferences.setEscalatingAlarmRampSecs(20)
             UserPreferences.setAlarmDurationSecs(120)
-            UserPreferences.setAppLocale("hi")
             UserPreferences.setBatteryOptDismissed(true)
             // and reads from the same broken store still yield defaults
             assertEquals("system", UserPreferences.themeModeFlow.first())

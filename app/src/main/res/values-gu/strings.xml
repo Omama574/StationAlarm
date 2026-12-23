@@ -105,7 +105,7 @@
     <string name="map_pin_loading_address">સરનામું લોડ થઈ રહ્યું છે...</string>
     <string name="map_perimeter">પરિઘ</string>
     <string name="map_set_alarm">એલાર્મ સેટ કરો</string>
-    <string name="map_view_focus_radius_format">ચેતવણી ત્રિજ્યા: %s કિ.મી</string>
+    <string name="map_view_focus_radius_format">ચેતવણી ત્રિજ્યા: %s</string>
     <string name="map_hint_railway_station">ભારત · રેલ્વે સ્ટેશન</string>
 
     <!-- Alarm screen -->
@@ -207,7 +207,7 @@
     <string name="notif_audio_failure_body_format">%s પર ઑડિઓ સિસ્ટમ ભૂલ — ફક્ત કંપન.</string>
     <string name="notif_boot_restart_title">ફરી શરૂ કરવું જરૂરી</string>
     <string name="notif_boot_restart_body">તમારા એલાર્મ ફરી સક્ષમ કરવા StationAlarm ખોલો.</string>
-    <string name="notif_nearest_format">નજીકનું સ્ટેશન: %1$s — %2$s કિ.મી</string>
+    <string name="notif_nearest_format">નજીકનું સ્ટેશન: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d સ્ટેશન(ો) ટ્રૅક થઈ રહ્યાં...</string>
     <string name="notif_monitoring_default">સ્ટેશનો ટ્રૅક થઈ રહ્યાં...</string>
     <string name="notif_alarm_ringing_count_format">એલાર્મ વાગ્યો — %d સ્ટેશન(ો) પહોંચ્યાં</string>

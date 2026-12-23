@@ -22,7 +22,6 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -30,6 +29,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.shadows.AudioDeviceInfoBuilder
 import org.robolectric.shadows.ShadowMediaPlayer
 import org.robolectric.shadows.util.DataSource
+import org.robolectric.util.ReflectionHelpers
 import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicInteger
@@ -200,6 +200,19 @@ class AlarmAudioControllerTest {
     }
 
     @Test
+    fun whenTheRingEnds_theUsersAlarmVolumeComesBack_unlessTheyChangedItMeanwhile() {
+        audioManager.setStreamVolume(AudioManager.STREAM_ALARM, 3, 0)
+        start()
+        controller.stopAll()
+        assertEquals(3, audioManager.getStreamVolume(AudioManager.STREAM_ALARM))
+
+        start()
+        audioManager.setStreamVolume(AudioManager.STREAM_ALARM, 2, 0)
+        controller.stopAll()
+        assertEquals(2, audioManager.getStreamVolume(AudioManager.STREAM_ALARM))
+    }
+
+    @Test
     fun playAlarmSound_whileAlreadyRinging_isIgnored() {
         start()
         val firstFocus = shadowOf(audioManager).lastAudioFocusRequest
@@ -210,6 +223,22 @@ class AlarmAudioControllerTest {
         assertEquals(firstPlayers, alive())
         assertSame(firstFocus, shadowOf(audioManager).lastAudioFocusRequest)
         assertEquals(1, created.size)
+    }
+
+    /** MediaPlayer.setPreferredDevice is API 28+; minSdk is 26, so on 8.0/8.1 the alarm must ring without pinning. */
+    @Test
+    fun onAndroid8_theAlarmRingsWithoutPinningARoute() {
+        val realSdk = android.os.Build.VERSION.SDK_INT
+        setOutputs(speaker, wired)
+        try {
+            ReflectionHelpers.setStaticField(android.os.Build.VERSION::class.java, "SDK_INT", 27)
+            start()
+        } finally {
+            ReflectionHelpers.setStaticField(android.os.Build.VERSION::class.java, "SDK_INT", realSdk)
+        }
+
+        assertTrue("the alarm must be audible" + diag(), playing().isNotEmpty())
+        assertEquals("no route may be pinned below API 28", emptySet<Int>(), preferredTypes())
     }
 
     // ------------------------------------------------------------------ routing: dual routing and preference
@@ -451,14 +480,6 @@ class AlarmAudioControllerTest {
         assertEquals(0, failures.get())
     }
 
-    @Ignore(
-        "BUG: AlarmAudioController.kt:266-295 createRoutePlayer() does `val mp = MediaPlayer()` and then " +
-            "mp.setDataSource(...); when setDataSource (or setAudioAttributes) throws, the catch block at 292-295 " +
-            "only logs and returns null - the half-built MediaPlayer is never released. This is the path taken when " +
-            "the user's custom ringtone URI is revoked or deleted (the very case the fallback exists for), so every " +
-            "failed attempt strands one native MediaPlayer until GC. Expected: only the playing player is left " +
-            "un-released. Actual: the failed attempt's player stays in IDLE state, un-released."
-    )
     @Test
     fun afterAFailedRouteCreation_noHalfBuiltMediaPlayerIsLeft() {
         val custom = Uri.parse("content://revoked.provider/alarm.mp3")
@@ -650,6 +671,12 @@ class AlarmAudioControllerTest {
         controller.startVibrator()
         controller.startVibrator()
         assertTrue(controller.isVibrating)
+        val vibrator = context.getSystemService(android.os.Vibrator::class.java)
+        assertEquals(
+            "Do Not Disturb must treat it as an alarm",
+            android.os.VibrationAttributes.USAGE_ALARM,
+            (shadowOf(vibrator).vibrationAttributesFromLastVibration as android.os.VibrationAttributes).usage
+        )
 
         controller.stopVibrator()
         assertFalse(controller.isVibrating)

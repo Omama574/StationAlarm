@@ -59,14 +59,7 @@ object GeofenceManager {
     suspend fun addGeofencesForStation(
         context: Context,
         stationId: String,
-        radiusLevel8M: Float,
-        radiusLevel7M: Float,
-        radiusLevel6M: Float,
-        radiusLevel5M: Float,
-        radiusLevel4M: Float,
-        radiusLevel3M: Float,
-        radiusLevel2M: Float,
-        radiusLevel1M: Float,
+        levelRadiiM: List<Float>,
         alertDistanceM: Float
     ): Result<Unit> {
         if (ActivityCompat.checkSelfPermission(
@@ -101,26 +94,15 @@ object GeofenceManager {
             return Result.failure(GeofenceRegistrationException.MaxStationsReached())
         }
 
-        val geofences1To5 = listOf(
-            buildGeofence(stationId, "level5", station.lat, station.lon, radiusLevel5M),
-            buildGeofence(stationId, "level4", station.lat, station.lon, radiusLevel4M),
-            buildGeofence(stationId, "level3", station.lat, station.lon, radiusLevel3M),
-            buildGeofence(stationId, "level2", station.lat, station.lon, radiusLevel2M),
-            buildGeofence(stationId, "level1", station.lat, station.lon, radiusLevel1M)
-        )
-        // Extended tiers for long-haul trip coverage (100km, 150km, 200km).
-        // These survive Doze, app kills, and OEM battery managers.
-        val geofences6To8 = listOf(
-            buildGeofence(stationId, "level8", station.lat, station.lon, radiusLevel8M),
-            buildGeofence(stationId, "level7", station.lat, station.lon, radiusLevel7M),
-            buildGeofence(stationId, "level6", station.lat, station.lon, radiusLevel6M)
-        )
+        // level1..levelN wake the app up; planned by DynamicRings.
+        val levelGeofences = levelRadiiM.mapIndexed { i, radiusM ->
+            buildGeofence(stationId, "level${i + 1}", station.lat, station.lon, radiusM)
+        }
         val alertGeofence = buildGeofence(stationId, "alert", station.lat, station.lon, clampedAlertM)
 
         val requestLevel = GeofencingRequest.Builder()
             .setInitialTrigger(GeofencingRequest.INITIAL_TRIGGER_ENTER)
-            .addGeofences(geofences1To5)
-            .addGeofences(geofences6To8)
+            .addGeofences(levelGeofences)
             .build()
             
         val requestAlert = GeofencingRequest.Builder()
@@ -205,17 +187,7 @@ object GeofenceManager {
         context: Context,
         stationId: String
     ): Result<Unit> {
-        val requestIds = listOf(
-            "geofence_${stationId}_level8",
-            "geofence_${stationId}_level7",
-            "geofence_${stationId}_level6",
-            "geofence_${stationId}_level5",
-            "geofence_${stationId}_level4",
-            "geofence_${stationId}_level3",
-            "geofence_${stationId}_level2",
-            "geofence_${stationId}_level1",
-            "geofence_${stationId}_alert"
-        )
+        val requestIds = (1..DynamicRings.LEVEL_COUNT).map { "geofence_${stationId}_level$it" } + "geofence_${stationId}_alert"
 
         var attempt = 0
         val maxAttempts = 3

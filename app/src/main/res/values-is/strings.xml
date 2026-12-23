@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Hleð heimilisfangi...</string>
     <string name="map_perimeter">Vekjarasvæði</string>
     <string name="map_set_alarm">Stilla vekjara</string>
-    <string name="map_view_focus_radius_format">Radíus vekjara: %s km</string>
+    <string name="map_view_focus_radius_format">Radíus vekjara: %s</string>
     <string name="map_hint_railway_station">Indland · Lestarstöð</string>
 
     <string name="alarm_screen_wake_up">Vaknaðu!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Villa í hljóðkerfi kl. %s — aðeins titringur.</string>
     <string name="notif_boot_restart_title">Endurræsingar þörf</string>
     <string name="notif_boot_restart_body">Opnaðu StationAlarm til að virkja vekjarana þína aftur.</string>
-    <string name="notif_nearest_format">Næsta stöð: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Næsta stöð: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Vöktun stöðva (%d)...</string>
     <string name="notif_monitoring_default">Vöktun stöðva...</string>
     <string name="notif_alarm_ringing_count_format">Vekjari hringir — komið á stöðvar: %d</string>

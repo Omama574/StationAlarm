@@ -106,7 +106,7 @@
     <string name="map_pin_loading_address">ঠিকনা লোড হৈ আছে…</string>
     <string name="map_perimeter">পৰিসীমা</string>
     <string name="map_set_alarm">এলাৰ্ম ছেট কৰক</string>
-    <string name="map_view_focus_radius_format">সতৰ্কীকৰণ ব্যাসাৰ্ধ: %s কিমি</string>
+    <string name="map_view_focus_radius_format">সতৰ্কীকৰণ ব্যাসাৰ্ধ: %s</string>
     <string name="map_hint_railway_station">ভাৰত · ৰেলৱে ষ্টেচন</string>
 
     <!-- Alarm screen -->
@@ -208,7 +208,7 @@
     <string name="notif_audio_failure_body_format">%s সময়ত অডিঅ’ ছিষ্টেমত ত্ৰুটি — কেৱল কম্পন।</string>
     <string name="notif_boot_restart_title">ৰিষ্টাৰ্ট আৱশ্যক</string>
     <string name="notif_boot_restart_body">আপোনাৰ এলাৰ্মবোৰ পুনৰ সক্ৰিয় কৰিবলৈ StationAlarm খোলক।</string>
-    <string name="notif_nearest_format">ওচৰৰ ষ্টেচন: %1$s — %2$s কিমি</string>
+    <string name="notif_nearest_format">ওচৰৰ ষ্টেচন: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%dটা ষ্টেচন নিৰীক্ষণ কৰি আছে…</string>
     <string name="notif_monitoring_default">ষ্টেচন নিৰীক্ষণ কৰি আছে…</string>
     <string name="notif_alarm_ringing_count_format">এলাৰ্ম বাজি আছে — %dটা ষ্টেচন পালেহি</string>

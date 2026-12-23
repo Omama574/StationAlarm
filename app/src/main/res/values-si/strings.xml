@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">ලිපිනය පූරණය වෙමින්…</string>
     <string name="map_perimeter">පරිමිතිය</string>
     <string name="map_set_alarm">එලාම් සකසන්න</string>
-    <string name="map_view_focus_radius_format">දැනුම් දීමේ අරය: %s කි.මී.</string>
+    <string name="map_view_focus_radius_format">දැනුම් දීමේ අරය: %s</string>
     <string name="map_hint_railway_station">ඉන්දියාව · දුම්රියපළ</string>
 
     <string name="alarm_screen_wake_up">අවදි වන්න!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">%s වේලාවේ ශ්‍රව්‍ය පද්ධති දෝෂයක් — කම්පනය පමණි.</string>
     <string name="notif_boot_restart_title">නැවත ආරම්භ කිරීම අවශ්‍යයි</string>
     <string name="notif_boot_restart_body">ඔබේ එලාම් නැවත සක්‍රීය කිරීමට StationAlarm විවෘත කරන්න.</string>
-    <string name="notif_nearest_format">ළඟම දුම්රියපළ: %1$s — %2$s කි.මී.</string>
+    <string name="notif_nearest_format">ළඟම දුම්රියපළ: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">දුම්රියපළවල් අධීක්ෂණය කරමින්: %d</string>
     <string name="notif_monitoring_default">දුම්රියපළවල් අධීක්ෂණය කරමින්…</string>
     <string name="notif_alarm_ringing_count_format">එලාම් නාද වේ — ළඟා වූ දුම්රියපළවල්: %d</string>

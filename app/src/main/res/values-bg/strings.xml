@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Зареждане на адреса…</string>
     <string name="map_perimeter">Периметър</string>
     <string name="map_set_alarm">Задаване на будилник</string>
-    <string name="map_view_focus_radius_format">Радиус на сигнала: %s км</string>
+    <string name="map_view_focus_radius_format">Радиус на сигнала: %s</string>
     <string name="map_hint_railway_station">Индия · Жп гара</string>
 
     <string name="alarm_screen_wake_up">Събудете се!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Грешка в аудиосистемата в %s — само вибрация.</string>
     <string name="notif_boot_restart_title">Нужен е рестарт</string>
     <string name="notif_boot_restart_body">Отворете StationAlarm, за да активирате отново будилниците си.</string>
-    <string name="notif_nearest_format">Най-близка гара: %1$s — %2$s км</string>
+    <string name="notif_nearest_format">Най-близка гара: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Проследявани гари: %d…</string>
     <string name="notif_monitoring_default">Проследяване на гари…</string>
     <string name="notif_alarm_ringing_count_format">Будилникът звъни — достигнати гари: %d</string>

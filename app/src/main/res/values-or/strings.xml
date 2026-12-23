@@ -106,7 +106,7 @@
     <string name="map_pin_loading_address">ଠିକଣା ଲୋଡ୍ ହେଉଛି…</string>
     <string name="map_perimeter">ପରିସୀମା</string>
     <string name="map_set_alarm">ଆଲାର୍ମ ସେଟ୍ କରନ୍ତୁ</string>
-    <string name="map_view_focus_radius_format">ସତର୍କ ବ୍ୟାସାର୍ଦ୍ଧ: %s କିମି</string>
+    <string name="map_view_focus_radius_format">ସତର୍କ ବ୍ୟାସାର୍ଦ୍ଧ: %s</string>
     <string name="map_hint_railway_station">ଭାରତ · ରେଲୱେ ଷ୍ଟେସନ୍</string>
 
     <!-- Alarm screen -->
@@ -208,7 +208,7 @@
     <string name="notif_audio_failure_body_format">%s ସମୟରେ ଅଡିଓ ସିଷ୍ଟମ୍ ତ୍ରୁଟି — କେବଳ ଭାଇବ୍ରେସନ୍।</string>
     <string name="notif_boot_restart_title">ରିଷ୍ଟାର୍ଟ ଆବଶ୍ୟକ</string>
     <string name="notif_boot_restart_body">ଆପଣଙ୍କ ଆଲାର୍ମ ପୁଣି ସକ୍ରିୟ କରିବାକୁ StationAlarm ଖୋଲନ୍ତୁ।</string>
-    <string name="notif_nearest_format">ନିକଟତମ ଷ୍ଟେସନ୍: %1$s — %2$s କିମି</string>
+    <string name="notif_nearest_format">ନିକଟତମ ଷ୍ଟେସନ୍: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%dଟି ଷ୍ଟେସନ୍ ଉପରେ ନଜର ରଖାଯାଉଛି…</string>
     <string name="notif_monitoring_default">ଷ୍ଟେସନ୍ ଉପରେ ନଜର ରଖାଯାଉଛି…</string>
     <string name="notif_alarm_ringing_count_format">ଆଲାର୍ମ ବାଜୁଛି — ପହଞ୍ଚିଥିବା ଷ୍ଟେସନ୍: %d</string>

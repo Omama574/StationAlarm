@@ -8,7 +8,6 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
@@ -206,7 +205,6 @@ class FixQualityGateTest {
     //  Non-finite accuracy must not leak into the alarm arithmetic
     // ------------------------------------------------------------------------------------------
 
-    @Ignore("BUG: FixQualityGate.kt:62 maxOf(NaN, threshold) = NaN, so a NaN-accuracy fix returns DemoteToHint(NaN); LocationService.kt:526 then computes effectiveDistance = NaN and both `<= alertDistanceKm` (540) and `> alertDistanceKm` (536) are false, so that fix can never ring the alarm")
     @Test
     fun nanAccuracy_mustYieldAFiniteEffectiveAccuracy() {
         // LocationService computes effectiveDistance = distance - effectiveAccuracy/1000 and compares it
@@ -220,7 +218,6 @@ class FixQualityGateTest {
         }
     }
 
-    @Ignore("BUG: FixQualityGate.kt:62 maxOf(+Infinity, threshold) = +Infinity (and at >60 km `Inf <= Float.MAX_VALUE` is false), so LocationService.kt:526 computes effectiveDistance = -Infinity, which satisfies `<= alertDistanceKm` at any distance: a false alarm")
     @Test
     fun infiniteAccuracy_mustYieldAFiniteEffectiveAccuracy() {
         // +Infinity accuracy makes effectiveDistance = -Infinity, which satisfies `<= alertDistanceKm`

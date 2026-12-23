@@ -106,7 +106,7 @@
     <string name="map_pin_loading_address">მისამართი იტვირთება...</string>
     <string name="map_perimeter">პერიმეტრი</string>
     <string name="map_set_alarm">მაღვიძარას დაყენება</string>
-    <string name="map_view_focus_radius_format">გაფრთხილების რადიუსი: %s კმ</string>
+    <string name="map_view_focus_radius_format">გაფრთხილების რადიუსი: %s</string>
     <string name="map_hint_railway_station">ინდოეთი · რკინიგზის სადგური</string>
 
     <!-- Alarm screen -->
@@ -208,7 +208,7 @@
     <string name="notif_audio_failure_body_format">აუდიოსისტემის შეცდომა (%s) — მხოლოდ ვიბრაცია.</string>
     <string name="notif_boot_restart_title">საჭიროა ხელახლა გაშვება</string>
     <string name="notif_boot_restart_body">გახსენით StationAlarm მაღვიძარების ხელახლა გასააქტიურებლად.</string>
-    <string name="notif_nearest_format">უახლოესი სადგური: %1$s — %2$s კმ</string>
+    <string name="notif_nearest_format">უახლოესი სადგური: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">თვალყურის დევნება: %d სადგური...</string>
     <string name="notif_monitoring_default">სადგურებზე თვალყურის დევნება...</string>
     <string name="notif_alarm_ringing_count_format">მაღვიძარა რეკავს — მიღწეული სადგურები: %d</string>

@@ -32,7 +32,6 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
@@ -77,10 +76,9 @@ class StationRepositoryTest {
         val id = newId()
         addAndAwait(id, radiusKm = 5.0)
 
-        // alert + 200 km/h x {4, 8, 15, 30, 60, 120} min; the 240-minute rung (800 km) is capped at 600 km
         val expectedMetres = mapOf(
-            "level1" to 5_000f, "level2" to 18_333f, "level3" to 31_667f, "level4" to 55_000f, "level5" to 105_000f,
-            "level6" to 205_000f, "level7" to 405_000f, "level8" to 600_000f, "alert" to 5_000f,
+            "level1" to 5_000f, "level2" to 7_500f, "level3" to 10_000f, "level4" to 18_333f, "level5" to 31_667f,
+            "level6" to 55_000f, "level7" to 105_000f, "level8" to 205_000f, "alert" to 5_000f,
         )
         expectedMetres.forEach { (tier, m) -> assertEquals(tier, m, FakeGms.radius["geofence_${id}_$tier"]!!, 1f) }
     }
@@ -106,7 +104,7 @@ class StationRepositoryTest {
         val id = newId()
         addAndAwait(id, radiusKm = 5.0)
         val atStart = FakeGms.radius["geofence_${id}_level8"]!!
-        assertEquals(600_000f, atStart, 1f) // position unknown at first: the widest plan
+        assertEquals(205_000f, atStart, 1f) // position unknown at first: the widest plan
 
         StationRepository.pauseStation(id)
         eventually("paused") { status(id) == "PAUSED" && hasNoGeofences(id) }
@@ -454,7 +452,6 @@ class StationRepositoryTest {
      * markAlertingSync/markAlerting still call setLastTriggeredAt unconditionally, so the card would show
      * "Last triggered: just now" for an alarm that did not fire.
      */
-    @Ignore("BUG: StationRepository.kt:229-230 and 244-245 stamp lastTriggeredAt even when markAlertingFromMonitoring rejected the transition (PAUSED/missing row)")
     @Test
     fun markAlertingSync_onAPausedRow_doesNotStampLastTriggered() = runBlocking {
         val id = newId()
@@ -525,7 +522,6 @@ class StationRepositoryTest {
     }
 
     /** A paused alarm owns no geofences (pauseStation/dismissStation remove them; boot/reconcile skip it). */
-    @Ignore("BUG: StationRepository.kt:431-441 updateActiveStationSettings re-registers geofences without checking status, so editing a PAUSED alarm leaves live geofences behind")
     @Test
     fun updateActiveStationSettings_onAPausedAlarm_doesNotRegisterGeofences() {
         val id = newId()

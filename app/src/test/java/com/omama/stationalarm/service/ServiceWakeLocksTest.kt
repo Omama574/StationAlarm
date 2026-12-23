@@ -13,7 +13,6 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -110,12 +109,6 @@ class ServiceWakeLocksTest {
         assertTrue(lock.isHeld)
     }
 
-    @Ignore(
-        "BUG: ServiceWakeLocks.kt:33 acquires the alarm lock with a hard 10-minute timeout, but the user can " +
-            "configure the alarm to ring for up to UserPreferences.MAX_ALARM_DURATION_SECS = 900 s (15 min; " +
-            "Settings slider 60..900 s) and CLAUDE.md requires the lock to be held until the user dismisses. " +
-            "Expected: still held at 14 min. Actual: expires at 10 min while sound/vibration continue."
-    )
     @Test
     fun alarmLock_isHeldForTheFullMaximumConfigurableRingDuration() {
         locks.acquireAlarm()
@@ -126,13 +119,6 @@ class ServiceWakeLocksTest {
         assertTrue("alarm still ringing at ${UserPreferences.MAX_ALARM_DURATION_SECS - 60} s", lock.isHeld)
     }
 
-    @Ignore(
-        "BUG: ServiceWakeLocks.kt:26-34 acquireAlarm() is reference counted and unguarded. " +
-            "LocationService.fireAlert (LocationService.kt:611) calls it once per alerting station while " +
-            "handleDismiss/syncWithDatabase release exactly once when the LAST station goes away, so two " +
-            "stations that alert together leave one count behind. Expected: nothing held after the final " +
-            "release. Actual: lock stays held (until the 10 min timeout)."
-    )
     @Test
     fun twoAlarmsAcquired_thenReleasedOnce_leavesNothingHeld() {
         locks.acquireAlarm() // station A alerts

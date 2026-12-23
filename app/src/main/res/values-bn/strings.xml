@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">ঠিকানা লোড হচ্ছে...</string>
     <string name="map_perimeter">পরিধি</string>
     <string name="map_set_alarm">অ্যালার্ম সেট করুন</string>
-    <string name="map_view_focus_radius_format">সতর্কতার ব্যাসার্ধ: %s কিমি</string>
+    <string name="map_view_focus_radius_format">সতর্কতার ব্যাসার্ধ: %s</string>
     <string name="map_hint_railway_station">ভারত · রেলওয়ে স্টেশন</string>
 
     <string name="alarm_screen_wake_up">উঠুন!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">%s-এ অডিও সিস্টেম ত্রুটি — শুধু ভাইব্রেশন।</string>
     <string name="notif_boot_restart_title">পুনরায় চালু করা প্রয়োজন</string>
     <string name="notif_boot_restart_body">অ্যালার্ম পুনরায় সক্রিয় করতে StationAlarm খুলুন।</string>
-    <string name="notif_nearest_format">কাছের স্টেশন: %1$s — %2$s কিমি</string>
+    <string name="notif_nearest_format">কাছের স্টেশন: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d স্টেশন মনিটর হচ্ছে...</string>
     <string name="notif_monitoring_default">স্টেশন মনিটর হচ্ছে...</string>
     <string name="notif_alarm_ringing_count_format">অ্যালার্ম বাজছে — %d স্টেশনে পৌঁছেছেন</string>

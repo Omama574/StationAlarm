@@ -230,7 +230,7 @@ Edge cases
   at the *alert radius* (3–20 km away, 2–10 minutes out). The copy is simply wrong for the moment it is shown.
 - **Alert channel has a default sound** (`ServiceNotifications.createChannels` never calls `setSound(null)`): "Sound off" still
   beeps, and with Sound on the notification beep layers on top of the alarm. (FP-10) **[TRACE]**
-- **Volume side effect:** every ring sets `STREAM_ALARM` to maximum and never restores it, changing the user's *other* alarms.
+- **Volume:** every ring sets `STREAM_ALARM` to maximum and puts the user's own volume back when it ends (fixed Dec 2026).
 - **Test alarm** (`handleTestAlarm`): `playAlarmSound` is a no-op while a real alarm rings, but the 3 s timer then calls
   `audio.stopAll()` — silencing the real alarm. **[TRACE]**
 - **Custom sound from a cloud provider (e.g. Drive):** `resolveValidatedAlarmUri` and `MediaPlayer.setDataSource` run on the main
@@ -303,7 +303,7 @@ ALERTING`, which is a conditional UPDATE; a late/duplicate geofence event is dro
 | Location permission revoked | `onLocationResult` stops the service | user not told; with the `location` FGS type a later start throws `SecurityException` (L1 guards) |
 | Notifications denied (13+) | FGS still runs | the full-screen alert cannot post → only audio |
 | Battery saver / Doze | wake lock + geofences | 4 h cap (FN-13) |
-| Do Not Disturb | alert channel `setBypassDnd(true)`; `USAGE_ALARM` audio | vibration uses default attributes; bypass may need Notification-Policy access **[PLATFORM]** |
+| Do Not Disturb | alert channel `setBypassDnd(true)`; `USAGE_ALARM` audio | vibration is marked as an alarm (fixed); bypass may need Notification-Policy access **[PLATFORM]** |
 | Bluetooth connects/drops mid-ring | `AudioDeviceCallback` rebuilds routes | unverified on hardware |
 | Incoming call | no special handling | audio-focus result ignored; alarm keeps ringing |
 | Airplane mode / no data | GPS + geofences are offline | search/map tiles fail with a typed message ✅ |
@@ -397,11 +397,15 @@ Unit tests added: `StationIdsTest` (7), `GeoMathTest` (6), `StationIndexTest` (8
 
 ---
 
-## 8. Proposed changes to behaviour-locked files — **not applied, need your approval**
+## 8. Changes to behaviour-locked files — **applied, except L3**
+
+> **Status (Dec 2026):** L1, L2 and L4–L12 are in the code. **L3 is not**: it would make an interrupted alarm ring again after a
+> restart, which overturns the earlier "never re-ring" decision, so it still needs the owner's call. The patch file was removed
+> once applied; it is in the git history (`docs/proposed-patches/`). The text below is the original proposal.
 
 CLAUDE.md freezes `LocationService`, `AlarmAudioController`, `ServiceWakeLocks`, `ServiceNotifications`, `GeofenceManager`
 and `GeofenceBroadcastReceiver` against behavioural change without explicit approval, so none of this is in the repository's
-code. It is one reviewable patch: [`docs/proposed-patches/locked-file-fixes.patch`](proposed-patches/locked-file-fixes.patch)
+code. It is one reviewable patch: `docs/proposed-patches/locked-file-fixes.patch`
 (931 lines; 6 production files, 4 new small helper classes, 4 new test files).
 
 **What I did to verify it (and what I did not):** it applies to this repo (`git apply --check`), compiles, and **88 / 88 unit
@@ -472,7 +476,7 @@ or tell me which items you approve and I will rebuild the subset.
 | `ui/screens/StationConfigBottomSheet` | "Notify" chip is a no-op; radius 3–20 km only; no "already inside" warning; "Ring when within" vs map "Perimeter" wording |
 | `ui/screens/SettingsScreen` | language section to be removed (English-only); "Debug Logs" visible in release |
 | `ui/screens/AboutScreen` | privacy link points at a host that does not resolve; placeholder icon |
-| `ui/screens/AlarmActivity` | no `onNewIntent`; volume/Back dismiss; copy "any physical button" is inaccurate |
+| `ui/screens/AlarmActivity` | no `onNewIntent` (fixed: a second alarm is shown next); volume/Back dismiss; copy "any physical button" is inaccurate |
 | `ui/screens/BatteryOptimizationSheet`, `ui/theme/*` | fine |
 | `ui/viewmodel/MapSearchViewModel` | 4 defects fixed (W3, W14) |
 | `ui/viewmodel/StationViewModel` | fire-and-forget calls — cannot report registration outcome |
@@ -486,7 +490,7 @@ or tell me which items you approve and I will rebuild the subset.
 | `receiver/BootReceiver`, `BootRestoreWorker`, `NotificationRestoreReceiver` | gating fixed; boot worker reports success even when the service it started crashes; ALERTING reset (W11) |
 | `repository/StationRepository` | locks/distance fixed; `addActiveStation` is fire-and-forget; cap counts PAUSED rows |
 | `service/LocationService` **(locked)** | L1–L5, L9, L10, L11 |
-| `service/AlarmAudioController` **(locked)** | API 28 call, unguarded `setStreamVolume`, volume never restored, vibration without alarm attributes |
+| `service/AlarmAudioController` **(locked)** | API 28 call, unguarded `setStreamVolume`, volume never restored, vibration without alarm attributes (all fixed Dec 2026) |
 | `service/ServiceNotifications` **(locked)** | default channel sound; placeholder small icons |
 | `service/ServiceWakeLocks` **(locked)** | 4 h GPS cap; 10 min alarm cap < 15 min max duration |
 | `service/gps/*` | `FixQualityGate` credit/doc mismatch; guardian logic sound but masked (FN-11); coarse accuracy floored at 1 km ✅ |
