@@ -80,7 +80,7 @@ class ServiceNotificationsTest {
 
     @Test
     fun createChannels_createsTheAlarmChannelAsHighImportanceThatBypassesDnd() {
-        val channel = nm.getNotificationChannel("alarm_channel")
+        val channel = nm.getNotificationChannel("alarm_channel_v2")
 
         assertNotNull(channel)
         assertEquals(NotificationManager.IMPORTANCE_HIGH, channel.importance)
@@ -93,14 +93,14 @@ class ServiceNotificationsTest {
         notifications.createChannels()
         notifications.createChannels()
 
-        assertEquals(setOf("location_channel", "alarm_channel"), nm.notificationChannels.map { it.id }.toSet())
+        assertEquals(setOf("location_channel", "alarm_channel_v2"), nm.notificationChannels.map { it.id }.toSet())
         assertEquals(2, nm.notificationChannels.size)
     }
 
     @Test
     fun channels_haveUserVisibleNamesAndDescriptions() {
         val service = nm.getNotificationChannel("location_channel")
-        val alerts = nm.getNotificationChannel("alarm_channel")
+        val alerts = nm.getNotificationChannel("alarm_channel_v2")
 
         assertEquals("Station Alarm Service", service.name.toString())
         assertEquals("Shows tracking status", service.description)
@@ -175,7 +175,7 @@ class ServiceNotificationsTest {
         notifications.showAlert(station)
 
         val n = requireNotNull(posted(station.stationId.hashCode()))
-        assertEquals("alarm_channel", n.channelId)
+        assertEquals("alarm_channel_v2", n.channelId)
         assertEquals(Notification.CATEGORY_ALARM, n.category)
         @Suppress("DEPRECATION")
         assertEquals(Notification.PRIORITY_HIGH, n.priority)
@@ -304,7 +304,7 @@ class ServiceNotificationsTest {
         notifications.showAudioFailureNotification("Pune")
 
         val n = requireNotNull(posted(ServiceNotifications.AUDIO_FAILURE_NOTIFICATION_ID))
-        assertEquals("alarm_channel", n.channelId)
+        assertEquals("alarm_channel_v2", n.channelId)
         assertEquals(Notification.CATEGORY_ALARM, n.category)
         assertEquals("Alarm fired silently", title(n))
         assertEquals("Audio system error at Pune — vibration only.", text(n))

@@ -21,45 +21,24 @@ class GeofenceBroadcastReceiver : BroadcastReceiver() {
     private val TAG = "GeofenceBR"
 
     companion object {
-        // Bridge wake lock: held from the start of onReceive() through
-        // startForegroundService(). Without this, the CPU can suspend in the
-        // window between goAsync()'s finish and LocationService acquiring its
-        // own wake lock — under Doze / MIUI Deep Sleep this drops geofence
-        // events entirely. Timeout-based so it self-releases even if our code
-        // crashes between acquire and release.
-        private const val STARTUP_LOCK_TIMEOUT_MS = 10_000L
-        private var startupWakeLock: PowerManager.WakeLock? = null
-
-        @Synchronized
-        fun acquireStartupLock(context: Context) {
-            val pm = context.applicationContext
-                .getSystemService(Context.POWER_SERVICE) as PowerManager
-            try { startupWakeLock?.takeIf { it.isHeld }?.release() } catch (_: Exception) {}
-            startupWakeLock = pm.newWakeLock(
-                PowerManager.PARTIAL_WAKE_LOCK,
-                "StationAlarm::GeofenceStartup"
-            ).also { it.acquire(STARTUP_LOCK_TIMEOUT_MS) }
-        }
-
-        @Synchronized
-        fun releaseStartupLock() {
-            try {
-                startupWakeLock?.takeIf { it.isHeld }?.release()
-            } catch (_: Exception) {}
-            startupWakeLock = null
-        }
+        /**
+         * Bridge wake lock, one per event: held from onReceive() until the event is handled. Without it the CPU can
+         * suspend between goAsync()'s finish and LocationService taking its own lock, which under Doze / MIUI Deep
+         * Sleep drops geofence events entirely. The timeout releases it even if our code dies in between.
+         */
+        internal fun acquireStartupLock(context: Context): PowerManager.WakeLock =
+            (context.applicationContext.getSystemService(Context.POWER_SERVICE) as PowerManager)
+                .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "StationAlarm::GeofenceStartup")
+                .apply { setReferenceCounted(false); acquire(10_000L) }
     }
 
     override fun onReceive(context: Context, intent: Intent) {
-        // Acquire BEFORE any other work so the CPU stays awake through goAsync,
-        // the IO coroutine, and startForegroundService. Auto-released after
-        // 10s by the timeout if our explicit release in the finally fails.
-        acquireStartupLock(context)
+        val startupLock = acquireStartupLock(context) // before any other work
 
         val geofencingEvent = GeofencingEvent.fromIntent(intent)
         if (geofencingEvent == null) {
             Log.e(TAG, "No geofencing event in intent")
-            releaseStartupLock()
+            startupLock.release()
             return
         }
 
@@ -69,14 +48,16 @@ class GeofenceBroadcastReceiver : BroadcastReceiver() {
             Analytics.event("geofence_event_error") {
                 putInt("error_code", geofencingEvent.errorCode)
             }
-            releaseStartupLock()
+            // GEOFENCE_NOT_AVAILABLE means Play Services dropped every geofence: register them again.
+            StationRepository.reRegisterAllGeofences()
+            startupLock.release()
             return
         }
 
         val triggeringGeofences = geofencingEvent.triggeringGeofences ?: emptyList()
         if (triggeringGeofences.isEmpty()) {
             Log.d(TAG, "No triggering geofences")
-            releaseStartupLock()
+            startupLock.release()
             return
         }
 
@@ -88,14 +69,15 @@ class GeofenceBroadcastReceiver : BroadcastReceiver() {
             try {
                 for (geofence in triggeringGeofences) {
                     val requestId = geofence.requestId ?: continue
-                    // Parse requestId: expected format "geofence_<stationId>_<layer>"
-                    val parts = requestId.split("_", limit = 3)
-                    if (parts.size != 3) {
+                    // Parse requestId "geofence_<stationId>_<layer>" from the END: the station ID may itself contain
+                    // underscores (geocoder IDs such as liq_481312177), which the old split("_", limit = 3) mis-split.
+                    val parsed = GeofenceIds.parse(requestId)
+                    if (parsed == null) {
                         Log.w(TAG, "Invalid requestId format: $requestId")
                         continue
                     }
-                    val stationId = parts[1]
-                    val layer = parts[2]
+                    val stationId = parsed.stationId
+                    val layer = parsed.layer
 
                     // Verify station is still armed (not deleted, not PAUSED).
                     // PAUSED rows linger after dismissal while geofence removal is
@@ -142,7 +124,11 @@ class GeofenceBroadcastReceiver : BroadcastReceiver() {
                             putString("reason", e.javaClass.simpleName)
                         }
                         if (layer == "alert") {
-                            try { StationRepository.resetToMonitoring(stationId) } catch (_: Exception) {}
+                            // markAlertingSync() removed the geofences, so they must be registered again too.
+                            try {
+                                StationRepository.resetToMonitoring(stationId)
+                                StationRepository.reRegisterAllGeofencesNow()
+                            } catch (_: Exception) {}
                         }
                     }
                 }
@@ -151,7 +137,7 @@ class GeofenceBroadcastReceiver : BroadcastReceiver() {
                 Logger.error("GEOFENCE_PROCESSING_ERROR", e)
             } finally {
                 pendingResult.finish()
-                releaseStartupLock()
+                startupLock.release()
             }
         }
     }

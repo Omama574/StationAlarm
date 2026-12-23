@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Läser in adress...</string>
     <string name="map_perimeter">Larmzon</string>
     <string name="map_set_alarm">Ställ in alarm</string>
-    <string name="map_view_focus_radius_format">Alarmradie: %s km</string>
+    <string name="map_view_focus_radius_format">Alarmradie: %s</string>
     <string name="map_hint_railway_station">Indien · Järnvägsstation</string>
 
     <string name="alarm_screen_wake_up">Vakna!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Fel i ljudsystemet kl. %s — endast vibration.</string>
     <string name="notif_boot_restart_title">Omstart behövs</string>
     <string name="notif_boot_restart_body">Öppna StationAlarm för att aktivera dina alarm igen.</string>
-    <string name="notif_nearest_format">Närmaste station: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Närmaste station: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Bevakar stationer (%d)...</string>
     <string name="notif_monitoring_default">Bevakar stationer...</string>
     <string name="notif_alarm_ringing_count_format">Alarmet ringer — stationer nådda: %d</string>

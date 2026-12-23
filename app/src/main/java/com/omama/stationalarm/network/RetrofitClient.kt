@@ -1,6 +1,7 @@
 package com.omama.stationalarm.network
 
 import com.omama.stationalarm.BuildConfig
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
@@ -39,10 +40,11 @@ object GeocodingClient {
     /**
      * Called by StationAlarmApplication once Remote Config has fetched.
      * If the URL changed, the next call to [geocodingService] rebuilds Retrofit.
+     * An unusable value is ignored, so a Remote Config typo cannot take search down.
      */
     fun setWorkerUrl(url: String) {
-        val normalized = if (url.endsWith("/")) url else "$url/"
-        if (normalized != workerBaseUrl) {
+        val normalized = url.trim().let { if (it.endsWith("/")) it else "$it/" }
+        if (normalized != workerBaseUrl && normalized.toHttpUrlOrNull() != null) {
             workerBaseUrl = normalized
             _geocodingService = null
         }

@@ -11,7 +11,6 @@ import com.omama.stationalarm.R
 import com.omama.stationalarm.data.StationData
 import com.omama.stationalarm.network.GeoSearchResult
 import com.omama.stationalarm.network.GeocodingClient
-import com.omama.stationalarm.repository.StationRepository
 import com.omama.stationalarm.util.Analytics
 import com.omama.stationalarm.util.GeoMath
 import com.omama.stationalarm.util.StationIds
@@ -111,7 +110,7 @@ class MapSearchViewModel(application: Application) : AndroidViewModel(applicatio
         _query
             .debounce(500)          // 500ms — balances UX vs LocationIQ quota
             .distinctUntilChanged()
-            .filter { it.length >= 3 }
+            .filter { it.trim().length >= 3 }
             .mapLatest { q -> performSearch(q) }
             .launchIn(viewModelScope)
         fetchAndEmitUserLocation(emitToCenter = true)
@@ -121,7 +120,7 @@ class MapSearchViewModel(application: Application) : AndroidViewModel(applicatio
 
     fun onQueryChanged(q: String) {
         _query.value = q
-        if (q.length < 3) {
+        if (q.trim().length < 3) {
             // The pipeline above only sees queries of 3+ characters, so a shorter one cannot cancel a
             // search that is already running — invalidate it explicitly.
             searchGeneration++
@@ -240,7 +239,10 @@ class MapSearchViewModel(application: Application) : AndroidViewModel(applicatio
         searchGeneration++
         reverseJob?.cancel()
         // Geocoder IDs contain '_' (liq_481312177), which corrupts the geofence request ID parse — see StationIds.
-        _selectedResult.value = result.copy(id = StationIds.sanitize(result.id))
+        // Gson can leave the non-null id null when the Worker omits it.
+        @Suppress("USELESS_ELVIS")
+        val id = result.id ?: "manual-${System.currentTimeMillis()}"
+        _selectedResult.value = result.copy(id = StationIds.sanitize(id))
         _searchResults.value = emptyList()
         _isSearching.value = false
         _query.value = ""
@@ -318,17 +320,7 @@ class MapSearchViewModel(application: Application) : AndroidViewModel(applicatio
     }
 
     fun onRadiusChanged(km: Double) {
-        _radiusKm.value = km.coerceIn(3.0, 20.0)
-    }
-
-    fun clearSelection() {
-        searchGeneration++
-        reverseJob?.cancel()
-        _selectedResult.value = null
-        _radiusKm.value = 3.0
-        _query.value = ""
-        _searchResults.value = emptyList()
-        _isSearching.value = false
+        if (!km.isNaN()) _radiusKm.value = km.coerceIn(3.0, 20.0)
     }
 
     // ── "My Location" FAB ─────────────────────────────────────────────────────

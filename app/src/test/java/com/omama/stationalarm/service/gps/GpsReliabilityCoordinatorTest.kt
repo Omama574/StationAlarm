@@ -16,7 +16,6 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -470,7 +469,6 @@ class GpsReliabilityCoordinatorTest {
         coordinator.stopGnssMonitoring() // second stop must not throw
     }
 
-    @Ignore("BUG: GpsReliabilityCoordinator.kt:245-258 startGnssMonitoring() registers a new GnssStatus.Callback on every call without unregistering the previous one (gnssCallback is just overwritten), and LocationService.kt:951 calls it on every startLocationUpdates()/restartLocationUpdates(); 5 starts leave 5 registered callbacks, stopGnssMonitoring() removes only the last")
     @Test
     fun gnss_startingMonitoringRepeatedly_mustNotLeakCallbacks() {
         // LocationService.startLocationUpdates() calls startGnssMonitoring() on EVERY (re)start, i.e. on each

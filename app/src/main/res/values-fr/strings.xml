@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Chargement de l\'adresse...</string>
     <string name="map_perimeter">Périmètre</string>
     <string name="map_set_alarm">Définir l\'alarme</string>
-    <string name="map_view_focus_radius_format">Rayon d\'alerte : %s km</string>
+    <string name="map_view_focus_radius_format">Rayon d\'alerte : %s</string>
     <string name="map_hint_railway_station">Inde · Gare ferroviaire</string>
 
     <string name="alarm_screen_wake_up">Réveillez-vous !</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Erreur audio à %s — vibration uniquement.</string>
     <string name="notif_boot_restart_title">Redémarrage requis</string>
     <string name="notif_boot_restart_body">Ouvrez StationAlarm pour réarmer vos alarmes.</string>
-    <string name="notif_nearest_format">Gare la plus proche : %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Gare la plus proche : %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Surveillance de %d gare(s)...</string>
     <string name="notif_monitoring_default">Surveillance des gares...</string>
     <string name="notif_alarm_ringing_count_format">Alarme en cours — %d gare(s) atteinte(s)</string>

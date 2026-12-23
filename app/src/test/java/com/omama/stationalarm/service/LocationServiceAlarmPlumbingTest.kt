@@ -26,7 +26,6 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -161,7 +160,7 @@ class LocationServiceAlarmPlumbingTest {
         assertEquals(ShadowMediaPlayer.State.STARTED, shadowOf(alivePlayers().single()).state)
         assertTrue(audio.isVibrating)
         val notification = requireNotNull(postedAlert("my-stop"))
-        assertEquals("alarm_channel", notification.channelId)
+        assertEquals("alarm_channel_v2", notification.channelId)
         assertNotNull(notification.fullScreenIntent)
         assertEquals("Station Reached: Stop my-stop", notification.extras.getCharSequence("android.title").toString())
     }
@@ -246,19 +245,14 @@ class LocationServiceAlarmPlumbingTest {
         assertNotNull(postedAlert("stop-b"))
     }
 
-    @Ignore(
-        "BUG: LocationService.kt:611 fireAlert() calls wakeLocks.acquireAlarm() once PER ALERTING STATION, " +
-            "while handleDismiss (LocationService.kt:751-755) releases once, when the LAST station goes away. " +
-            "ServiceWakeLocks.acquireAlarm() uses a reference-counted WakeLock, so two simultaneous alarms leave " +
-            "one count behind and the CPU lock stays held after every alarm is dismissed (until its 10 min " +
-            "timeout). Expected: no alarm wake lock held once all alarms are dismissed. Actual: still held."
-    )
     @Test
     fun withTwoAlarms_dismissingBoth_leavesNoWakeLockHeld() {
         fire(alerting("stop-a"))
         fire(alerting("stop-b"))
 
         dismiss("stop-a")
+        // What syncWithDatabase does once the database says stop-a is PAUSED.
+        TestReflection.get<MutableSet<String>>(service, "alertingStationIds").remove("stop-a")
         dismiss("stop-b")
         repo.awaitRepositoryIdle()
 

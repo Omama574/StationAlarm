@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">กำลังโหลดที่อยู่…</string>
     <string name="map_perimeter">ขอบเขต</string>
     <string name="map_set_alarm">ตั้งนาฬิกาปลุก</string>
-    <string name="map_view_focus_radius_format">รัศมีแจ้งเตือน: %s กม.</string>
+    <string name="map_view_focus_radius_format">รัศมีแจ้งเตือน: %s</string>
     <string name="map_hint_railway_station">อินเดีย · สถานีรถไฟ</string>
 
     <string name="alarm_screen_wake_up">ตื่นได้แล้ว!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">ระบบเสียงขัดข้องเมื่อ %s — สั่นอย่างเดียว</string>
     <string name="notif_boot_restart_title">ต้องรีสตาร์ท</string>
     <string name="notif_boot_restart_body">เปิด StationAlarm เพื่อตั้งนาฬิกาปลุกให้พร้อมทำงานอีกครั้ง</string>
-    <string name="notif_nearest_format">สถานีใกล้สุด: %1$s — %2$s กม.</string>
+    <string name="notif_nearest_format">สถานีใกล้สุด: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">กำลังติดตาม %d สถานี…</string>
     <string name="notif_monitoring_default">กำลังติดตามสถานี…</string>
     <string name="notif_alarm_ringing_count_format">นาฬิกาปลุกดังอยู่ — ถึง %d สถานีแล้ว</string>

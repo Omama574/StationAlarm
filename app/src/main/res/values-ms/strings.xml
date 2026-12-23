@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Memuatkan alamat…</string>
     <string name="map_perimeter">Perimeter</string>
     <string name="map_set_alarm">Tetapkan Penggera</string>
-    <string name="map_view_focus_radius_format">Jejari amaran: %s km</string>
+    <string name="map_view_focus_radius_format">Jejari amaran: %s</string>
     <string name="map_hint_railway_station">India · Stesen Kereta Api</string>
 
     <string name="alarm_screen_wake_up">Bangun!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Ralat sistem audio pada %s — getaran sahaja.</string>
     <string name="notif_boot_restart_title">Mula semula diperlukan</string>
     <string name="notif_boot_restart_body">Buka StationAlarm untuk menyediakan semula penggera anda.</string>
-    <string name="notif_nearest_format">Stesen terdekat: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Stesen terdekat: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Memantau %d stesen…</string>
     <string name="notif_monitoring_default">Memantau stesen…</string>
     <string name="notif_alarm_ringing_count_format">Penggera berbunyi — %d stesen dicapai</string>

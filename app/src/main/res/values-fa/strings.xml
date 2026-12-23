@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">در حال بارگیری نشانی…</string>
     <string name="map_perimeter">محدوده</string>
     <string name="map_set_alarm">تنظیم آلارم</string>
-    <string name="map_view_focus_radius_format">شعاع هشدار: %s کیلومتر</string>
+    <string name="map_view_focus_radius_format">شعاع هشدار: %s</string>
     <string name="map_hint_railway_station">هند · ایستگاه راه‌آهن</string>
 
     <string name="alarm_screen_wake_up">بیدار شوید!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">خطای سیستم صدا در %s — فقط لرزش.</string>
     <string name="notif_boot_restart_title">نیاز به راه‌اندازی مجدد</string>
     <string name="notif_boot_restart_body">StationAlarm را باز کنید تا آلارم‌هایتان دوباره فعال شوند.</string>
-    <string name="notif_nearest_format">نزدیک‌ترین ایستگاه: %1$s — %2$s کیلومتر</string>
+    <string name="notif_nearest_format">نزدیک‌ترین ایستگاه: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">در حال نظارت بر ایستگاه‌ها: %d</string>
     <string name="notif_monitoring_default">در حال نظارت بر ایستگاه‌ها…</string>
     <string name="notif_alarm_ringing_count_format">آلارم در حال زنگ — ایستگاه‌های رسیده: %d</string>

@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">住所を読み込み中...</string>
     <string name="map_perimeter">範囲</string>
     <string name="map_set_alarm">アラームをセット</string>
-    <string name="map_view_focus_radius_format">通知範囲: %s km</string>
+    <string name="map_view_focus_radius_format">通知範囲: %s</string>
     <string name="map_hint_railway_station">インド · 鉄道駅</string>
 
     <string name="alarm_screen_wake_up">起きてください！</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">%s でオーディオエラー — バイブのみ。</string>
     <string name="notif_boot_restart_title">再起動が必要です</string>
     <string name="notif_boot_restart_body">StationAlarmを開いてアラームを再アクティブ化してください。</string>
-    <string name="notif_nearest_format">最寄り駅: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">最寄り駅: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d駅を監視中...</string>
     <string name="notif_monitoring_default">駅を監視中...</string>
     <string name="notif_alarm_ringing_count_format">アラーム鳴動中 — %d駅に到着</string>

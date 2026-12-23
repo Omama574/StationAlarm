@@ -54,6 +54,16 @@ abstract class StationDatabase : RoomDatabase() {
                 database.execSQL("ALTER TABLE active_stations ADD COLUMN lat REAL NOT NULL DEFAULT 0.0")
                 database.execSQL("ALTER TABLE active_stations ADD COLUMN lon REAL NOT NULL DEFAULT 0.0")
                 database.execSQL("ALTER TABLE active_stations ADD COLUMN stationName TEXT NOT NULL DEFAULT ''")
+                // Until now a custom alarm's place lived only in saved_places, which MIGRATION_5_6 drops.
+                database.execSQL(
+                    """
+                    UPDATE active_stations SET
+                        lat = (SELECT lat FROM saved_places WHERE id = stationId),
+                        lon = (SELECT lon FROM saved_places WHERE id = stationId),
+                        stationName = (SELECT name FROM saved_places WHERE id = stationId)
+                    WHERE stationId IN (SELECT id FROM saved_places)
+                    """.trimIndent()
+                )
             }
         }
 

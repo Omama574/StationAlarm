@@ -113,7 +113,7 @@
     <string name="map_pin_loading_address">पता लोड हो रहा है...</string>
     <string name="map_perimeter">परिधि</string>
     <string name="map_set_alarm">अलार्म सेट करें</string>
-    <string name="map_view_focus_radius_format">अलर्ट दायरा: %s km</string>
+    <string name="map_view_focus_radius_format">अलर्ट दायरा: %s</string>
     <string name="map_hint_railway_station">भारत · रेलवे स्टेशन</string>
 
     <!-- ── Alarm screen ───────────────────────────────────────────────── -->
@@ -215,7 +215,7 @@
     <string name="notif_audio_failure_body_format">%s पर ऑडियो सिस्टम त्रुटि — केवल कंपन।</string>
     <string name="notif_boot_restart_title">पुनः आरंभ आवश्यक</string>
     <string name="notif_boot_restart_body">अपने अलार्म फिर से सेट करने के लिए StationAlarm खोलें।</string>
-    <string name="notif_nearest_format">निकटतम स्टेशन: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">निकटतम स्टेशन: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d स्टेशन की निगरानी हो रही है...</string>
     <string name="notif_monitoring_default">स्टेशनों की निगरानी हो रही है...</string>
     <string name="notif_alarm_ringing_count_format">अलार्म बज रहा है — %d स्टेशन पहुंचे</string>

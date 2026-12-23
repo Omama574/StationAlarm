@@ -29,18 +29,6 @@ fun glassCardStyle(): HazeStyle {
 }
 
 @Composable
-fun glassSheetStyle(): HazeStyle {
-    val dark = isSystemInDarkTheme()
-    return HazeStyle(
-        blurRadius = 28.dp,
-        tints = listOf(
-            HazeTint(if (dark) Color(0xFF0E1514).copy(alpha = 0.60f) else Color(0xFFFAFDFB).copy(alpha = 0.65f))
-        ),
-        noiseFactor = 0.06f
-    )
-}
-
-@Composable
 fun glassTopBarStyle(): HazeStyle {
     val dark = isSystemInDarkTheme()
     return HazeStyle(

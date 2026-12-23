@@ -4,7 +4,6 @@ import android.app.LocaleManager
 import android.content.Context
 import android.os.Build
 import android.os.LocaleList
-import com.omama.stationalarm.data.UserPreferences
 
 /**
  * Per-app language, using the platform API (Android 13+, API 33).
@@ -19,28 +18,31 @@ import com.omama.stationalarm.data.UserPreferences
  */
 object AppLocaleController {
 
+    /** Picker value for "follow the phone's language". */
+    const val SYSTEM = "system"
+
     /** True where the platform per-app language API exists (Android 13+). */
     val isSupported: Boolean get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
 
     /**
-     * The picker tag the app is currently set to ([UserPreferences.LOCALE_SYSTEM] = follow the phone). The platform is
+     * The picker tag the app is currently set to ([SYSTEM] = follow the phone). The platform is
      * the source of truth, so a change made in system Settings is reflected too.
      */
     fun currentTag(context: Context): String {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return UserPreferences.LOCALE_SYSTEM
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return SYSTEM
         val locales = context.getSystemService(LocaleManager::class.java)?.applicationLocales
-            ?: return UserPreferences.LOCALE_SYSTEM
-        if (locales.isEmpty) return UserPreferences.LOCALE_SYSTEM
+            ?: return SYSTEM
+        if (locales.isEmpty) return SYSTEM
         return matchSupportedTag(locales.get(0).toLanguageTag(), SupportedLanguages.all.map { it.tag })
-            ?: UserPreferences.LOCALE_SYSTEM
+            ?: SYSTEM
     }
 
-    /** Sets the app language to [tag] ([UserPreferences.LOCALE_SYSTEM] clears the override). The platform recreates the UI. */
+    /** Sets the app language to [tag] ([SYSTEM] clears the override). The platform recreates the UI. */
     fun apply(context: Context, tag: String) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
         val manager = context.getSystemService(LocaleManager::class.java) ?: return
         manager.applicationLocales =
-            if (tag == UserPreferences.LOCALE_SYSTEM) LocaleList.getEmptyLocaleList() else LocaleList.forLanguageTags(tag)
+            if (tag == SYSTEM) LocaleList.getEmptyLocaleList() else LocaleList.forLanguageTags(tag)
     }
 }
 

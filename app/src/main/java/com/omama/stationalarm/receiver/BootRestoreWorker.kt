@@ -101,7 +101,7 @@ class BootRestoreWorker(
             applicationContext, 0, launchIntent,
             android.app.PendingIntent.FLAG_UPDATE_CURRENT or android.app.PendingIntent.FLAG_IMMUTABLE
         )
-        val notif = NotificationCompat.Builder(applicationContext, ServiceNotifications.CHANNEL_ID)
+        val notif = NotificationCompat.Builder(applicationContext, ServiceNotifications.ALARM_CHANNEL_ID)
             .setContentTitle(applicationContext.getString(R.string.notif_boot_restart_title))
             .setContentText(applicationContext.getString(R.string.notif_boot_restart_body))
             .setSmallIcon(android.R.drawable.ic_dialog_alert)

@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Manzil yuklanmoqda...</string>
     <string name="map_perimeter">Hudud</string>
     <string name="map_set_alarm">Budilnik qoʻyish</string>
-    <string name="map_view_focus_radius_format">Ogohlantirish radiusi: %s km</string>
+    <string name="map_view_focus_radius_format">Ogohlantirish radiusi: %s</string>
     <string name="map_hint_railway_station">Hindiston · Temir yoʻl bekati</string>
 
     <string name="alarm_screen_wake_up">Uygʻoning!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Audio tizimi xatosi (%s) — faqat tebranish.</string>
     <string name="notif_boot_restart_title">Qayta ishga tushirish kerak</string>
     <string name="notif_boot_restart_body">Budilniklaringizni qayta faollashtirish uchun StationAlarm ilovasini oching.</string>
-    <string name="notif_nearest_format">Eng yaqin bekat: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Eng yaqin bekat: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Kuzatilayotgan bekatlar: %d...</string>
     <string name="notif_monitoring_default">Bekatlar kuzatilmoqda...</string>
     <string name="notif_alarm_ringing_count_format">Budilnik jaranglamoqda — yetib kelingan bekatlar: %d</string>

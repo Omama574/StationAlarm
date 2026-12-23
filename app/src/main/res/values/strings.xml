@@ -115,7 +115,7 @@
     <string name="map_pin_loading_address">Loading address...</string>
     <string name="map_perimeter">Perimeter</string>
     <string name="map_set_alarm">Set Alarm</string>
-    <string name="map_view_focus_radius_format">Alert radius: %s km</string>
+    <string name="map_view_focus_radius_format">Alert radius: %s</string>
     <string name="map_hint_railway_station">India · Railway Station</string>
 
     <!-- ── Alarm screen ───────────────────────────────────────────────── -->
@@ -217,7 +217,7 @@
     <string name="notif_audio_failure_body_format">Audio system error at %s — vibration only.</string>
     <string name="notif_boot_restart_title">Restart needed</string>
     <string name="notif_boot_restart_body">Open StationAlarm to re-arm your alarms.</string>
-    <string name="notif_nearest_format">Nearest station: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Nearest station: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Monitoring %d station(s)...</string>
     <string name="notif_monitoring_default">Monitoring stations...</string>
     <string name="notif_alarm_ringing_count_format">Alarm ringing — %d station(s) reached</string>

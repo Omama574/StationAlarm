@@ -14,6 +14,9 @@ import android.location.Location
  */
 object FixQualityGate {
 
+    /** Stands in for a NaN / infinite accuracy, which would poison every distance comparison. */
+    private const val UNKNOWN_ACCURACY_M = 5_000f
+
     sealed class Decision {
         /**
          * Fix is good enough for alarm evaluation at this distance.
@@ -41,6 +44,7 @@ object FixQualityGate {
      */
     fun evaluate(location: Location, minDistanceKm: Double): Decision {
         val accuracyMeters = location.accuracy
+        if (!accuracyMeters.isFinite()) return Decision.DemoteToHint(UNKNOWN_ACCURACY_M, "accuracy=$accuracyMeters")
 
         // Determine the demote threshold based on distance band
         val demoteThresholdMeters = when {

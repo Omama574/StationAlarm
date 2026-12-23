@@ -18,7 +18,6 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -320,7 +319,6 @@ class LocationServiceWatchdogTest {
         assertSame(rig.guardian.client, rig.recreatedClients.single())
     }
 
-    @Ignore("BUG: LocationService.kt:938-942 calls flpGuardian.configure(..., callback = locationCallback) on every (re)start, and the locationCallback field is never replaced after a nuclear reset (onClientRecreated at 152 is a no-op). So the first restart after a reset (a gear change, or the very next 30 s watchdog tick while still stalled) re-registers the pre-reset callback instance on the new client and discards the fresh callback the guardian built, although LocationService.kt:189-193 and FlpClientGuardian.kt:207 state that GMS needs a fresh callback object")
     @Test
     fun afterAClientReset_aLaterRestartMustKeepRegisteringTheFreshCallback() {
         polling(distanceKm = 4.0)

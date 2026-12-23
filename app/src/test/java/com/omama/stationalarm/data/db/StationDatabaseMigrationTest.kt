@@ -17,7 +17,6 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Assert.fail
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
@@ -186,7 +185,6 @@ class StationDatabaseMigrationTest {
      * DEFAULT 0.0 and never copies them over, and MIGRATION_5_6 then drops saved_places, so the alarm ends up
      * at (0,0) with no name and can never be resolved again (StationRepository.getStationById returns null).
      */
-    @Ignore("BUG: StationDatabase.kt:52-68 MIGRATION_4_5 has no backfill from saved_places and MIGRATION_5_6 drops it; v<=4 custom alarms lose lat/lon/name")
     @Test
     fun v4_customAlarm_keepsItsCoordinatesFromSavedPlaces() {
         createLegacyDb(4) {

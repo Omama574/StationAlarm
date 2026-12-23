@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">முகவரி ஏற்றுகிறது...</string>
     <string name="map_perimeter">சுற்றளவு</string>
     <string name="map_set_alarm">அலாரம் அமை</string>
-    <string name="map_view_focus_radius_format">எச்சரிக்கை ஆரம்: %s கி.மீ</string>
+    <string name="map_view_focus_radius_format">எச்சரிக்கை ஆரம்: %s</string>
     <string name="map_hint_railway_station">இந்தியா · ரயில் நிலையம்</string>
 
     <string name="alarm_screen_wake_up">எழுங்கள்!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">%s-ல் ஒலி அமைப்பு பிழை — அதிர்வு மட்டும்.</string>
     <string name="notif_boot_restart_title">மறுதொடக்கம் தேவை</string>
     <string name="notif_boot_restart_body">அலாரங்களை மீண்டும் இயக்க StationAlarm-ஐ திறக்கவும்.</string>
-    <string name="notif_nearest_format">அருகிலுள்ள நிலையம்: %1$s — %2$s கி.மீ</string>
+    <string name="notif_nearest_format">அருகிலுள்ள நிலையம்: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d நிலையம் கண்காணிக்கப்படுகிறது...</string>
     <string name="notif_monitoring_default">நிலையங்கள் கண்காணிக்கப்படுகின்றன...</string>
     <string name="notif_alarm_ringing_count_format">அலாரம் ஒலிக்கிறது — %d நிலையம் அடைந்தீர்கள்</string>

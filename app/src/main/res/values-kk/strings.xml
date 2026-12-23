@@ -106,7 +106,7 @@
     <string name="map_pin_loading_address">Мекенжай жүктелуде...</string>
     <string name="map_perimeter">Периметр</string>
     <string name="map_set_alarm">Оятқыш қою</string>
-    <string name="map_view_focus_radius_format">Ескерту радиусы: %s км</string>
+    <string name="map_view_focus_radius_format">Ескерту радиусы: %s</string>
     <string name="map_hint_railway_station">Үндістан · Теміржол бекеті</string>
 
     <!-- Alarm screen -->
@@ -208,7 +208,7 @@
     <string name="notif_audio_failure_body_format">Аудио жүйесінің қатесі (%s) — тек діріл.</string>
     <string name="notif_boot_restart_title">Қайта іске қосу қажет</string>
     <string name="notif_boot_restart_body">Оятқыштарды қайта белсендіру үшін StationAlarm қолданбасын ашыңыз.</string>
-    <string name="notif_nearest_format">Ең жақын бекет: %1$s — %2$s км</string>
+    <string name="notif_nearest_format">Ең жақын бекет: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Бақылануда: %d бекет...</string>
     <string name="notif_monitoring_default">Бекеттер бақылануда...</string>
     <string name="notif_alarm_ringing_count_format">Оятқыш қоңырау соғуда — жеткен бекеттер: %d</string>

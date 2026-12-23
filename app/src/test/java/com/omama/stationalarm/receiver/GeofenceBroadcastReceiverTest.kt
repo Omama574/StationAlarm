@@ -27,7 +27,6 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
@@ -61,14 +60,12 @@ class GeofenceBroadcastReceiverTest {
         repo = RepositoryHarness(app)
         shadowOf(app).grantPermissions(Manifest.permission.ACCESS_FINE_LOCATION)
         shadowOf(app).clearStartedServices()
-        GeofenceBroadcastReceiver.releaseStartupLock()
     }
 
     @After
     fun tearDown() {
         // Free any station mutex a test deliberately kept locked, then let the receiver finish.
         locks().let { map -> heldMutexes.forEach { (id, m) -> if (m.isLocked) m.unlock(); map.remove(id) } }
-        GeofenceBroadcastReceiver.releaseStartupLock()
         repo.close()
     }
 
@@ -310,22 +307,6 @@ class GeofenceBroadcastReceiverTest {
     }
 
     @Test
-    fun acquireAndReleaseStartupLock_areSafeToCallRepeatedly() {
-        GeofenceBroadcastReceiver.acquireStartupLock(app)
-        val first = ShadowPowerManager.getLatestWakeLock()
-        assertTrue(first.isHeld)
-
-        GeofenceBroadcastReceiver.acquireStartupLock(app) // replaces, does not stack
-        val second = ShadowPowerManager.getLatestWakeLock()
-        assertFalse("previous lock released when replaced", first.isHeld)
-        assertTrue(second.isHeld)
-
-        GeofenceBroadcastReceiver.releaseStartupLock()
-        GeofenceBroadcastReceiver.releaseStartupLock()
-        assertFalse(second.isHeld)
-    }
-
-    @Test
     fun startupWakeLock_hasASelfReleasingTimeout() {
         GeofenceBroadcastReceiver.acquireStartupLock(app)
         val lock = ShadowPowerManager.getLatestWakeLock()
@@ -335,13 +316,6 @@ class GeofenceBroadcastReceiverTest {
         assertFalse("must release by itself after 10s even if the coroutine died", lock.isHeld)
     }
 
-    @Ignore(
-        "BUG: GeofenceBroadcastReceiver.kt:31-42,87,153-154 keeps ONE static startupWakeLock slot. " +
-            "A second broadcast arriving while the first is still being processed releases the first's lock " +
-            "(acquireStartupLock line 37), and the second event's finally block then releases its own - so the " +
-            "first event, still in flight, runs with no bridge wake lock at all. Expected: some startup lock " +
-            "held until the LAST in-flight event finishes. Actual: none held."
-    )
     @Test
     fun overlappingEvents_keepAStartupLockHeldWhileEitherIsStillInFlight() {
         armed("slow-stop")
@@ -401,14 +375,6 @@ class GeofenceBroadcastReceiverTest {
         )
     }
 
-    @Ignore(
-        "BUG: GeofenceBroadcastReceiver.kt:120,144-146. On the alert layer markAlertingSync() REMOVES all nine " +
-            "geofences (StationRepository.kt markAlertingSync -> removeGeofencesForStation) before the service is " +
-            "started. If startForegroundService then fails, the catch block only calls resetToMonitoring(); the " +
-            "comment promises 'a later trigger can retry cleanly' but no geofence is left to trigger. " +
-            "Expected: station MONITORING AND its geofences registered again. Actual: MONITORING with zero " +
-            "live geofences until the next app start / reboot (reconcileOrphans / BootRestoreWorker)."
-    )
     @Test
     fun serviceStartRefused_forTheAlertLayer_geofencesAreRegisteredAgain() {
         armed("my-stop")
@@ -421,12 +387,6 @@ class GeofenceBroadcastReceiverTest {
 
     // ------------------------------------------------------------------ GEOFENCE_NOT_AVAILABLE
 
-    @Ignore(
-        "BUG: GeofenceBroadcastReceiver.kt:66-74. A GMS error event (e.g. GEOFENCE_NOT_AVAILABLE = 1000, which " +
-            "Android's geofencing guide says to answer by re-registering the geofences) is only logged and " +
-            "counted in Analytics. Expected: armed stations get their geofences registered again. " +
-            "Actual: nothing is re-registered until the next app start or reboot."
-    )
     @Test
     fun geofenceNotAvailableError_triggersReRegistrationOfArmedStations() {
         armed("my-stop")
@@ -439,15 +399,6 @@ class GeofenceBroadcastReceiverTest {
 
     // ------------------------------------------------------------------ legacy ids
 
-    @Ignore(
-        "BUG: GeofenceBroadcastReceiver.kt:92-98 splits `geofence_<id>_<layer>` with split('_', limit = 3), so a " +
-            "station id that contains '_' is mis-parsed (id 'liq' + layer '481312177_alert') and every hardware " +
-            "geofence event for it is dropped. StationIds.sanitize() only protects rows created from now on " +
-            "(StationRepository.addActiveStation); there is no migration for rows saved earlier with ids such as " +
-            "'liq_481312177', which StationDatabase v6 still holds and GeofenceManager/BootRestoreWorker keep " +
-            "re-registering under the unparseable ids. Expected: alarm for that station is processed. " +
-            "Actual: ignored (GPS polling in LocationService is then the only trigger)."
-    )
     @Test
     fun stationSavedBeforeIdSanitising_withUnderscoreInItsId_stillTriggers() {
         armed("liq_481312177")

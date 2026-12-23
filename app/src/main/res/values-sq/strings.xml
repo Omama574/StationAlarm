@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Po ngarkohet adresa…</string>
     <string name="map_perimeter">Perimetri</string>
     <string name="map_set_alarm">Vendos alarmin</string>
-    <string name="map_view_focus_radius_format">Rrezja e njoftimit: %s km</string>
+    <string name="map_view_focus_radius_format">Rrezja e njoftimit: %s</string>
     <string name="map_hint_railway_station">Indi · Stacion hekurudhor</string>
 
     <string name="alarm_screen_wake_up">Zgjohuni!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Gabim i sistemit audio në %s — vetëm dridhje.</string>
     <string name="notif_boot_restart_title">Nevojitet rinisje</string>
     <string name="notif_boot_restart_body">Hapni StationAlarm për të riaktivizuar alarmet tuaja.</string>
-    <string name="notif_nearest_format">Stacioni më i afërt: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Stacioni më i afërt: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Stacione në ndjekje: %d…</string>
     <string name="notif_monitoring_default">Po ndiqen stacionet…</string>
     <string name="notif_alarm_ringing_count_format">Alarmi po bie — stacione të arritura: %d</string>

@@ -7,7 +7,6 @@ import android.location.GnssStatus
 import android.location.Location
 import android.location.LocationListener
 import android.location.LocationManager
-import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import androidx.core.app.ActivityCompat
@@ -229,12 +228,9 @@ class GpsReliabilityCoordinator(
 
     private var gnssCallback: GnssStatus.Callback? = null
 
-    /**
-     * Starts monitoring GNSS satellite status for telemetry.
-     * Only available on Android N (API 24) and above.
-     */
+    /** Starts monitoring GNSS satellite status for telemetry. No-op while already monitoring. */
     fun startGnssMonitoring() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.N) return
+        if (gnssCallback != null) return
 
         if (ActivityCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION)
             != PackageManager.PERMISSION_GRANTED
@@ -253,25 +249,18 @@ class GpsReliabilityCoordinator(
             }
         }
 
-        gnssCallback = callback
         try {
             lm.registerGnssStatusCallback(callback, handler)
+            gnssCallback = callback
             Logger.log("GNSS_MONITOR_STARTED")
         } catch (e: Exception) {
             Logger.error("GNSS_MONITOR_FAILED", e)
         }
     }
 
-    /**
-     * Stops GNSS monitoring.
-     */
     fun stopGnssMonitoring() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.N) return
-
         val lm = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager ?: return
-        gnssCallback?.let {
-            lm.unregisterGnssStatusCallback(it)
-        }
+        gnssCallback?.let { lm.unregisterGnssStatusCallback(it) }
         gnssCallback = null
     }
 

@@ -94,7 +94,7 @@
     <string name="map_pin_loading_address">Cím betöltése…</string>
     <string name="map_perimeter">Körzet</string>
     <string name="map_set_alarm">Ébresztő beállítása</string>
-    <string name="map_view_focus_radius_format">Ébresztési sugár: %s km</string>
+    <string name="map_view_focus_radius_format">Ébresztési sugár: %s</string>
     <string name="map_hint_railway_station">India · Vasútállomás</string>
 
     <string name="alarm_screen_wake_up">Ébredjen!</string>
@@ -190,7 +190,7 @@
     <string name="notif_audio_failure_body_format">Hangrendszerhiba ekkor: %s — csak rezgés.</string>
     <string name="notif_boot_restart_title">Újraindítás szükséges</string>
     <string name="notif_boot_restart_body">Nyissa meg a StationAlarm alkalmazást az ébresztők újbóli bekapcsolásához.</string>
-    <string name="notif_nearest_format">Legközelebbi állomás: %1$s — %2$s km</string>
+    <string name="notif_nearest_format">Legközelebbi állomás: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">Figyelt állomások: %d…</string>
     <string name="notif_monitoring_default">Állomások figyelése…</string>
     <string name="notif_alarm_ringing_count_format">Szól az ébresztő — elért állomások: %d</string>

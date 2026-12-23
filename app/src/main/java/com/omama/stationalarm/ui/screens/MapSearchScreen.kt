@@ -1,6 +1,5 @@
 package com.omama.stationalarm.ui.screens
 
-import android.view.ViewGroup
 import androidx.compose.animation.*
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.BorderStroke
@@ -22,41 +21,28 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
-import androidx.compose.ui.draw.shadow
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.vectorResource
 import com.omama.stationalarm.R
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.omama.stationalarm.data.Station
 import com.omama.stationalarm.network.GeoSearchResult
 import com.omama.stationalarm.ui.viewmodel.MapSearchViewModel
 import com.omama.stationalarm.util.LocalDistanceUnit
 import com.omama.stationalarm.util.formatDistance
-import org.osmdroid.events.MapEventsReceiver
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory
-import org.osmdroid.util.BoundingBox
-import org.osmdroid.util.GeoPoint
 import org.osmdroid.views.MapView
-import org.osmdroid.views.overlay.MapEventsOverlay
-import org.osmdroid.views.overlay.Marker
-import org.osmdroid.views.overlay.Polygon
 
 // ── Colours specific to Map tab ───────────────────────────────────────────────
 private val MapAccentBlue    = Color(0xFF4FC3F7)
 private val MapAccentBlueDim = Color(0x334FC3F7)
-private val SheetBg          = Color(0xFF1A1A2E)
-private val SheetBgLight     = Color(0xFFF5F5F5)
 private val ConfirmGreen     = Color(0xFF00C853)
 
 @Composable
@@ -82,13 +68,15 @@ fun MapSearchScreen(
     // Shared MapView reference so the FAB can trigger animateToCenter
     var mapViewRef by remember { mutableStateOf<MapView?>(null) }
 
+    val distanceUnit = LocalDistanceUnit.current
+
     // Handle "View on Map" from Alarms tab — center on the requested station
     LaunchedEffect(focusStation) {
         val station = focusStation ?: return@LaunchedEffect
         if (station.lat != 0.0 || station.lon != 0.0) {
             val radiusLabel = ctx.getString(
                 R.string.map_view_focus_radius_format,
-                station.alertDistanceKm.toString()
+                formatDistance(station.alertDistanceKm, distanceUnit)
             )
             viewModel.selectResult(
                 com.omama.stationalarm.network.GeoSearchResult(

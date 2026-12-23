@@ -179,7 +179,7 @@ internal class LocationServiceRig : AutoCloseable {
     fun stopLocationUpdates() { Reflect.call(service, "stopLocationUpdates") }
     fun handleWatchdogTick() { Reflect.call(service, "handleWatchdogTick") }
     fun updateForegroundNotification(force: Boolean = false) {
-        Reflect.call(service, "updateForegroundNotification", force)
+        Reflect.call(service, "updateForegroundNotification", force, true)
     }
 
     fun watchdogRunnable(): Runnable = Reflect.get(service, "watchdogRunnable")

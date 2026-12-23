@@ -106,7 +106,7 @@
     <string name="map_pin_loading_address">ವಿಳಾಸ ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
     <string name="map_perimeter">ಪರಿಧಿ</string>
     <string name="map_set_alarm">ಅಲಾರಂ ಹೊಂದಿಸಿ</string>
-    <string name="map_view_focus_radius_format">ಎಚ್ಚರಿಕೆಯ ತ್ರಿಜ್ಯ: %s ಕಿಮೀ</string>
+    <string name="map_view_focus_radius_format">ಎಚ್ಚರಿಕೆಯ ತ್ರಿಜ್ಯ: %s</string>
     <string name="map_hint_railway_station">ಭಾರತ · ರೈಲು ನಿಲ್ದಾಣ</string>
 
     <!-- Alarm screen -->
@@ -208,7 +208,7 @@
     <string name="notif_audio_failure_body_format">%s ಸಮಯದಲ್ಲಿ ಆಡಿಯೊ ಸಿಸ್ಟಂ ದೋಷ — ವೈಬ್ರೇಶನ್ ಮಾತ್ರ.</string>
     <string name="notif_boot_restart_title">ಮರುಪ್ರಾರಂಭ ಅಗತ್ಯ</string>
     <string name="notif_boot_restart_body">ನಿಮ್ಮ ಅಲಾರಂಗಳನ್ನು ಮತ್ತೆ ಸಕ್ರಿಯಗೊಳಿಸಲು StationAlarm ತೆರೆಯಿರಿ.</string>
-    <string name="notif_nearest_format">ಹತ್ತಿರದ ನಿಲ್ದಾಣ: %1$s — %2$s ಕಿಮೀ</string>
+    <string name="notif_nearest_format">ಹತ್ತಿರದ ನಿಲ್ದಾಣ: %1$s — %2$s</string>
     <string name="notif_monitoring_count_format">%d ನಿಲ್ದಾಣಗಳ ಮೇಲೆ ನಿಗಾ ಇಡಲಾಗಿದೆ…</string>
     <string name="notif_monitoring_default">ನಿಲ್ದಾಣಗಳ ಮೇಲೆ ನಿಗಾ ಇಡಲಾಗಿದೆ…</string>
     <string name="notif_alarm_ringing_count_format">ಅಲಾರಂ ಮೊಳಗುತ್ತಿದೆ — ತಲುಪಿದ ನಿಲ್ದಾಣಗಳು: %d</string>

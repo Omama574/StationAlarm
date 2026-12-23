@@ -27,7 +27,6 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue
 import org.junit.Before
-import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -423,7 +422,6 @@ class MapSearchViewModelScenarioTest {
 
     // ── suspected product bugs (kept un-ignored until a run confirms them) ────
 
-    @Ignore("BUG: MapSearchViewModel.kt:88 length filter counts spaces, so a 3+ space query skips tier 1 (blank -> empty) and is sent to the Worker as q=\"   \" (MapSearchViewModel.kt:140): wasted quota / a 400 shown as an error.")
     @Test
     fun whitespaceOnlyQuery_isNotSentToTheGeocoder() = vmTest {
         vm.onQueryChanged("   "); advanceTimeBy(501)
@@ -431,7 +429,6 @@ class MapSearchViewModelScenarioTest {
         assertNull(vm.searchError.value)
     }
 
-    @Ignore("BUG: MapSearchViewModel.kt:200 selectResult() passes a null id (Gson bypasses Kotlin non-null when the Worker omits id) to StationIds.sanitize(raw: String) -> NullPointerException on the UI thread (low severity: needs a Worker contract break).")
     @Test
     fun aResultWithAMissingId_canStillBeSelected() = vmTest {
         val noId = Gson().fromJson(

@@ -30,7 +30,7 @@ interface ActiveStationDao {
     suspend fun updateStatus(stationId: String, status: String)
 
     @Query("UPDATE active_stations SET status = 'ALERTING' WHERE stationId = :stationId AND status = 'MONITORING'")
-    suspend fun markAlertingFromMonitoring(stationId: String)
+    suspend fun markAlertingFromMonitoring(stationId: String): Int
 
     @Query("UPDATE active_stations SET status = 'MONITORING' WHERE status = 'ALERTING'")
     suspend fun resetAllAlertingToMonitoring(): Int

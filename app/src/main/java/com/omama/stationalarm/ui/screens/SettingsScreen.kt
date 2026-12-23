@@ -171,7 +171,6 @@ fun SettingsScreen(onBack: () -> Unit) {
                 ?: stringResource(R.string.settings_language_system)
             val selectLanguage: (String) -> Unit = { tag ->
                 showLanguagePicker = false
-                scope.launch { UserPreferences.setAppLocale(tag) }
                 AppLocaleController.apply(context, tag)
             }
             Column(modifier = Modifier.fillMaxWidth()) {
@@ -197,7 +196,7 @@ fun SettingsScreen(onBack: () -> Unit) {
                     }
                 }
                 if (showLanguagePicker && languagePickerEnabled) {
-                    val options = listOf(UserPreferences.LOCALE_SYSTEM) + SupportedLanguages.all.map { it.tag }
+                    val options = listOf(AppLocaleController.SYSTEM) + SupportedLanguages.all.map { it.tag }
                     val listState = rememberLazyListState(
                         initialFirstVisibleItemIndex = (options.indexOf(appLocale) - 2).coerceAtLeast(0)
                     )
@@ -211,11 +210,11 @@ fun SettingsScreen(onBack: () -> Unit) {
                                     .fillMaxWidth()
                                     .heightIn(max = 420.dp)
                             ) {
-                                item(key = UserPreferences.LOCALE_SYSTEM) {
+                                item(key = AppLocaleController.SYSTEM) {
                                     ThemeOption(
                                         label = stringResource(R.string.settings_language_system),
-                                        selected = appLocale == UserPreferences.LOCALE_SYSTEM,
-                                        onClick = { selectLanguage(UserPreferences.LOCALE_SYSTEM) }
+                                        selected = appLocale == AppLocaleController.SYSTEM,
+                                        onClick = { selectLanguage(AppLocaleController.SYSTEM) }
                                     )
                                 }
                                 items(SupportedLanguages.all, key = { it.tag }) { language ->
