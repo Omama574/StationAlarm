@@ -200,6 +200,19 @@ class AlarmAudioControllerTest {
     }
 
     @Test
+    fun whenTheRingEnds_theUsersAlarmVolumeComesBack_unlessTheyChangedItMeanwhile() {
+        audioManager.setStreamVolume(AudioManager.STREAM_ALARM, 3, 0)
+        start()
+        controller.stopAll()
+        assertEquals(3, audioManager.getStreamVolume(AudioManager.STREAM_ALARM))
+
+        start()
+        audioManager.setStreamVolume(AudioManager.STREAM_ALARM, 2, 0)
+        controller.stopAll()
+        assertEquals(2, audioManager.getStreamVolume(AudioManager.STREAM_ALARM))
+    }
+
+    @Test
     fun playAlarmSound_whileAlreadyRinging_isIgnored() {
         start()
         val firstFocus = shadowOf(audioManager).lastAudioFocusRequest
@@ -658,6 +671,12 @@ class AlarmAudioControllerTest {
         controller.startVibrator()
         controller.startVibrator()
         assertTrue(controller.isVibrating)
+        val vibrator = context.getSystemService(android.os.Vibrator::class.java)
+        assertEquals(
+            "Do Not Disturb must treat it as an alarm",
+            android.os.VibrationAttributes.USAGE_ALARM,
+            (shadowOf(vibrator).vibrationAttributesFromLastVibration as android.os.VibrationAttributes).usage
+        )
 
         controller.stopVibrator()
         assertFalse(controller.isVibrating)

@@ -66,6 +66,21 @@ class AlarmActivityDismissTest {
     }
 
     @Test
+    fun aSecondAlarmWhileTheFirstIsOnScreen_isShownAfterTheFirstIsDismissed() {
+        val activity = launch("stop-a")
+        fun alarm(id: String) = Intent(app, AlarmActivity::class.java).putExtra("stationId", id)
+        controller!!.newIntent(alarm("stop-a")) // tapping the notification of the alarm already on screen
+        controller!!.newIntent(alarm("stop-b"))
+        assertNull(shadowOf(activity).nextStartedActivity)
+
+        press(activity, KeyEvent.KEYCODE_VOLUME_DOWN)
+
+        assertEquals("stop-a", shadowOf(app).nextStartedService.getStringExtra("stationId"))
+        assertEquals("stop-b", shadowOf(activity).nextStartedActivity.getStringExtra("stationId"))
+        assertNull(shadowOf(activity).nextStartedActivity)
+    }
+
+    @Test
     fun volumeDown_dismissesThroughTheServiceAndClosesTheScreen() {
         val activity = launch("my-stop")
 

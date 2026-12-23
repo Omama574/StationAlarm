@@ -33,6 +33,8 @@ class AlarmActivity : ComponentActivity() {
     private var stationId: String? = null
     private var initialStationName: String? = null
     private var dismissed = false
+    /** Other alarms that went off while this one was on screen; shown next, once this one is dismissed. */
+    private val waiting = LinkedHashMap<String, Intent>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -91,6 +93,11 @@ class AlarmActivity : ComponentActivity() {
         }
     }
 
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        intent.getStringExtra("stationId")?.takeIf { it != stationId }?.let { waiting[it] = intent }
+    }
+
     private fun dismissAlarm() {
         if (dismissed) return
         dismissed = true
@@ -103,6 +110,7 @@ class AlarmActivity : ComponentActivity() {
             })
         }
         finish()
+        waiting.values.forEach(::startActivity)
     }
 
     override fun onKeyDown(keyCode: Int, event: KeyEvent?): Boolean {
