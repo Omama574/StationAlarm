@@ -128,6 +128,8 @@ class RepositoryHarness(context: Context) : AutoCloseable {
     init {
         TestReflection.setStatic(StationRepository::class.java, "appContext", context.applicationContext)
         TestReflection.setStatic(StationRepository::class.java, "database", db)
+        // Unit tests have no Play Services position: plan the rings for an unknown position, deterministically.
+        StationRepository.devicePositionProvider = { null }
     }
 
     fun station(

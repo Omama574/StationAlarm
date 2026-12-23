@@ -47,6 +47,8 @@ internal object RepositoryTestEnv {
         resetStationDatabaseSingleton()
         FakeGms.reset()
         StationRepository.initialize(app)
+        // No Play Services position in unit tests: plan the rings for an unknown position unless a test pins one.
+        StationRepository.devicePositionProvider = { null }
         StationData.initialize(app) // synchronous; initialize() only loads it in the background
     }
 
